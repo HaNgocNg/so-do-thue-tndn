@@ -1,0 +1,1298 @@
+{
+ "id": "r-root",
+ "sign": "=",
+ "title": "Từ lợi nhuận kế toán đến thuế phải nộp",
+ "formula": "A1 + B1 − B8 = B13 → trừ C2, C3, C5 → × thuế suất = C9 → trừ C10, C14, C15, C16 = C17 → E − G = I",
+ "note": "Quy tắc nhớ: kế toán đã trừ mà thuế không cho trừ thì cộng lại (B1). Kế toán đã tính vào lãi mà thuế không tính, hoặc thuế cho trừ thêm, thì trừ ra (B8). Mã chỉ tiêu lấy từ bản đăng lại Mẫu 03/TNDN của Thông tư 89/2026 trên mạng, chưa có bản gốc trong Project. Việc xếp từng khoản vào mã nào là gợi ý theo thông lệ kê khai.",
+ "law": [
+  {
+   "doc": "L67",
+   "ref": "Điều 7",
+   "text": "Luật định nghĩa thu nhập tính thuế theo chiều xuôi. Tờ khai đi ngược từ lợi nhuận kế toán rồi điều chỉnh các điểm khác biệt, hai cách phải ra cùng kết quả."
+  },
+  {
+   "doc": "T89",
+   "ref": "Mẫu 03/TNDN",
+   "text": "Mã chỉ tiêu theo mẫu dùng cho quyết toán năm 2026."
+  }
+ ],
+ "children": [
+  {
+   "id": "r-a1",
+   "title": "A1. Lợi nhuận kế toán trước thuế",
+   "form": "A1",
+   "note": "Phải khớp báo cáo tài chính đã kiểm toán. Nếu kiểm toán có bút toán điều chỉnh sau ngày lập tờ khai nháp, cập nhật A1 trước rồi mới rà các khoản B.",
+   "law": [
+    {
+     "doc": "T89",
+     "ref": "Chỉ tiêu A1",
+     "text": "Tổng lợi nhuận kế toán trước thuế TNDN trong kỳ theo pháp luật kế toán."
+    }
+   ]
+  },
+  {
+   "id": "r-b1",
+   "sign": "+",
+   "title": "B1. Điều chỉnh tăng lợi nhuận",
+   "formula": "B1 = B2 + B3 + B4 + B5 + B6 + B7",
+   "form": "B1",
+   "children": [
+    {
+     "id": "r-b2",
+     "sign": "+",
+     "title": "B2. Tăng doanh thu tính thuế",
+     "form": "B2",
+     "links": [
+      "f-dt"
+     ],
+     "law": [
+      {
+       "doc": "N320",
+       "ref": "Điều 8",
+       "text": "Thuế đã phải tính doanh thu nhưng kế toán chưa ghi nhận."
+      }
+     ],
+     "children": [
+      {
+       "id": "r-b2-1",
+       "sign": "+",
+       "title": "Đã chuyển giao, nghiệm thu nhưng sổ chưa ghi",
+       "form": "B2",
+       "links": [
+        "f-dt-tg"
+       ],
+       "note": "Kiểm tra cut-off: đối chiếu biên bản giao hàng, nghiệm thu, tờ khai xuất khẩu quanh ngày 31/12 với sổ doanh thu.",
+       "law": [
+        {
+         "doc": "N320",
+         "ref": "Điều 8 khoản 2",
+         "text": "Hàng hóa: chuyển giao quyền sở hữu, sử dụng. Dịch vụ: hoàn thành hoặc hoàn thành từng phần."
+        },
+        {
+         "doc": "T20",
+         "ref": "Điều 5 khoản 1",
+         "text": "Xuất khẩu, hàng không, xây dựng, điện nước."
+        }
+       ]
+      },
+      {
+       "id": "r-b2-2",
+       "sign": "+",
+       "title": "Tiêu dùng nội bộ, trao đổi theo giá thị trường",
+       "form": "B2",
+       "links": [
+        "f-dt-nb"
+       ],
+       "note": "Kế toán thường ghi theo giá vốn nên phần chênh lệch là khoản điều chỉnh.",
+       "law": [
+        {
+         "doc": "N320",
+         "ref": "Điều 8 khoản 3 điểm d",
+         "text": "Tính theo giá bán hàng cùng loại, tương đương."
+        }
+       ]
+      },
+      {
+       "id": "r-b2-3",
+       "sign": "+",
+       "title": "Tiền thuê, dịch vụ trả trước chọn tính một lần",
+       "form": "B2",
+       "links": [
+        "f-dt-ct",
+        "f-dt-gon"
+       ],
+       "law": [
+        {
+         "doc": "N320",
+         "ref": "Điều 8 khoản 3 điểm đ, g",
+         "text": "Doanh nghiệp được chọn ghi nhận toàn bộ một lần, trong khi kế toán phân bổ dần."
+        }
+       ]
+      },
+      {
+       "id": "r-b2-4",
+       "sign": "+",
+       "title": "Khoản giảm trừ doanh thu thuế không chấp nhận",
+       "form": "B2",
+       "links": [
+        "f-dt",
+        "f-kt-23"
+       ],
+       "note": "Ví dụ chiết khấu không có chính sách, hợp đồng hoặc hóa đơn điều chỉnh phù hợp.",
+       "law": [
+        {
+         "doc": "L67",
+         "ref": "Điều 8 khoản 1",
+         "text": "Doanh thu là toàn bộ tiền bán hàng, cung ứng dịch vụ được hưởng."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "r-b3",
+     "sign": "+",
+     "title": "B3. Chi phí của doanh thu bị điều chỉnh giảm",
+     "form": "B3",
+     "links": [
+      "f-kt-22"
+     ],
+     "note": "Đi cặp với B9. Bỏ doanh thu ra khỏi năm nay thì phải bỏ luôn giá vốn đã trừ ở năm trước.",
+     "law": [
+      {
+       "doc": "L67",
+       "ref": "Điều 9 khoản 2 điểm m",
+       "text": "Chi phí phải tương ứng doanh thu tính thuế."
+      },
+      {
+       "doc": "N320",
+       "ref": "Điều 10 khoản 22",
+       "text": "Chi không tương ứng doanh thu tính thuế không được trừ."
+      }
+     ]
+    },
+    {
+     "id": "r-b4",
+     "sign": "+",
+     "title": "B4. Chi phí không được trừ",
+     "form": "B4",
+     "links": [
+      "f-kt"
+     ],
+     "law": [
+      {
+       "doc": "L67",
+       "ref": "Điều 9 khoản 2",
+       "text": "Danh mục khoản chi không được trừ."
+      },
+      {
+       "doc": "N320",
+       "ref": "Điều 10",
+       "text": "23 khoản chi tiết."
+      }
+     ],
+     "children": [
+      {
+       "id": "r-g1",
+       "title": "Hóa đơn, chứng từ, phạt",
+       "children": [
+        {
+         "id": "r-b4-1",
+         "sign": "+",
+         "title": "Thiếu hóa đơn, chứng từ, trả tiền mặt từ 05 triệu",
+         "links": [
+          "f-kt-1",
+          "f-dk"
+         ],
+         "form": "B4",
+         "note": "Lọc sổ 641, 642, 627, 811 các dòng từ 05 triệu đồng có đối ứng TK 111. Kiểm tra cả các khoản mua nhiều lần trong ngày của một người bán.",
+         "law": [
+          {
+           "doc": "N320",
+           "ref": "Điều 10 khoản 1; Điều 9 khoản 1",
+           "text": "Không đủ một trong ba điều kiện chung."
+          },
+          {
+           "doc": "N441",
+           "ref": "Điều 1",
+           "text": "Cách áp dụng mới cho mua của hộ, cá nhân và ngoại lệ địa bàn khó khăn."
+          }
+         ]
+        },
+        {
+         "id": "r-b4-2",
+         "sign": "+",
+         "title": "Phạt hành chính, tiền chậm nộp thuế",
+         "links": [
+          "f-kt-2"
+         ],
+         "form": "B4",
+         "note": "Soát TK 811 và 3339, đối chiếu quyết định xử phạt, thông báo tiền chậm nộp.",
+         "law": [
+          {
+           "doc": "N320",
+           "ref": "Điều 10 khoản 2",
+           "text": "Tiền phạt vi phạm hành chính, gồm cả tiền chậm nộp thuế."
+          }
+         ]
+        },
+        {
+         "id": "r-b4-14",
+         "sign": "+",
+         "title": "Điện, nước chủ nhà đứng tên",
+         "links": [
+          "f-kt-14"
+         ],
+         "form": "B4",
+         "note": "Đối chiếu hợp đồng thuê, chứng từ thanh toán và lượng tiêu thụ.",
+         "law": [
+          {
+           "doc": "N320",
+           "ref": "Điều 10 khoản 14",
+           "text": "Thiếu hồ sơ khi hợp đồng điện, nước do chủ nhà ký."
+          }
+         ]
+        },
+        {
+         "id": "r-b4-17",
+         "sign": "+",
+         "title": "Tài trợ, từ thiện ngoài danh mục",
+         "links": [
+          "f-kt-17",
+          "f-dt2-tt"
+         ],
+         "form": "B4",
+         "note": "Khoản đúng danh mục vẫn cần Mẫu 01/TNDN; thiếu biên bản thì dễ thành khoản điều chỉnh.",
+         "law": [
+          {
+           "doc": "N320",
+           "ref": "Điều 10 khoản 17",
+           "text": "Trừ tài trợ tại Điều 9 khoản 2 điểm đ."
+          }
+         ]
+        },
+        {
+         "id": "r-b4-13",
+         "sign": "+",
+         "title": "Phí nộp cấp trên, hội phí vượt mức",
+         "links": [
+          "f-kt-13"
+         ],
+         "form": "B4",
+         "note": "Soát điều lệ và mức thu của Hội.",
+         "law": [
+          {
+           "doc": "N320",
+           "ref": "Điều 10 khoản 13",
+           "text": "Đóng góp hình thành chi phí quản lý cấp trên; phần vượt mức quy định của Hội."
+          }
+         ]
+        },
+        {
+         "id": "r-b4-23",
+         "sign": "+",
+         "title": "Làm thêm quá giờ, quảng cáo, khuyến mại sai quy định",
+         "links": [
+          "f-kt-23"
+         ],
+         "form": "B4",
+         "note": "So bảng chấm công với trần giờ làm thêm; kiểm tra hồ sơ thông báo khuyến mại.",
+         "law": [
+          {
+           "doc": "N320",
+           "ref": "Điều 10 khoản 23",
+           "text": "Chi không đáp ứng điều kiện hoặc vượt mức theo pháp luật chuyên ngành."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "r-g2",
+       "title": "Người lao động",
+       "children": [
+        {
+         "id": "r-b4-8a",
+         "sign": "+",
+         "title": "Lương chưa chi, không chứng từ",
+         "form": "B4",
+         "links": [
+          "f-kt-8a",
+          "f-kt-8c"
+         ],
+         "note": "Đối chiếu số dư TK 334 cuối năm với chứng từ chi đến hạn nộp quyết toán.",
+         "law": [
+          {
+           "doc": "N320",
+           "ref": "Điều 10 khoản 8 điểm a, c",
+           "text": "Không chi trả thực tế hoặc chưa chi khi hết hạn nộp hồ sơ quyết toán, trừ dự phòng tối đa 17%."
+          }
+         ]
+        },
+        {
+         "id": "r-b4-8b",
+         "sign": "+",
+         "title": "Thưởng, phụ cấp không có quy chế",
+         "form": "B4",
+         "links": [
+          "f-kt-8b"
+         ],
+         "note": "Thưởng tháng 13, thưởng hiệu quả, trợ cấp cho người nước ngoài là các khoản cần soi trước.",
+         "law": [
+          {
+           "doc": "N320",
+           "ref": "Điều 10 khoản 8 điểm b",
+           "text": "Không ghi cụ thể điều kiện và mức hưởng trong hồ sơ nội bộ."
+          }
+         ]
+        },
+        {
+         "id": "r-b4-4d",
+         "sign": "+",
+         "title": "Phúc lợi vượt 01 tháng lương",
+         "form": "B4",
+         "links": [
+          "f-kt-4d"
+         ],
+         "law": [
+          {
+           "doc": "N320",
+           "ref": "Điều 10 khoản 4 điểm d",
+           "text": "Phần vượt 01 tháng lương bình quân thực tế trong năm."
+          }
+         ]
+        },
+        {
+         "id": "r-b4-4dd",
+         "sign": "+",
+         "title": "Hưu trí, nhân thọ vượt 05 triệu",
+         "form": "B4",
+         "links": [
+          "f-kt-4dd"
+         ],
+         "law": [
+          {
+           "doc": "N320",
+           "ref": "Điều 10 khoản 4 điểm đ",
+           "text": "Vượt 05 triệu đồng/tháng/người, hoặc còn nợ bảo hiểm bắt buộc."
+          }
+         ]
+        },
+        {
+         "id": "r-b4-8d",
+         "sign": "+",
+         "title": "Lương chủ, thù lao không điều hành, trang phục, gôn",
+         "form": "B4",
+         "links": [
+          "f-kt-8d",
+          "f-kt-8dd",
+          "f-kt-8k"
+         ],
+         "law": [
+          {
+           "doc": "N320",
+           "ref": "Điều 10 khoản 8 điểm d, đ, l",
+           "text": "Trang phục bằng tiền vượt 05 triệu đồng/người/năm; thẻ và chi phí chơi gôn."
+          }
+         ]
+        },
+        {
+         "id": "r-b4-8k",
+         "sign": "+",
+         "title": "Công tác phí, trợ cấp sai quy định",
+         "form": "B4",
+         "links": [
+          "f-kt-8e",
+          "f-kt-8k"
+         ],
+         "law": [
+          {
+           "doc": "N320",
+           "ref": "Điều 10 khoản 8 điểm e, g, h, k",
+           "text": "Thiếu quyết định cử đi, quy chế, chứng từ hoặc trả sai Bộ luật Lao động."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "r-g3",
+       "title": "Tài sản và phân bổ",
+       "children": [
+        {
+         "id": "r-b4-6e1",
+         "sign": "+",
+         "title": "Khấu hao xe trên 1,6 tỷ đồng",
+         "form": "B4",
+         "links": [
+          "f-kt-6e1"
+         ],
+         "note": "Điều chỉnh lặp lại hằng năm đến khi hết khấu hao nên cần bảng theo dõi riêng từng xe. Khi bán xe, giá trị còn lại dùng số kế toán nên phần đã loại không được trừ lại.",
+         "law": [
+          {
+           "doc": "N320",
+           "ref": "Điều 10 khoản 6 điểm e1",
+           "text": "Phần khấu hao ứng với nguyên giá vượt 1,6 tỷ đồng/xe."
+          }
+         ]
+        },
+        {
+         "id": "r-b4-6",
+         "sign": "+",
+         "title": "Khấu hao sai mức, tài sản không dùng kinh doanh",
+         "form": "B4",
+         "links": [
+          "f-kt-6"
+         ],
+         "note": "Hay gặp khi công ty theo thời gian khấu hao của tập đoàn khác khung của Bộ Tài chính.",
+         "law": [
+          {
+           "doc": "N320",
+           "ref": "Điều 10 khoản 6 điểm a đến đ, e2, e4",
+           "text": "Không dùng cho kinh doanh, thiếu giấy tờ, vượt mức, đã hết khấu hao, đất lâu dài."
+          }
+         ]
+        },
+        {
+         "id": "r-b4-15",
+         "sign": "+",
+         "title": "Thuê trả trước, công cụ, quyền phân bổ sai kỳ",
+         "links": [
+          "f-kt-15",
+          "f-kt-6d"
+         ],
+         "form": "B4",
+         "note": "Soát TK 242: công cụ, sửa chữa tài sản thuê, nhãn hiệu phân bổ tối đa 03 năm.",
+         "law": [
+          {
+           "doc": "N320",
+           "ref": "Điều 10 khoản 15; khoản 6 điểm d2",
+           "text": "Tiền thuê theo số năm trả trước; các khoản khác tối đa 03 năm."
+          }
+         ]
+        },
+        {
+         "id": "r-b4-18",
+         "sign": "+",
+         "title": "Chi đầu tư xây dựng cơ bản đưa vào chi phí",
+         "links": [
+          "f-kt-18"
+         ],
+         "form": "B4",
+         "note": "Soát chi phí sửa chữa lớn, lãi vay giai đoạn xây dựng.",
+         "law": [
+          {
+           "doc": "N320",
+           "ref": "Điều 10 khoản 18",
+           "text": "Phải ghi vào giá trị đầu tư."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "r-g4",
+       "title": "Dự phòng, trích trước, tỷ giá",
+       "children": [
+        {
+         "id": "r-b4-5",
+         "sign": "+",
+         "title": "Dự phòng vượt mức",
+         "links": [
+          "f-kt-5"
+         ],
+         "form": "B4",
+         "note": "Lập bảng so sánh số kế toán với số thuế cho từng loại dự phòng. Năm sau hoàn nhập thì giảm lại ở B12.",
+         "law": [
+          {
+           "doc": "N320",
+           "ref": "Điều 10 khoản 5",
+           "text": "Trích không đúng pháp luật về trích lập dự phòng."
+          }
+         ]
+        },
+        {
+         "id": "r-b4-7",
+         "sign": "+",
+         "title": "Trích trước không đủ căn cứ",
+         "links": [
+          "f-kt-7"
+         ],
+         "form": "B4",
+         "note": "Soát số dư TK 335 cuối năm: từng dòng phải có hợp đồng, tiến độ hoặc kỳ hạn. Phần đã loại, năm sau có hóa đơn thì giảm ở B12.",
+         "law": [
+          {
+           "doc": "N320",
+           "ref": "Điều 10 khoản 7",
+           "text": "Hết kỳ hạn, chu kỳ chưa chi hoặc chi không hết."
+          }
+         ]
+        },
+        {
+         "id": "r-b4-16",
+         "sign": "+",
+         "title": "Lỗ tỷ giá đánh giá lại tiền, phải thu",
+         "links": [
+          "f-kt-16"
+         ],
+         "form": "B4",
+         "note": "Tách riêng số đánh giá lại cuối kỳ của TK 111, 112, 131 khỏi TK 635. Không loại phần của TK 331, 341.",
+         "law": [
+          {
+           "doc": "N320",
+           "ref": "Điều 10 khoản 16",
+           "text": "Chỉ loại lỗ của tiền và nợ phải thu; lỗ của nợ phải trả vẫn được trừ."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "r-g5",
+       "title": "Lãi vay và bên liên kết",
+       "children": [
+        {
+         "id": "r-b4-30",
+         "sign": "+",
+         "title": "Lãi vay vượt 30% EBITDA",
+         "form": "B4",
+         "links": [
+          "f-lk-30",
+          "f-kt-4c"
+         ],
+         "note": "Ghi vào sổ theo dõi phần vượt theo từng năm phát sinh để dùng cho B11 trong 05 năm tiếp theo.",
+         "law": [
+          {
+           "doc": "N255",
+           "ref": "Điều 16 khoản 3 điểm a",
+           "text": "Lãi vay thuần vượt 30%."
+          },
+          {
+           "doc": "N320",
+           "ref": "Điều 10 khoản 4 điểm c",
+           "text": "Dẫn chiếu quy định giao dịch liên kết."
+          }
+         ]
+        },
+        {
+         "id": "r-b4-9",
+         "sign": "+",
+         "title": "Lãi vay ứng với vốn điều lệ góp thiếu",
+         "links": [
+          "f-kt-9"
+         ],
+         "form": "B4",
+         "note": "Đối chiếu tiến độ góp vốn trong điều lệ với TK 4111.",
+         "law": [
+          {
+           "doc": "N320",
+           "ref": "Điều 10 khoản 9",
+           "text": "Tính theo tỷ lệ hoặc theo thời gian góp thiếu."
+          }
+         ]
+        },
+        {
+         "id": "r-b4-10",
+         "sign": "+",
+         "title": "Lãi vay cá nhân, tổ chức ngoài ngân hàng quá mức",
+         "links": [
+          "f-kt-10"
+         ],
+         "form": "B4",
+         "note": "So lãi suất từng hợp đồng với mức của Bộ luật Dân sự.",
+         "law": [
+          {
+           "doc": "N320",
+           "ref": "Điều 10 khoản 10",
+           "text": "Phần vượt mức quy định tại Bộ luật Dân sự."
+          }
+         ]
+        },
+        {
+         "id": "r-b4-lk",
+         "sign": "+",
+         "title": "Phí dịch vụ nội bộ không đủ điều kiện",
+         "form": "B4",
+         "links": [
+          "f-lk-1",
+          "f-lk-2"
+         ],
+         "law": [
+          {
+           "doc": "N255",
+           "ref": "Điều 16 khoản 1, 2",
+           "text": "Không đúng bản chất độc lập, lợi ích cổ đông, trùng lặp, không chứng minh được lợi ích."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "r-g6",
+       "title": "Thuế, vốn, ngành đặc thù",
+       "children": [
+        {
+         "id": "r-b4-12",
+         "sign": "+",
+         "title": "Thuế GTGT, TNDN, TNCN, nhà thầu gánh thay",
+         "links": [
+          "f-kt-12",
+          "f-pp-nt"
+         ],
+         "form": "B4",
+         "note": "Soát thuế nhà thầu và thuế TNCN đang nằm trong TK 642, 811; đọc lại điều khoản thuế của hợp đồng.",
+         "law": [
+          {
+           "doc": "N320",
+           "ref": "Điều 10 khoản 12",
+           "text": "Kèm các ngoại lệ hợp đồng net."
+          }
+         ]
+        },
+        {
+         "id": "r-b4-3",
+         "sign": "+",
+         "title": "Đã chi bằng Quỹ KH&CN, nguồn khác",
+         "links": [
+          "f-kt-3"
+         ],
+         "form": "B4",
+         "note": "Chi từ quỹ không được đi qua chi phí lần nữa.",
+         "law": [
+          {
+           "doc": "N320",
+           "ref": "Điều 10 khoản 3",
+           "text": "Khoản chi đã có nguồn bù đắp."
+          }
+         ]
+        },
+        {
+         "id": "r-b4-19",
+         "sign": "+",
+         "title": "Chi phí phát hành, mua lại cổ phiếu",
+         "links": [
+          "f-kt-19"
+         ],
+         "form": "B4",
+         "note": "Thường ghi giảm vốn, chỉ điều chỉnh nếu đã đi qua chi phí.",
+         "law": [
+          {
+           "doc": "N320",
+           "ref": "Điều 10 khoản 19",
+           "text": "Chi liên quan tăng, giảm vốn chủ sở hữu."
+          }
+         ]
+        },
+        {
+         "id": "r-b4-22",
+         "sign": "+",
+         "title": "Không tương ứng doanh thu",
+         "links": [
+          "f-kt-22",
+          "f-dt2-i"
+         ],
+         "form": "B4",
+         "note": "Kiểm tra trước xem có thuộc chín ngoại lệ của Điều 9 khoản 2 điểm i không.",
+         "law": [
+          {
+           "doc": "N320",
+           "ref": "Điều 10 khoản 22",
+           "text": "Trừ các khoản tại Điều 9 khoản 2 điểm i."
+          }
+         ]
+        },
+        {
+         "id": "r-b4-ng",
+         "sign": "+",
+         "title": "Dầu khí, khoáng sản, ngân hàng, BOT, casino, chi nhánh nước ngoài",
+         "form": "B4",
+         "links": [
+          "f-kt-4a",
+          "f-kt-4b",
+          "f-kt-11",
+          "f-kt-20",
+          "f-kt-21"
+         ],
+         "law": [
+          {
+           "doc": "N320",
+           "ref": "Điều 10 khoản 4 điểm a, b; khoản 11, 20, 21",
+           "text": "Mức trần riêng của từng ngành."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "r-b5",
+     "sign": "+",
+     "title": "B5. Thuế đã nộp ở nước ngoài",
+     "form": "B5",
+     "links": [
+      "f-tnk-q",
+      "f-nn"
+     ],
+     "note": "Kế toán ghi số nhận về sau thuế thì cộng lại phần thuế đã nộp, sau đó trừ ở C16.",
+     "law": [
+      {
+       "doc": "N320",
+       "ref": "Điều 3 khoản 3 điểm q",
+       "text": "Thu nhập ở nước ngoài tính theo số trước thuế."
+      }
+     ]
+    },
+    {
+     "id": "r-b6",
+     "sign": "+",
+     "title": "B6. Điều chỉnh giá giao dịch liên kết",
+     "form": "B6",
+     "links": [
+      "f-lk"
+     ],
+     "note": "Chỉ điều chỉnh tăng. Nếu biên lợi nhuận đã cao hơn khoảng độc lập thì không được giảm xuống.",
+     "law": [
+      {
+       "doc": "N255",
+       "ref": "Điều 3 khoản 1",
+       "text": "Loại trừ yếu tố làm giảm nghĩa vụ thuế do quan hệ liên kết."
+      },
+      {
+       "doc": "N255",
+       "ref": "Điều 14 khoản 4; Điều 15 khoản 4",
+       "text": "Kết quả xác định lại là căn cứ tính thuế nhưng không được làm giảm nghĩa vụ thuế."
+      }
+     ]
+    },
+    {
+     "id": "r-b7",
+     "sign": "+",
+     "title": "B7. Điều chỉnh tăng khác",
+     "form": "B7",
+     "law": [
+      {
+       "doc": "N320",
+       "ref": "Điều 3 khoản 3",
+       "text": "Thu nhập khác theo luật thuế nhưng kế toán chưa đưa vào lợi nhuận."
+      }
+     ],
+     "children": [
+      {
+       "id": "r-b7-1",
+       "sign": "+",
+       "title": "Đánh giá lại tài sản góp vốn",
+       "form": "B7",
+       "links": [
+        "f-tnk-o"
+       ],
+       "law": [
+        {
+         "doc": "N320",
+         "ref": "Điều 3 khoản 3 điểm o",
+         "text": "Tính một lần, hoặc dần tối đa 10 năm với quyền sử dụng đất đủ điều kiện."
+        }
+       ]
+      },
+      {
+       "id": "r-b7-2",
+       "sign": "+",
+       "title": "Nợ vô chủ, trích trước quá hạn, thu nhập bỏ sót",
+       "form": "B7",
+       "links": [
+        "f-tnk-i"
+       ],
+       "law": [
+        {
+         "doc": "N320",
+         "ref": "Điều 3 khoản 3 điểm i, k",
+         "text": "Phải đưa vào thu nhập khác."
+        }
+       ]
+      },
+      {
+       "id": "r-b7-3",
+       "sign": "+",
+       "title": "Lãi tỷ giá năm trước đã loại nay thực hiện",
+       "form": "B7",
+       "links": [
+        "f-tnk-h"
+       ],
+       "note": "Cặp đôi với B12 của năm trước. Không theo dõi thì khoản lãi này bị bỏ sót.",
+       "law": [
+        {
+         "doc": "N320",
+         "ref": "Điều 3 khoản 3 điểm h2",
+         "text": "Chênh lệch tính thuế là tỷ giá lúc phát sinh so với lúc ghi nhận ban đầu."
+        }
+       ]
+      },
+      {
+       "id": "r-b7-4",
+       "sign": "+",
+       "title": "Dự phòng lương năm trước chưa dùng hết",
+       "form": "B7",
+       "links": [
+        "f-kt-8c"
+       ],
+       "law": [
+        {
+         "doc": "N320",
+         "ref": "Điều 10 khoản 8 điểm c",
+         "text": "Sau 6 tháng từ ngày kết thúc kỳ mà chưa dùng hết thì giảm chi phí của năm sau."
+        }
+       ]
+      },
+      {
+       "id": "r-b7-5",
+       "sign": "+",
+       "title": "Trả bằng tiền mặt cho chi phí kỳ trước",
+       "form": "B7",
+       "links": [
+        "f-dk-c3"
+       ],
+       "law": [
+        {
+         "doc": "N320",
+         "ref": "Điều 9 khoản 1 điểm c3",
+         "text": "Điều chỉnh giảm chi phí tại kỳ phát sinh thanh toán bằng tiền mặt."
+        }
+       ]
+      },
+      {
+       "id": "r-b7-6",
+       "sign": "+",
+       "title": "TSCĐ hình thành từ Quỹ KH&CN chuyển sang kinh doanh",
+       "form": "B7",
+       "links": [
+        "f-tnk-ts"
+       ],
+       "law": [
+        {
+         "doc": "T20",
+         "ref": "Điều 9 khoản 1",
+         "text": "Giá trị còn lại tính vào thu nhập khác."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r-b8",
+   "sign": "−",
+   "title": "B8. Điều chỉnh giảm lợi nhuận",
+   "formula": "B8 = B9 + B10 + B11 + B12",
+   "form": "B8",
+   "children": [
+    {
+     "id": "r-b9",
+     "sign": "−",
+     "title": "B9. Doanh thu đã tính thuế năm trước",
+     "form": "B9",
+     "links": [
+      "f-dt-tg",
+      "f-dt-ct"
+     ],
+     "note": "Là phần đảo lại của B2 năm trước. Lập bảng theo dõi chênh lệch tạm thời để không sót.",
+     "law": [
+      {
+       "doc": "N320",
+       "ref": "Điều 8 khoản 2, 3",
+       "text": "Doanh thu đã tính thuế ở kỳ trước theo thời điểm của luật thuế, nay kế toán mới ghi nhận."
+      }
+     ]
+    },
+    {
+     "id": "r-b10",
+     "sign": "−",
+     "title": "B10. Chi phí của doanh thu điều chỉnh tăng",
+     "form": "B10",
+     "links": [
+      "f-kt-7"
+     ],
+     "note": "Đi cặp với B2. Tăng doanh thu mà quên giá vốn là tự nộp thừa thuế.",
+     "law": [
+      {
+       "doc": "L67",
+       "ref": "Điều 9",
+       "text": "Doanh thu đã tính thuế thì chi phí tương ứng được trừ."
+      },
+      {
+       "doc": "N320",
+       "ref": "Điều 10 khoản 7 điểm b",
+       "text": "Được trích trước chi phí tương ứng doanh thu đã ghi nhận."
+      }
+     ]
+    },
+    {
+     "id": "r-b11",
+     "sign": "−",
+     "title": "B11. Lãi vay vượt trần kỳ trước chuyển sang",
+     "form": "B11",
+     "links": [
+      "f-lk-30"
+     ],
+     "example": "Trần năm nay 6 tỷ, lãi vay thuần năm nay 4,5 tỷ, phần vượt năm trước 2 tỷ: B11 = 1,5 tỷ, còn 0,5 tỷ chuyển tiếp.",
+     "law": [
+      {
+       "doc": "N255",
+       "ref": "Điều 16 khoản 3 điểm b",
+       "text": "Dùng khi kỳ này còn dư trần 30%, trong 05 năm liên tục."
+      }
+     ]
+    },
+    {
+     "id": "r-b12",
+     "sign": "−",
+     "title": "B12. Điều chỉnh giảm khác",
+     "form": "B12",
+     "children": [
+      {
+       "id": "r-b12a",
+       "sign": "−",
+       "title": "B12a. Chi R&D được trừ bổ sung",
+       "form": "B12a, nằm trong B12",
+       "links": [
+        "f-dk-rd"
+       ],
+       "law": [
+        {
+         "doc": "N320",
+         "ref": "Điều 9 khoản 1 điểm a1, a2",
+         "text": "Tổng tối đa 200% chi phí thực tế và không được làm doanh nghiệp lỗ."
+        }
+       ]
+      },
+      {
+       "id": "r-b12-1",
+       "sign": "−",
+       "title": "Lãi tỷ giá đánh giá lại tiền, phải thu",
+       "form": "B12",
+       "links": [
+        "f-tnk-h"
+       ],
+       "law": [
+        {
+         "doc": "N320",
+         "ref": "Điều 3 khoản 3 điểm h3",
+         "text": "Không tính vào thu nhập chịu thuế."
+        }
+       ]
+      },
+      {
+       "id": "r-b12-2",
+       "sign": "−",
+       "title": "Hoàn nhập dự phòng, trích trước đã bị loại",
+       "form": "B12",
+       "links": [
+        "f-kt-5",
+        "f-kt-7"
+       ],
+       "note": "Cách xử lý này suy ra từ nguyên tắc không đánh thuế hai lần, Nghị định không có câu nêu đích danh. Cần giữ tờ khai năm trước để chứng minh đã loại.",
+       "law": [
+        {
+         "doc": "N320",
+         "ref": "Điều 10 khoản 5, 7",
+         "text": "Năm trước không được trừ nên năm nay hoàn nhập không phải chịu thuế lần nữa; chi phí đã đủ hồ sơ được trừ."
+        }
+       ]
+      },
+      {
+       "id": "r-b12-3",
+       "sign": "−",
+       "title": "Lỗ tỷ giá năm trước đã loại nay thực hiện",
+       "form": "B12",
+       "links": [
+        "f-kt-16"
+       ],
+       "law": [
+        {
+         "doc": "N320",
+         "ref": "Điều 10 khoản 16 điểm b",
+         "text": "Chênh lệch được trừ là tỷ giá lúc phát sinh so với lúc ghi nhận ban đầu."
+        }
+       ]
+      },
+      {
+       "id": "r-b12-4",
+       "sign": "−",
+       "title": "Chi phí thuế cho trừ mà kế toán chưa ghi",
+       "form": "B12",
+       "links": [
+        "f-tnk-o"
+       ],
+       "law": [
+        {
+         "doc": "N320",
+         "ref": "Điều 3 khoản 3 điểm o3",
+         "text": "Ví dụ bên nhận tài sản góp vốn, điều chuyển được khấu hao theo giá đánh giá lại."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r-b13",
+   "sign": "=",
+   "title": "B13. Thu nhập chịu thuế",
+   "formula": "B13 = A1 + B1 − B8 = B14 + B15",
+   "form": "B13, B14, B15",
+   "links": [
+    "f-tnct",
+    "f-bds"
+   ],
+   "note": "B15 là phần bất động sản, tách sang mục D vì thuế suất và quy tắc bù trừ khác.",
+   "law": [
+    {
+     "doc": "L67",
+     "ref": "Điều 7 khoản 2",
+     "text": "Phải bằng kết quả tính xuôi: Doanh thu − Chi phí được trừ + Thu nhập khác."
+    }
+   ]
+  },
+  {
+   "id": "r-c",
+   "title": "C. Thuế của hoạt động kinh doanh",
+   "formula": "C17 = C9 − C10 − C14 − C15 − C16",
+   "children": [
+    {
+     "id": "r-c2",
+     "sign": "−",
+     "title": "C2. Thu nhập miễn thuế",
+     "form": "C2",
+     "links": [
+      "f-mt",
+      "f-mt-7"
+     ],
+     "note": "Thu nhập miễn thuế phải tính theo số thuần, đã trừ chi phí liên quan. Cổ tức khai ở đây thì không khai ở B12.",
+     "law": [
+      {
+       "doc": "L67",
+       "ref": "Điều 4; Điều 7 khoản 1",
+       "text": "Trừ khi xác định thu nhập tính thuế."
+      }
+     ]
+    },
+    {
+     "id": "r-c3",
+     "sign": "−",
+     "title": "C3. Chuyển lỗ và bù trừ lỗ",
+     "formula": "C3 = C3a + C3b",
+     "form": "C3a, C3b",
+     "links": [
+      "f-lo",
+      "f-bt-2"
+     ],
+     "law": [
+      {
+       "doc": "L67",
+       "ref": "Điều 16",
+       "text": "Tối đa 05 năm liên tục."
+      },
+      {
+       "doc": "N320",
+       "ref": "Điều 6 khoản 3",
+       "text": "C3b: lỗ bất động sản không bù vào thu nhập đang hưởng ưu đãi."
+      }
+     ]
+    },
+    {
+     "id": "r-c4",
+     "sign": "=",
+     "title": "C4. Thu nhập tính thuế",
+     "formula": "C4 = C1 − C2 − C3",
+     "form": "C4",
+     "links": [
+      "f-tntt"
+     ],
+     "law": [
+      {
+       "doc": "L67",
+       "ref": "Điều 7 khoản 1",
+       "text": "Công thức thu nhập tính thuế."
+      }
+     ]
+    },
+    {
+     "id": "r-c5",
+     "sign": "−",
+     "title": "C5. Trích Quỹ KH&CN",
+     "form": "C5",
+     "links": [
+      "f-quy"
+     ],
+     "note": "Nhiều hướng dẫn cũ trên mạng vẫn ghi 10%, là mức của luật trước.",
+     "law": [
+      {
+       "doc": "L67",
+       "ref": "Điều 17 khoản 1",
+       "text": "Tối đa 20% thu nhập tính thuế."
+      }
+     ]
+    },
+    {
+     "id": "r-c9",
+     "sign": "×",
+     "title": "C6 đến C9. Nhân thuế suất",
+     "formula": "C6 = C4 − C5 = C7 + C8; C9 = C7 × C7a + C8 × C8a",
+     "form": "C6, C7, C7a, C8, C8a, C9",
+     "links": [
+      "f-ts",
+      "f-ts-dk"
+     ],
+     "law": [
+      {
+       "doc": "L67",
+       "ref": "Điều 10",
+       "text": "20%, 15%, 17% hoặc mức riêng của dầu khí, tài nguyên quý hiếm."
+      }
+     ]
+    },
+    {
+     "id": "r-c10",
+     "sign": "−",
+     "title": "C10. Ưu đãi thuế",
+     "formula": "C10 = C11 + C12 + C13",
+     "form": "C11 thuế suất, C12 miễn, C13 giảm",
+     "links": [
+      "f-ud",
+      "f-ud-ts",
+      "f-ud-mg",
+      "f-ud-khac"
+     ],
+     "law": [
+      {
+       "doc": "L67",
+       "ref": "Điều 13, 14, 15",
+       "text": "Chênh lệch do thuế suất ưu đãi, số thuế miễn, số thuế giảm."
+      }
+     ]
+    },
+    {
+     "id": "r-c14",
+     "sign": "−",
+     "title": "C14. Miễn, giảm theo Hiệp định",
+     "form": "C14",
+     "note": "Hiệp định không có trong Project nên sơ đồ không nêu điều khoản.",
+     "law": [
+      {
+       "doc": "T89",
+       "ref": "Chỉ tiêu C14",
+       "text": "Số thuế miễn, giảm theo Hiệp định tránh đánh thuế hai lần."
+      }
+     ]
+    },
+    {
+     "id": "r-c15",
+     "sign": "−",
+     "title": "C15. Miễn, giảm theo từng thời kỳ",
+     "form": "C15",
+     "links": [
+      "f-g30"
+     ],
+     "law": [
+      {
+       "doc": "N398",
+       "ref": "Điều 3",
+       "text": "Giảm 30% thuế phải nộp năm 2026, 2027 khi doanh thu năm không quá 10 tỷ đồng, tính sau ưu đãi."
+      }
+     ]
+    },
+    {
+     "id": "r-c16",
+     "sign": "−",
+     "title": "C16. Thuế nước ngoài được trừ",
+     "form": "C16",
+     "links": [
+      "f-nn"
+     ],
+     "law": [
+      {
+       "doc": "N320",
+       "ref": "Điều 12 khoản 2",
+       "text": "Không vượt số thuế tính theo luật Việt Nam."
+      }
+     ]
+    },
+    {
+     "id": "r-c17",
+     "sign": "=",
+     "title": "C17. Thuế kinh doanh phải nộp",
+     "formula": "C17 = C9 − C10 − C14 − C15 − C16",
+     "form": "C17, chuyển sang E1",
+     "links": [
+      "f-root"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r-d",
+   "title": "D. Thuế chuyển nhượng bất động sản",
+   "formula": "D3 = D1 − D2; D5 = D3 − D4; D8 = D6 − D7",
+   "form": "D1 đến D8",
+   "links": [
+    "f-bds",
+    "f-ud-10-tg"
+   ],
+   "law": [
+    {
+     "doc": "N320",
+     "ref": "Điều 16",
+     "text": "Thu nhập tính thuế × 20%."
+    },
+    {
+     "doc": "N320",
+     "ref": "Điều 6 khoản 2, 3",
+     "text": "D2b: lỗ kinh doanh bù vào lãi bất động sản."
+    },
+    {
+     "doc": "N320",
+     "ref": "Điều 19 khoản 2 điểm b",
+     "text": "D7: nhà ở xã hội được hưởng 10%."
+    }
+   ]
+  },
+  {
+   "id": "r-e",
+   "sign": "=",
+   "title": "E, G, I. Quyết toán và số còn phải nộp",
+   "formula": "E = E1 + E2 + E5; G = tổng tạm nộp; I = E − G",
+   "children": [
+    {
+     "id": "r-e5",
+     "sign": "+",
+     "title": "E5, E6. Thuế từ xử lý Quỹ KH&CN",
+     "form": "E5, E6",
+     "links": [
+      "f-quy-1"
+     ],
+     "law": [
+      {
+       "doc": "L67",
+       "ref": "Điều 17 khoản 2",
+       "text": "Dùng không hết 70% hoặc sai mục đích: nộp lại thuế và lãi."
+      }
+     ]
+    },
+    {
+     "id": "r-g",
+     "sign": "−",
+     "title": "G. Thuế đã tạm nộp",
+     "form": "G1 đến G5",
+     "links": [
+      "f-nop-1",
+      "f-bds-ud"
+     ],
+     "law": [
+      {
+       "doc": "X252",
+       "ref": "Điều 24",
+       "text": "Tổng 4 quý không thấp hơn 80% thuế quyết toán."
+      },
+      {
+       "doc": "N320",
+       "ref": "Điều 17 khoản 1 điểm c",
+       "text": "G5: tạm nộp 1% khi thu tiền theo tiến độ bất động sản."
+      }
+     ]
+    },
+    {
+     "id": "r-i",
+     "sign": "=",
+     "title": "I. Còn phải nộp",
+     "form": "I1, I2",
+     "formula": "I = E − G",
+     "links": [
+      "f-nop"
+     ],
+     "note": "I âm là nộp thừa, xử lý bù trừ hoặc hoàn theo pháp luật quản lý thuế."
+    }
+   ]
+  }
+ ]
+}

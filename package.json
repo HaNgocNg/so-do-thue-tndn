@@ -1,0 +1,9 @@
+{
+  "name": "so-do-thue-tndn",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "seed": "node scripts/tao-seed.mjs",
+    "kiem-tra": "node --test scripts/kiem-tra.mjs"
+  }
+}

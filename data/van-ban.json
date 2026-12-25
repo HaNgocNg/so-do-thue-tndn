@@ -1,0 +1,90 @@
+[
+ {
+  "code": "L67",
+  "name": "Luật Thuế TNDN 67/2025/QH15",
+  "short": "Luật",
+  "in_project": true,
+  "summary": "Hiệu lực 01/10/2025, áp dụng từ kỳ 2025. Bản trong Project là văn bản gốc, chưa hợp nhất các luật sửa đổi.",
+  "url": null
+ },
+ {
+  "code": "N320",
+  "name": "Nghị định 320/2025/NĐ-CP",
+  "short": "Nghị định 320",
+  "in_project": true,
+  "summary": "Hiệu lực 15/12/2025. Quy định chi tiết Luật Thuế TNDN.",
+  "url": null
+ },
+ {
+  "code": "N441",
+  "name": "Nghị định 441/2026/NĐ-CP",
+  "short": "Nghị định 441",
+  "in_project": true,
+  "summary": "Hiệu lực 14/12/2026. Sửa Nghị định 320: chứng từ, thanh toán, ưu đãi công nghệ cao, địa bàn.",
+  "url": null
+ },
+ {
+  "code": "T20",
+  "name": "Thông tư 20/2026/TT-BTC",
+  "short": "Thông tư 20",
+  "in_project": true,
+  "summary": "Hiệu lực 12/3/2026. Hồ sơ chi phí, thời điểm doanh thu, nhà thầu nước ngoài.",
+  "url": null
+ },
+ {
+  "code": "N255",
+  "name": "Nghị định 255/2026/NĐ-CP",
+  "short": "Nghị định 255",
+  "in_project": true,
+  "summary": "Hiệu lực 01/7/2026, áp dụng từ kỳ 2026. Giao dịch liên kết, thay Nghị định 132/2020.",
+  "url": null
+ },
+ {
+  "code": "N398",
+  "name": "Nghị định 398/2026/NĐ-CP",
+  "short": "Nghị định 398",
+  "in_project": true,
+  "summary": "Hiệu lực 29/10/2026. Giảm 30% thuế cho năm 2026, 2027.",
+  "url": null
+ },
+ {
+  "code": "N181",
+  "name": "Nghị định 181/2025/NĐ-CP",
+  "short": "Nghị định 181",
+  "in_project": true,
+  "summary": "Thuế GTGT: chứng từ thanh toán không dùng tiền mặt.",
+  "url": null
+ },
+ {
+  "code": "N81",
+  "name": "Nghị định 81/2018/NĐ-CP",
+  "short": "Nghị định 81",
+  "in_project": true,
+  "summary": "Hạn mức khuyến mại.",
+  "url": null
+ },
+ {
+  "code": "T89",
+  "name": "Mẫu 03/TNDN, Thông tư 89/2026/TT-BTC",
+  "short": "Thông tư 89",
+  "in_project": false,
+  "summary": "Mã chỉ tiêu tờ khai quyết toán 2026.",
+  "url": "https://luatvietnam.vn/bieu-mau/mau-so-03-tndnmau-to-khai-quyet-toan-thue-thu-nhap-doanh-nghiep-571-107591-article.html"
+ },
+ {
+  "code": "X141",
+  "name": "Nghị định 141/2026/NĐ-CP",
+  "short": "Nghị định 141",
+  "in_project": false,
+  "summary": "Miễn thuế khi doanh thu năm không quá 1 tỷ đồng.",
+  "url": "https://einvoice.vn/tin-tuc/nghi-dinh-141-2026-nd-cp-dieu-chinh-chinh-sach-thue-hkd-cnkd"
+ },
+ {
+  "code": "X252",
+  "name": "Nghị định 252/2026/NĐ-CP",
+  "short": "Nghị định 252",
+  "in_project": false,
+  "summary": "Tạm nộp, quyết toán theo Luật Quản lý thuế 108/2025.",
+  "url": "https://kpmg.com/vn/vi/insights/2026/07/decree-252-on-tax-administration.html"
+ }
+]

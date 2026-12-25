@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sơ đồ thuế TNDN</title>
+<meta name="claude:search" content="Sơ đồ tư duy tương tác về thuế thu nhập doanh nghiệp Việt Nam: chiều xuôi từ doanh thu đến thuế phải nộp, chiều ngược từ lợi nhuận kế toán qua các chỉ tiêu tờ khai 03/TNDN, mỗi nhánh gắn điều khoản luật. Có tìm kiếm và bảng thử số. Mind map CIT Vietnam.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;800&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- 1. Đầu trang: tên, ô tìm kiếm, các thẻ chuyển màn hình -->
+<header>
+  <h1>Sơ đồ thuế TNDN</h1>
+  <div class="tim">
+    <input id="o-tim" type="search" placeholder="Tìm: lãi vay, B4, Điều 10…" aria-label="Tìm trong hai sơ đồ" autocomplete="off">
+    <ul id="kq-tim" hidden></ul>
+  </div>
+  <nav aria-label="Màn hình">
+    <button data-man="xuoi">Chiều xuôi</button>
+    <button data-man="nguoc">Chiều ngược</button>
+    <button data-man="thu-so">Thử số</button>
+    <button data-man="van-ban">Văn bản</button>
+  </nav>
+</header>
+
+<!-- 2. Dải công thức: bấm vào thành phần nào thì sơ đồ nhảy tới nhánh đó -->
+<div id="cong-thuc" aria-label="Công thức"></div>
+
+<main>
+  <!-- 3. Màn hình sơ đồ (dùng chung cho chiều xuôi và chiều ngược) -->
+  <section id="man-so-do">
+    <div id="khung" aria-label="Sơ đồ tư duy">
+      <div id="lop"><svg id="day" aria-hidden="true"></svg></div>
+    </div>
+    <div id="dan-y" hidden></div>
+    <div class="nut-so-do">
+      <button id="nut-kieu">Dàn ý</button>
+      <button id="nut-mo">Mở hết</button>
+      <button id="nut-gon">Thu gọn</button>
+      <button id="nut-nho" class="vuong" aria-label="Thu nhỏ">−</button>
+      <button id="nut-to" class="vuong" aria-label="Phóng to">+</button>
+    </div>
+    <aside id="chi-tiet" aria-live="polite"></aside>
+  </section>
+
+  <!-- 4. Màn hình thử số: js/thu-so.js tính lại mỗi khi gõ -->
+  <section id="man-thu-so" class="cuon" hidden></section>
+
+  <!-- 5. Màn hình văn bản căn cứ -->
+  <section id="man-van-ban" class="cuon" hidden></section>
+</main>
+
+<footer>
+  <span id="nguon">Đang tải dữ liệu…</span>
+  <button id="nut-tk" hidden>Đăng nhập</button>
+</footer>
+
+<dialog id="hop-dn">
+  <form id="form-dn">
+    <h2>Đăng nhập để ghi chú</h2>
+    <label for="dn-email">Email</label>
+    <input id="dn-email" type="email" autocomplete="username" required>
+    <label for="dn-mk">Mật khẩu</label>
+    <input id="dn-mk" type="password" autocomplete="current-password" required>
+    <p id="dn-loi" role="alert"></p>
+    <button type="submit" class="chinh">Đăng nhập</button>
+    <button type="button" id="dn-dong">Đóng</button>
+  </form>
+</dialog>
+
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

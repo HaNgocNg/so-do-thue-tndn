@@ -1,0 +1,2635 @@
+{
+ "id": "f-root",
+ "sign": "=",
+ "title": "Thuế TNDN phải nộp",
+ "formula": "[(Doanh thu − Chi phí được trừ + Thu nhập khác) − (Thu nhập miễn thuế + Lỗ được chuyển) − Quỹ KH&CN] × Thuế suất − Thuế được miễn, giảm − Thuế đã nộp ở nước ngoài",
+ "note": "Đọc sơ đồ từ trên xuống đúng thứ tự công thức. Mỗi nhánh cấp 1 là một thành phần của công thức; dấu + − × = ở đầu ô cho biết nó cộng, trừ, nhân hay là kết quả.",
+ "law": [
+  {
+   "doc": "L67",
+   "ref": "Điều 6",
+   "text": "Căn cứ tính thuế là thu nhập tính thuế và thuế suất."
+  },
+  {
+   "doc": "L67",
+   "ref": "Điều 7 khoản 1, 2",
+   "text": "Thu nhập tính thuế = Thu nhập chịu thuế − (Thu nhập được miễn thuế + Các khoản lỗ được kết chuyển). Thu nhập chịu thuế = Doanh thu − Các khoản chi được trừ + Các khoản thu nhập khác, kể cả thu nhập nhận được ở ngoài Việt Nam."
+  },
+  {
+   "doc": "L67",
+   "ref": "Điều 11 khoản 1",
+   "text": "Thuế phải nộp = Thu nhập tính thuế × Thuế suất, trừ trường hợp nộp theo tỷ lệ % trên doanh thu."
+  }
+ ],
+ "children": [
+  {
+   "id": "f-nnt",
+   "title": "Ai nộp thuế, kỳ nào",
+   "law": [
+    {
+     "doc": "L67",
+     "ref": "Điều 2; Điều 5",
+     "text": "Xác định người nộp thuế và kỳ tính thuế trước khi tính bất kỳ con số nào."
+    }
+   ],
+   "children": [
+    {
+     "id": "f-nnt-vn",
+     "title": "Doanh nghiệp, tổ chức thành lập tại Việt Nam",
+     "law": [
+      {
+       "doc": "N320",
+       "ref": "Điều 2 khoản 1",
+       "text": "Gồm doanh nghiệp theo các luật chuyên ngành, đơn vị sự nghiệp, hợp tác xã và liên hiệp hợp tác xã, tổ chức theo Luật Các tổ chức tín dụng, tổ chức khác có hoạt động sản xuất kinh doanh. Nộp thuế trên thu nhập phát sinh cả trong và ngoài Việt Nam."
+      }
+     ]
+    },
+    {
+     "id": "f-nnt-nn",
+     "title": "Doanh nghiệp nước ngoài",
+     "links": [
+      "f-pp-nt"
+     ],
+     "law": [
+      {
+       "doc": "N320",
+       "ref": "Điều 2 khoản 1 điểm b",
+       "text": "b1: có cơ sở thường trú, nộp thuế trên thu nhập tại Việt Nam và thu nhập ngoài Việt Nam liên quan cơ sở đó. b2: có cơ sở thường trú nhưng thu nhập không liên quan cơ sở đó. b3: không có cơ sở thường trú. b4: thương mại điện tử, nền tảng số."
+      },
+      {
+       "doc": "N320",
+       "ref": "Điều 2 khoản 2",
+       "text": "Bên Việt Nam ký hợp đồng là người nộp thuế thay trong các trường hợp b2, b3, b4."
+      }
+     ]
+    },
+    {
+     "id": "f-nnt-cstt",
+     "title": "Cơ sở thường trú",
+     "note": "Khi áp dụng Hiệp định tránh đánh thuế hai lần, định nghĩa cơ sở thường trú trong Hiệp định có thể hẹp hơn nội luật. Cần đối chiếu từng Hiệp định.",
+     "law": [
+      {
+       "doc": "L67",
+       "ref": "Điều 2 khoản 3",
+       "text": "Sáu nhóm: chi nhánh, văn phòng điều hành, nhà máy, mỏ; địa điểm xây dựng, lắp đặt; cơ sở cung cấp dịch vụ; đại lý; đại diện ký hợp đồng hoặc thường xuyên giao hàng, cung ứng dịch vụ; nền tảng thương mại điện tử, nền tảng số."
+      },
+      {
+       "doc": "N320",
+       "ref": "Điều 2 khoản 3",
+       "text": "Quy định chi tiết cùng sáu nhóm trên."
+      }
+     ]
+    },
+    {
+     "id": "f-nnt-ky",
+     "title": "Kỳ tính thuế",
+     "law": [
+      {
+       "doc": "L67",
+       "ref": "Điều 5",
+       "text": "Theo năm dương lịch hoặc năm tài chính do doanh nghiệp chọn. Nếu chọn năm tài chính khác năm dương lịch thì thông báo cơ quan thuế quản lý trực tiếp trước khi thực hiện."
+      },
+      {
+       "doc": "N320",
+       "ref": "Điều 23 khoản 6 điểm b",
+       "text": "Kỳ của năm chuyển đổi không vượt quá 12 tháng."
+      }
+     ]
+    },
+    {
+     "id": "f-nnt-hl",
+     "title": "Văn bản áp dụng cho năm 2025, 2026",
+     "law": [
+      {
+       "doc": "L67",
+       "ref": "Điều 19 khoản 1",
+       "text": "Luật 67/2025/QH15 hiệu lực từ 01/10/2025, áp dụng từ kỳ tính thuế 2025."
+      },
+      {
+       "doc": "N320",
+       "ref": "Điều 24 khoản 1",
+       "text": "Nghị định 320 hiệu lực từ 15/12/2025, áp dụng từ kỳ 2025. Doanh nghiệp được chọn mốc áp dụng quy định về doanh thu, chi phí, ưu đãi, chuyển lỗ: từ đầu kỳ 2025, từ ngày Luật có hiệu lực hoặc từ ngày Nghị định có hiệu lực. Riêng thanh toán không dùng tiền mặt và chuyển nhượng vốn 2% áp dụng từ ngày Nghị định có hiệu lực."
+      },
+      {
+       "doc": "T20",
+       "ref": "Điều 10 khoản 1",
+       "text": "Thông tư 20 hiệu lực từ 12/3/2026, áp dụng từ kỳ 2025."
+      },
+      {
+       "doc": "N441",
+       "ref": "Điều 6",
+       "text": "Nghị định 441 hiệu lực từ 14/12/2026, áp dụng từ kỳ 2026. Phần ưu đãi công nghệ cao áp dụng từ 01/7/2026; phần địa bàn áp dụng từ 01/3/2026."
+      },
+      {
+       "doc": "N255",
+       "ref": "Điều 23",
+       "text": "Nghị định 255 về giao dịch liên kết hiệu lực từ 01/7/2026, áp dụng từ kỳ 2026, thay Nghị định 132/2020."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "f-dt",
+   "sign": "+",
+   "title": "Doanh thu",
+   "form": "Phụ lục kết quả kinh doanh kèm tờ khai; chênh lệch với kế toán đưa vào B2, B9",
+   "law": [
+    {
+     "doc": "L67",
+     "ref": "Điều 8 khoản 1",
+     "text": "Toàn bộ tiền bán hàng, tiền gia công, tiền cung ứng dịch vụ, kể cả trợ giá, phụ thu, phụ trội được hưởng, không phân biệt đã thu được tiền hay chưa."
+    }
+   ],
+   "children": [
+    {
+     "id": "f-dt-vat",
+     "title": "Doanh thu và thuế GTGT",
+     "law": [
+      {
+       "doc": "N320",
+       "ref": "Điều 8 khoản 1",
+       "text": "Nộp GTGT theo phương pháp khấu trừ: doanh thu không gồm thuế GTGT. Phương pháp trực tiếp: doanh thu gồm cả thuế GTGT."
+      }
+     ]
+    },
+    {
+     "id": "f-dt-tg",
+     "title": "Thời điểm xác định doanh thu",
+     "law": [
+      {
+       "doc": "N320",
+       "ref": "Điều 8 khoản 2",
+       "text": "Quy định thời điểm cho hàng hóa, dịch vụ và giao Bộ Tài chính quy định các trường hợp khác."
+      }
+     ],
+     "children": [
+      {
+       "id": "f-dt-tg-hh",
+       "title": "Bán hàng hóa",
+       "law": [
+        {
+         "doc": "N320",
+         "ref": "Điều 8 khoản 2 điểm a",
+         "text": "Thời điểm chuyển giao quyền sở hữu, quyền sử dụng hàng hóa cho người mua."
+        }
+       ]
+      },
+      {
+       "id": "f-dt-tg-dv",
+       "title": "Cung ứng dịch vụ",
+       "note": "Kế toán có thể ghi nhận theo tỷ lệ hoàn thành khi chưa nghiệm thu. Chênh lệch kỳ là nguồn điều chỉnh B2 hoặc B9 thường gặp.",
+       "law": [
+        {
+         "doc": "N320",
+         "ref": "Điều 8 khoản 2 điểm b",
+         "text": "Thời điểm hoàn thành dịch vụ hoặc hoàn thành từng phần việc cho người mua."
+        }
+       ]
+      },
+      {
+       "id": "f-dt-tg-xk",
+       "title": "Xuất khẩu, hàng không, xây dựng, điện nước",
+       "law": [
+        {
+         "doc": "T20",
+         "ref": "Điều 5 khoản 1",
+         "text": "Xuất khẩu: ngày chuyển giao quyền sở hữu theo hợp đồng; nếu không xác định được thì căn cứ quy định hải quan về xác định hàng xuất khẩu. Vận tải hàng không: khi hoàn thành dịch vụ vận chuyển. Xây dựng, lắp đặt: khi nghiệm thu, không phân biệt đã thu tiền. Điện, nước: ngày xác nhận chỉ số công tơ ghi trên hóa đơn."
+        }
+       ]
+      },
+      {
+       "id": "f-dt-tg-nn",
+       "title": "Chuyển nhượng của doanh nghiệp nước ngoài",
+       "law": [
+        {
+         "doc": "T20",
+         "ref": "Điều 5 khoản 2",
+         "text": "Chuyển nhượng vốn: khi hợp đồng chuyển nhượng ban đầu có hiệu lực. Chứng khoán, chứng chỉ tiền gửi: thời điểm chuyển nhượng. Hợp đồng tương lai: khi khớp lệnh hoặc khi đáo hạn."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "f-dt-db",
+     "title": "Trường hợp đặc thù",
+     "law": [
+      {
+       "doc": "N320",
+       "ref": "Điều 8 khoản 3",
+       "text": "Quy định doanh thu cho từng loại giao dịch, điểm a đến o."
+      }
+     ],
+     "children": [
+      {
+       "id": "f-dt-gc",
+       "title": "Gia công",
+       "law": [
+        {
+         "doc": "N320",
+         "ref": "Điều 8 khoản 3 điểm a",
+         "text": "Tiền thu về gia công, gồm tiền công, nhiên liệu, động lực, vật liệu phụ và chi phí khác phục vụ gia công."
+        }
+       ]
+      },
+      {
+       "id": "f-dt-tgop",
+       "title": "Trả góp, trả chậm",
+       "law": [
+        {
+         "doc": "N320",
+         "ref": "Điều 8 khoản 3 điểm b",
+         "text": "Tính theo giá bán trả tiền một lần, không gồm lãi trả góp, trả chậm."
+        },
+        {
+         "doc": "N320",
+         "ref": "Điều 3 khoản 3 điểm g1",
+         "text": "Phần lãi trả chậm, trả góp là thu nhập khác."
+        }
+       ]
+      },
+      {
+       "id": "f-dt-dl",
+       "title": "Đại lý bán đúng giá",
+       "law": [
+        {
+         "doc": "N320",
+         "ref": "Điều 8 khoản 3 điểm c",
+         "text": "Bên giao đại lý: tổng tiền bán hàng. Bên nhận đại lý: hoa hồng được hưởng."
+        }
+       ]
+      },
+      {
+       "id": "f-dt-nb",
+       "title": "Trao đổi, tiêu dùng nội bộ",
+       "law": [
+        {
+         "doc": "N320",
+         "ref": "Điều 8 khoản 3 điểm d",
+         "text": "Tính theo giá bán hàng cùng loại hoặc tương đương trên thị trường tại thời điểm phát sinh. Không gồm hàng dùng để tiếp tục quá trình sản xuất, kinh doanh."
+        }
+       ]
+      },
+      {
+       "id": "f-dt-ct",
+       "title": "Cho thuê tài sản thu tiền trước nhiều năm",
+       "note": "Chọn ghi nhận một lần thì phải trích trước đủ chi phí tương ứng, nếu không lợi nhuận tính thuế năm đầu bị đẩy lên quá cao.",
+       "law": [
+        {
+         "doc": "N320",
+         "ref": "Điều 8 khoản 3 điểm đ",
+         "text": "Được chọn: chia đều tiền trả trước cho số năm, hoặc ghi nhận toàn bộ một lần. Nếu đang hưởng ưu đãi mà chọn một lần thì thuế ưu đãi từng năm xác định bằng tổng thuế chia số năm trả trước."
+        }
+       ]
+      },
+      {
+       "id": "f-dt-gon",
+       "title": "Sân gôn, dịch vụ trả trước",
+       "law": [
+        {
+         "doc": "N320",
+         "ref": "Điều 8 khoản 3 điểm e, g",
+         "text": "Vé, thẻ theo ngày: tiền thu trong kỳ. Thẻ hội viên hoặc dịch vụ trả trước nhiều năm: chia theo số năm hoặc theo doanh thu trả một lần."
+        }
+       ]
+      },
+      {
+       "id": "f-dt-tc",
+       "title": "Ngân hàng, chứng khoán, bảo hiểm, phái sinh",
+       "law": [
+        {
+         "doc": "N320",
+         "ref": "Điều 8 khoản 3 điểm h",
+         "text": "Theo chế độ tài chính của tổ chức tín dụng, pháp luật chứng khoán, bảo hiểm. Tài chính phái sinh theo pháp luật kế toán và pháp luật liên quan."
+        }
+       ]
+      },
+      {
+       "id": "f-dt-xd",
+       "title": "Vận tải, xây dựng, lắp đặt",
+       "law": [
+        {
+         "doc": "N320",
+         "ref": "Điều 8 khoản 3 điểm i, k",
+         "text": "Vận tải: toàn bộ doanh thu vận chuyển trong kỳ. Xây dựng: giá trị công trình, hạng mục hoặc khối lượng nghiệm thu; có bao thầu vật tư thì gồm cả giá trị vật tư, không bao thầu thì không gồm."
+        }
+       ]
+      },
+      {
+       "id": "f-dt-bcc",
+       "title": "Hợp đồng BCC",
+       "law": [
+        {
+         "doc": "N320",
+         "ref": "Điều 8 khoản 3 điểm l; Điều 3 khoản 3 điểm p",
+         "text": "Chia doanh thu: doanh thu từng bên được chia. Chia sản phẩm: doanh thu của sản phẩm được chia. Chia lợi nhuận trước thuế: cử một bên xuất hóa đơn, ghi nhận, sau đó mỗi bên tự khai thuế. Chia lợi nhuận sau thuế: bên đại diện khai nộp thay các bên."
+        }
+       ]
+      },
+      {
+       "id": "f-dt-khac",
+       "title": "Dầu khí, trò chơi có thưởng",
+       "law": [
+        {
+         "doc": "N320",
+         "ref": "Điều 8 khoản 3 điểm m, n",
+         "text": "Dầu khí: toàn bộ giá trị sản lượng thực bán theo giao dịch sòng phẳng tại điểm giao nhận, không gồm GTGT. Casino, đặt cược: tiền thu gồm cả thuế tiêu thụ đặc biệt trừ tiền trả thưởng."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "f-cp",
+   "sign": "−",
+   "title": "Chi phí được trừ",
+   "formula": "Chi phí được trừ = Chi phí đáp ứng đủ điều kiện (Điều 9) − Khoản thuộc danh mục không được trừ (Điều 10)",
+   "law": [
+    {
+     "doc": "L67",
+     "ref": "Điều 9",
+     "text": "Khoản 1: điều kiện và danh mục được trừ. Khoản 2: danh mục không được trừ."
+    },
+    {
+     "doc": "N320",
+     "ref": "Điều 9; Điều 10",
+     "text": "Quy định chi tiết điều kiện và 23 nhóm chi không được trừ."
+    }
+   ],
+   "children": [
+    {
+     "id": "f-dk",
+     "title": "Ba điều kiện chung",
+     "links": [
+      "f-kt-1"
+     ],
+     "law": [
+      {
+       "doc": "N320",
+       "ref": "Điều 9 khoản 1",
+       "text": "Phải đáp ứng đồng thời điểm a, b và c. Thiếu một điều kiện là rơi vào Điều 10 khoản 1."
+      }
+     ],
+     "children": [
+      {
+       "id": "f-dk-a",
+       "title": "1. Thực tế phát sinh, liên quan kinh doanh",
+       "note": "Khi thanh tra, câu hỏi đầu tiên thường là khoản chi tạo ra lợi ích gì. Phí dịch vụ quản lý, tư vấn cần có kết quả công việc cụ thể chứ không chỉ hợp đồng và hóa đơn.",
+       "law": [
+        {
+         "doc": "L67",
+         "ref": "Điều 9 khoản 1 điểm a",
+         "text": "Khoản chi thực tế phát sinh liên quan đến hoạt động sản xuất, kinh doanh."
+        },
+        {
+         "doc": "N320",
+         "ref": "Điều 9 khoản 1 điểm a",
+         "text": "Gồm cả chi phí bổ sung được trừ cho hoạt động nghiên cứu và phát triển."
+        }
+       ]
+      },
+      {
+       "id": "f-dk-rd",
+       "title": "Chi phí R&D được trừ tới 200%",
+       "form": "Phần bổ sung: B12a",
+       "example": "Chi R&D thực tế 2 tỷ đồng: tổng được trừ tối đa 4 tỷ, trong đó phần bổ sung ngoài sổ kế toán tối đa 2 tỷ.",
+       "law": [
+        {
+         "doc": "N320",
+         "ref": "Điều 9 khoản 1 điểm a1, a2, a3",
+         "text": "Được trừ tối đa 200% chi phí thực tế của hoạt động R&D trong kỳ, không tính phần chi từ nguồn khác hoặc từ Quỹ KH&CN. Sau khi áp dụng mức bổ sung doanh nghiệp không được bị lỗ. Xác định chi phí R&D theo pháp luật khoa học, công nghệ."
+        }
+       ]
+      },
+      {
+       "id": "f-dk-b",
+       "title": "2. Đủ hóa đơn, chứng từ",
+       "law": [
+        {
+         "doc": "N320",
+         "ref": "Điều 9 khoản 1 điểm b",
+         "text": "Khoản chi có đủ hóa đơn, chứng từ theo quy định."
+        },
+        {
+         "doc": "N441",
+         "ref": "Điều 1 khoản 1",
+         "text": "Sửa điểm b: mua nông, lâm, thủy sản của người trực tiếp sản xuất, hàng thủ công, phế liệu của người trực tiếp thu nhặt, đồ dùng của hộ gia đình, cá nhân, hàng hóa dịch vụ của hộ, cá nhân kinh doanh dưới ngưỡng chịu thuế GTGT thì dùng chứng từ chi tiền và Bảng kê thu mua. Từ 05 triệu đồng/ngày/người bán phải thanh toán không dùng tiền mặt."
+        },
+        {
+         "doc": "T20",
+         "ref": "Điều 3 khoản 13 điểm a",
+         "text": "Bảng kê thu mua theo Mẫu 02/TNDN."
+        }
+       ]
+      },
+      {
+       "id": "f-dk-c",
+       "title": "3. Thanh toán không dùng tiền mặt từ 05 triệu đồng",
+       "law": [
+        {
+         "doc": "N320",
+         "ref": "Điều 9 khoản 1 điểm c",
+         "text": "Áp dụng cho từng lần mua và các khoản thanh toán khác từ 05 triệu đồng. Mua của một người bán nhiều lần trong ngày thì cộng dồn."
+        },
+        {
+         "doc": "N320",
+         "ref": "Điều 24 khoản 1 điểm b",
+         "text": "Áp dụng từ ngày 15/12/2025."
+        },
+        {
+         "doc": "N181",
+         "ref": "Quy định về chứng từ thanh toán không dùng tiền mặt",
+         "text": "Nghị định 320 dẫn chiếu sang pháp luật thuế GTGT. Nghị định 181 chấp nhận bù trừ công nợ, ủy quyền qua bên thứ ba khi quy định cụ thể trong hợp đồng và có đủ hồ sơ."
+        }
+       ],
+       "children": [
+        {
+         "id": "f-dk-c2",
+         "title": "Nhân viên mua hộ rồi hoàn lại",
+         "note": "Trả lại nhân viên bằng tiền mặt là lỗi hồ sơ dễ mắc nhất ở khoản này.",
+         "law": [
+          {
+           "doc": "N320",
+           "ref": "Điều 9 khoản 1 điểm c2",
+           "text": "Được trừ khi nhân viên thanh toán không dùng tiền mặt, có hóa đơn chứng từ, có quy chế hoặc quyết định ủy quyền và doanh nghiệp thanh toán lại cho nhân viên."
+          },
+          {
+           "doc": "T20",
+           "ref": "Điều 3 khoản 13 điểm b",
+           "text": "Hồ sơ gồm cả chứng từ không dùng tiền mặt khi doanh nghiệp trả lại cho nhân viên."
+          }
+         ]
+        },
+        {
+         "id": "f-dk-c3",
+         "title": "Chưa thanh toán tại thời điểm ghi nhận",
+         "law": [
+          {
+           "doc": "N320",
+           "ref": "Điều 9 khoản 1 điểm c3",
+           "text": "Vẫn được trừ. Nếu sau đó trả bằng tiền mặt thì điều chỉnh giảm chi phí tại kỳ phát sinh thanh toán bằng tiền mặt."
+          },
+          {
+           "doc": "T20",
+           "ref": "Điều 3 khoản 13 điểm c",
+           "text": "Cần có hợp đồng và biên bản bàn giao."
+          }
+         ]
+        },
+        {
+         "id": "f-dk-d",
+         "title": "Ngoại lệ vùng khó khăn",
+         "law": [
+          {
+           "doc": "N441",
+           "ref": "Điều 1 khoản 2 (bổ sung điểm d khoản 1 Điều 9)",
+           "text": "Không bắt buộc thanh toán không dùng tiền mặt khi người nhận có nơi ở hiện tại thuộc địa bàn khó khăn, đặc biệt khó khăn, trong ba trường hợp: mua hàng thuộc diện lập bảng kê; trả lương và khoản chi cho người lao động làm việc tại địa bàn đó; quỹ tín dụng nhân dân, tổ chức tài chính vi mô trả lãi cho cá nhân, hộ gia đình."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "f-dk-ts",
+       "title": "Thuê tài sản của cá nhân",
+       "law": [
+        {
+         "doc": "T20",
+         "ref": "Điều 3 khoản 13 điểm d",
+         "text": "Hồ sơ là hợp đồng thuê và chứng từ trả tiền. Nếu hợp đồng thỏa thuận tiền thuê chưa gồm thuế và doanh nghiệp nộp thay thì phần thuế nộp thay được trừ khi có chứng từ nộp thuế."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "f-dt2",
+     "title": "Khoản chi khác vẫn được trừ",
+     "law": [
+      {
+       "doc": "L67",
+       "ref": "Điều 9 khoản 1 điểm b",
+       "text": "Mười hai nhóm, b1 đến b12."
+      },
+      {
+       "doc": "N320",
+       "ref": "Điều 9 khoản 2",
+       "text": "Quy định chi tiết, vẫn phải đáp ứng điều kiện hóa đơn và thanh toán."
+      },
+      {
+       "doc": "T20",
+       "ref": "Điều 3",
+       "text": "Thành phần hồ sơ từng khoản."
+      }
+     ],
+     "children": [
+      {
+       "id": "f-dt2-qp",
+       "title": "Quốc phòng, an ninh; đảng, đoàn thể",
+       "law": [
+        {
+         "doc": "N320",
+         "ref": "Điều 9 khoản 2 điểm a, b",
+         "text": "Chi giáo dục quốc phòng, dân quân tự vệ; chi hỗ trợ tổ chức đảng, tổ chức chính trị - xã hội trong doanh nghiệp."
+        },
+        {
+         "doc": "T20",
+         "ref": "Điều 3 khoản 1, 2",
+         "text": "Hồ sơ: quyết định nội bộ và văn bản xác nhận của cơ quan có thẩm quyền; quyết định thành lập hoặc quy chế của tổ chức, văn bản đề nghị hoặc kế hoạch kinh phí."
+        }
+       ]
+      },
+      {
+       "id": "f-dt2-dt",
+       "title": "Đào tạo nghề cho người lao động",
+       "law": [
+        {
+         "doc": "N320",
+         "ref": "Điều 9 khoản 2 điểm c",
+         "text": "Phải quy định trong hợp đồng lao động, thỏa ước hoặc quy chế tài chính."
+        },
+        {
+         "doc": "T20",
+         "ref": "Điều 3 khoản 3",
+         "text": "Hồ sơ: quy định nội bộ, quyết định cử đi học, hồ sơ đăng ký học, văn bằng hoặc giấy xác nhận."
+        }
+       ]
+      },
+      {
+       "id": "f-dt2-hiv",
+       "title": "Phòng, chống HIV/AIDS",
+       "law": [
+        {
+         "doc": "N320",
+         "ref": "Điều 9 khoản 2 điểm d",
+         "text": "Chi đào tạo, truyền thông, tư vấn, xét nghiệm, hỗ trợ người lao động nhiễm HIV."
+        },
+        {
+         "doc": "T20",
+         "ref": "Điều 3 khoản 4",
+         "text": "Cần có quy định, quy chế nội bộ."
+        }
+       ]
+      },
+      {
+       "id": "f-dt2-tt",
+       "title": "Tài trợ đúng đối tượng",
+       "links": [
+        "f-kt-17"
+       ],
+       "law": [
+        {
+         "doc": "N320",
+         "ref": "Điều 9 khoản 2 điểm đ",
+         "text": "Giáo dục; y tế; văn hóa; thiên tai, dịch bệnh; nhà đại đoàn kết, nhà tình nghĩa, nhà cho đối tượng chính sách; chương trình cho địa bàn đặc biệt khó khăn; nghiên cứu khoa học, đổi mới sáng tạo, chuyển đổi số."
+        },
+        {
+         "doc": "T20",
+         "ref": "Điều 3 khoản 5",
+         "text": "Biên bản xác nhận khoản tài trợ theo Mẫu 01/TNDN."
+        }
+       ]
+      },
+      {
+       "id": "f-dt2-kh",
+       "title": "Nghiên cứu khoa học, chuyển đổi số",
+       "links": [
+        "f-dk-rd"
+       ],
+       "law": [
+        {
+         "doc": "N320",
+         "ref": "Điều 9 khoản 2 điểm e",
+         "text": "Xác định theo pháp luật khoa học, công nghệ, đổi mới sáng tạo và chuyển đổi số."
+        }
+       ]
+      },
+      {
+       "id": "f-dt2-tth",
+       "title": "Tổn thất do thiên tai, bất khả kháng",
+       "law": [
+        {
+         "doc": "N320",
+         "ref": "Điều 9 khoản 2 điểm g",
+         "text": "Được trừ phần tổn thất không được bồi thường. Tiền bồi thường nhận khác kỳ mà chưa trừ vào tổn thất thì tính vào thu nhập khác của kỳ nhận."
+        },
+        {
+         "doc": "T20",
+         "ref": "Điều 3 khoản 7",
+         "text": "Biên bản kiểm kê, bảng kê xuất nhập tồn, hồ sơ bồi thường."
+        }
+       ]
+      },
+      {
+       "id": "f-dt2-bp",
+       "title": "Người biệt phái tại tổ chức tín dụng yếu kém",
+       "law": [
+        {
+         "doc": "N320",
+         "ref": "Điều 9 khoản 2 điểm h",
+         "text": "Chi cho người biệt phái tham gia quản trị, điều hành tổ chức tín dụng được kiểm soát đặc biệt hoặc chuyển giao bắt buộc."
+        }
+       ]
+      },
+      {
+       "id": "f-dt2-i",
+       "title": "Chi phí chưa tương ứng doanh thu trong kỳ",
+       "links": [
+        "f-kt-22"
+       ],
+       "law": [
+        {
+         "doc": "N320",
+         "ref": "Điều 9 khoản 2 điểm i",
+         "text": "Chín loại vẫn được trừ dù chưa có doanh thu tương ứng. Đây là ngoại lệ của Điều 10 khoản 22."
+        }
+       ],
+       "children": [
+        {
+         "id": "f-i1",
+         "title": "Dự thầu không trúng; nghiên cứu sản phẩm mới",
+         "law": [
+          {
+           "doc": "N320",
+           "ref": "Điều 9 khoản 2 điểm i1, i2",
+           "text": "Chi phí dự thầu không trúng. Chi phí nghiên cứu thị trường, phát triển sản phẩm mới không thành công hoặc dừng, khi có báo cáo nghiên cứu gửi cơ quan quản lý hoặc lưu tại doanh nghiệp."
+          },
+          {
+           "doc": "T20",
+           "ref": "Điều 3 khoản 9 điểm a, b",
+           "text": "Thành phần hồ sơ."
+          }
+         ]
+        },
+        {
+         "id": "f-i3",
+         "title": "Tiền thuê đất, hạ tầng khi chưa hoạt động",
+         "law": [
+          {
+           "doc": "N320",
+           "ref": "Điều 9 khoản 2 điểm i3",
+           "text": "Áp dụng khi đất và hạ tầng là địa điểm, trụ sở sản xuất, kinh doanh của doanh nghiệp."
+          }
+         ]
+        },
+        {
+         "id": "f-i4",
+         "title": "Tài sản cho thuê chưa có khách",
+         "law": [
+          {
+           "doc": "N320",
+           "ref": "Điều 9 khoản 2 điểm i4",
+           "text": "Khấu hao, phân bổ trong thời gian chưa có khách thuê được trừ nếu chứng minh quyền sở hữu, sử dụng hợp pháp."
+          }
+         ]
+        },
+        {
+         "id": "f-i5",
+         "title": "Thành lập, khôi phục, hoàn trả mặt bằng",
+         "law": [
+          {
+           "doc": "N320",
+           "ref": "Điều 9 khoản 2 điểm i5",
+           "text": "Chi phí thành lập doanh nghiệp, chi nhánh; khôi phục sau tạm dừng; hoàn trả hiện trạng khi chấm dứt hoạt động."
+          }
+         ]
+        },
+        {
+         "id": "f-i6",
+         "title": "Marketing trước khi bán hàng",
+         "law": [
+          {
+           "doc": "N320",
+           "ref": "Điều 9 khoản 2 điểm i6",
+           "text": "Cần có báo cáo về chủ trương đầu tư sản xuất sản phẩm, dịch vụ."
+          }
+         ]
+        },
+        {
+         "id": "f-i7",
+         "title": "Hủy hàng tồn kho, tài sản, phế liệu",
+         "note": "Nên có ảnh, video và biên bản của đơn vị tiêu hủy. Hủy mà vẫn thu được phế liệu bán ra thì phải ghi nhận thu nhập.",
+         "law": [
+          {
+           "doc": "N320",
+           "ref": "Điều 9 khoản 2 điểm i7, i8, i9",
+           "text": "Hàng hỏng, hết hạn, lỗi mốt, lỗi kỹ thuật; vật tư không còn nhu cầu; tài sản hỏng; phế liệu, phế phẩm. Giá trị theo giá vốn trừ dự phòng đã lập, cộng chi phí hủy."
+          },
+          {
+           "doc": "T20",
+           "ref": "Điều 3 khoản 9 điểm g, h, i",
+           "text": "Quyết định hủy, biên bản kiểm kê, quyết định lập Hội đồng, quyết định xử lý của Hội đồng."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "f-dt2-cc",
+       "title": "Công trình công cộng; giảm phát thải; góp quỹ",
+       "law": [
+        {
+         "doc": "N320",
+         "ref": "Điều 9 khoản 2 điểm k, l, m",
+         "text": "Hỗ trợ công trình công cộng đồng thời phục vụ kinh doanh; chi phí giảm phát thải, giảm ô nhiễm liên quan kinh doanh; đóng góp bắt buộc vào quỹ do Chính phủ, Thủ tướng thành lập."
+        },
+        {
+         "doc": "T20",
+         "ref": "Điều 3 khoản 10, 11, 12",
+         "text": "Thành phần hồ sơ."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "f-kt",
+     "title": "23 nhóm chi không được trừ",
+     "form": "B4",
+     "law": [
+      {
+       "doc": "L67",
+       "ref": "Điều 9 khoản 2",
+       "text": "Danh mục khoản chi không được trừ, điểm a đến q."
+      },
+      {
+       "doc": "N320",
+       "ref": "Điều 10",
+       "text": "Chi tiết thành 23 khoản."
+      }
+     ],
+     "children": [
+      {
+       "id": "f-kt-1",
+       "title": "1. Không đủ điều kiện chung",
+       "law": [
+        {
+         "doc": "L67",
+         "ref": "Điều 9 khoản 2 điểm a",
+         "text": "Khoản chi không đáp ứng đủ điều kiện khoản 1."
+        },
+        {
+         "doc": "N320",
+         "ref": "Điều 10 khoản 1",
+         "text": "Không đáp ứng Điều 9 khoản 1."
+        }
+       ]
+      },
+      {
+       "id": "f-kt-2",
+       "title": "2. Tiền phạt hành chính",
+       "note": "Phạt vi phạm hợp đồng kinh tế là khoản khác, xử lý theo Điều 3 khoản 3 điểm l.",
+       "links": [
+        "f-tnk-l"
+       ],
+       "law": [
+        {
+         "doc": "L67",
+         "ref": "Điều 9 khoản 2 điểm b",
+         "text": "Tiền phạt do vi phạm hành chính."
+        },
+        {
+         "doc": "N320",
+         "ref": "Điều 10 khoản 2",
+         "text": "Giao thông, đăng ký kinh doanh, kế toán, thuế (gồm cả tiền chậm nộp) và phạt hành chính khác."
+        }
+       ]
+      },
+      {
+       "id": "f-kt-3",
+       "title": "3. Đã có nguồn khác bù đắp",
+       "law": [
+        {
+         "doc": "L67",
+         "ref": "Điều 9 khoản 2 điểm c; Điều 17 khoản 3",
+         "text": "Chi được bù đắp bằng nguồn khác; không hạch toán khoản chi từ Quỹ KH&CN vào chi phí được trừ."
+        },
+        {
+         "doc": "N320",
+         "ref": "Điều 10 khoản 3",
+         "text": "Gồm khoản đã chi từ Quỹ phát triển KH&CN hoặc Quỹ KH&CN, đổi mới sáng tạo, chuyển đổi số."
+        }
+       ]
+      },
+      {
+       "id": "f-kt-4",
+       "title": "4. Phần chi vượt mức",
+       "law": [
+        {
+         "doc": "L67",
+         "ref": "Điều 9 khoản 2 điểm d",
+         "text": "Phần chi vượt mức do Chính phủ quy định."
+        },
+        {
+         "doc": "N320",
+         "ref": "Điều 10 khoản 4",
+         "text": "Năm nhóm có trần."
+        }
+       ],
+       "children": [
+        {
+         "id": "f-kt-4a",
+         "title": "a. Chi phí quản lý công ty nước ngoài phân bổ",
+         "formula": "Trần = Doanh thu cơ sở thường trú tại VN × Tổng chi phí quản lý của công ty ở nước ngoài ÷ Tổng doanh thu toàn công ty",
+         "law": [
+          {
+           "doc": "N320",
+           "ref": "Điều 10 khoản 4 điểm a",
+           "text": "Phần phân bổ cho cơ sở thường trú vượt mức theo công thức không được trừ."
+          }
+         ]
+        },
+        {
+         "id": "f-kt-4b",
+         "title": "b. Thuê quản lý casino, trò chơi có thưởng",
+         "law": [
+          {
+           "doc": "N320",
+           "ref": "Điều 10 khoản 4 điểm b",
+           "text": "Phần vượt 4% doanh thu hoạt động này."
+          }
+         ]
+        },
+        {
+         "id": "f-kt-4c",
+         "title": "c. Lãi vay khi có giao dịch liên kết",
+         "links": [
+          "f-lk-30"
+         ],
+         "law": [
+          {
+           "doc": "N320",
+           "ref": "Điều 10 khoản 4 điểm c",
+           "text": "Theo pháp luật quản lý thuế về giao dịch liên kết."
+          }
+         ]
+        },
+        {
+         "id": "f-kt-4d",
+         "title": "d. Phúc lợi vượt 01 tháng lương bình quân",
+         "formula": "01 tháng lương bình quân = Quỹ tiền lương thực hiện trong năm ÷ 12 (hoặc số tháng hoạt động)",
+         "example": "Quỹ lương thực hiện 12 tỷ đồng, 12 tháng: trần 1 tỷ. Tổng chi phúc lợi 1,3 tỷ thì 300 triệu không được trừ.",
+         "note": "Lập một bảng tổng hợp phúc lợi cho cả năm. Nhiều khoản nằm rải rác ở chi phí nhân viên, công đoàn, bảo hiểm nên dễ sót.",
+         "law": [
+          {
+           "doc": "N320",
+           "ref": "Điều 10 khoản 4 điểm d",
+           "text": "Gồm hiếu hỷ, nghỉ mát, hỗ trợ điều trị, bổ sung kiến thức, hỗ trợ gia đình gặp thiên tai, thưởng con học giỏi, đi lại lễ tết, bảo hiểm tai nạn (trừ loại bắt buộc), bảo hiểm sức khỏe, bảo hiểm tự nguyện khác (trừ hưu trí bổ sung, hưu trí tự nguyện, nhân thọ) và phúc lợi khác. Quỹ lương thực hiện là số đã chi trả của năm quyết toán đến hạn nộp hồ sơ, không gồm dự phòng lương năm trước chi trong năm."
+          }
+         ]
+        },
+        {
+         "id": "f-kt-4dd",
+         "title": "đ. Hưu trí, nhân thọ vượt 05 triệu/tháng/người",
+         "law": [
+          {
+           "doc": "N320",
+           "ref": "Điều 10 khoản 4 điểm đ",
+           "text": "Phần vượt 05 triệu đồng/tháng/người cho hưu trí bổ sung, quỹ an sinh, hưu trí tự nguyện, nhân thọ. Phải ghi điều kiện và mức hưởng trong hồ sơ nội bộ. Không được trừ nếu chưa thực hiện đủ hoặc nợ bảo hiểm bắt buộc. Phần trích bảo hiểm bắt buộc vượt mức quy định cũng không được trừ."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "f-kt-5",
+       "title": "5. Dự phòng không đúng quy định",
+       "note": "Mức trích chi tiết nằm ở thông tư về trích lập dự phòng, chưa có trong Project. Kiểm toán thường yêu cầu trích theo rủi ro thực tế nên số kế toán hay cao hơn số thuế chấp nhận.",
+       "law": [
+        {
+         "doc": "L67",
+         "ref": "Điều 9 khoản 2 điểm đ",
+         "text": "Trích lập không đúng hoặc vượt mức."
+        },
+        {
+         "doc": "N320",
+         "ref": "Điều 10 khoản 5",
+         "text": "Dự phòng giảm giá hàng tồn kho, đầu tư tài chính, nợ khó đòi, bảo hành, rủi ro nghề nghiệp của doanh nghiệp thẩm định giá, kiểm toán."
+        }
+       ]
+      },
+      {
+       "id": "f-kt-6",
+       "title": "6. Khấu hao",
+       "law": [
+        {
+         "doc": "L67",
+         "ref": "Điều 9 khoản 2 điểm e",
+         "text": "Trích khấu hao không đúng hoặc vượt mức."
+        },
+        {
+         "doc": "N320",
+         "ref": "Điều 10 khoản 6",
+         "text": "Các trường hợp điểm a đến e."
+        }
+       ],
+       "children": [
+        {
+         "id": "f-kt-6a",
+         "title": "a. Tài sản không dùng cho kinh doanh",
+         "law": [
+          {
+           "doc": "N320",
+           "ref": "Điều 10 khoản 6 điểm a",
+           "text": "Không được trừ, trừ tài sản phục vụ người lao động: nhà ăn, nhà nghỉ giữa ca, trạm y tế, xe đưa đón, nhà ở trực tiếp cho người lao động, cơ sở đào tạo, nhà trẻ, khu thể thao..."
+          }
+         ]
+        },
+        {
+         "id": "f-kt-6b",
+         "title": "b, c. Không có giấy tờ, không theo dõi sổ sách",
+         "law": [
+          {
+           "doc": "N320",
+           "ref": "Điều 10 khoản 6 điểm b, c",
+           "text": "Không có giấy tờ chứng minh sở hữu (trừ thuê tài chính) hoặc không được quản lý, hạch toán trong sổ kế toán."
+          }
+         ]
+        },
+        {
+         "id": "f-kt-6d",
+         "title": "d, đ. Vượt mức, đã hết khấu hao",
+         "law": [
+          {
+           "doc": "N320",
+           "ref": "Điều 10 khoản 6 điểm d, đ",
+           "text": "Vượt mức của Bộ Tài chính; khấu hao nhanh phải bảo đảm kinh doanh có lãi. Công cụ, dụng cụ phân bổ tối đa 03 năm. Tài sản đã khấu hao hết không được trích tiếp, trừ khi được cho phép đánh giá lại."
+          }
+         ]
+        },
+        {
+         "id": "f-kt-6e1",
+         "title": "Ô tô từ 9 chỗ trở xuống trên 1,6 tỷ đồng",
+         "example": "Xe 2,4 tỷ, khấu hao 8 năm: kế toán 300 triệu/năm, thuế chấp nhận 200 triệu/năm, loại 100 triệu/năm.",
+         "links": [
+          "f-kt-12"
+         ],
+         "law": [
+          {
+           "doc": "N320",
+           "ref": "Điều 10 khoản 6 điểm e1",
+           "text": "Phần khấu hao ứng với nguyên giá vượt 1,6 tỷ đồng/xe không được trừ, trừ xe kinh doanh vận tải khách, du lịch, khách sạn, xe mẫu và lái thử của đơn vị kinh doanh ô tô. Khấu hao máy bay, du thuyền không dùng cho vận tải, du lịch, khách sạn không được trừ. Khi thanh lý, giá trị còn lại tính theo khấu hao kế toán."
+          }
+         ]
+        },
+        {
+         "id": "f-kt-6e2",
+         "title": "Công trình trên đất, tạm dừng tài sản",
+         "law": [
+          {
+           "doc": "N320",
+           "ref": "Điều 10 khoản 6 điểm e2, e3",
+           "text": "Công trình dùng chung chỉ được trừ phần diện tích phục vụ kinh doanh, và phải có giấy tờ đất hoặc hợp đồng thuê, mượn, hóa đơn xây dựng. Tạm dừng do mùa vụ dưới 09 tháng, sửa chữa, di dời, bảo trì dưới 12 tháng vẫn được trích khấu hao."
+          }
+         ]
+        },
+        {
+         "id": "f-kt-6e4",
+         "title": "Quyền sử dụng đất",
+         "law": [
+          {
+           "doc": "N320",
+           "ref": "Điều 10 khoản 6 điểm e4",
+           "text": "Đất lâu dài không được khấu hao, phân bổ. Đất có thời hạn được phân bổ theo thời hạn sử dụng. Mua nhà gắn với đất lâu dài phải tách riêng giá trị đất, không thấp hơn bảng giá đất."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "f-kt-7",
+       "title": "7. Trích trước không chi hết",
+       "note": "Trích trước cuối năm không có hợp đồng, báo giá hoặc biên bản nghiệm thu tạm thời là nhóm dễ bị loại.",
+       "law": [
+        {
+         "doc": "L67",
+         "ref": "Điều 9 khoản 2 điểm g",
+         "text": "Trích trước vào chi phí không đúng quy định."
+        },
+        {
+         "doc": "N320",
+         "ref": "Điều 10 khoản 7",
+         "text": "Trích trước theo kỳ hạn, chu kỳ mà hết kỳ hạn chưa chi hoặc chi không hết. Đã ghi nhận doanh thu nhưng chưa đủ chi phí thì được trích trước tương ứng và quyết toán lại khi kết thúc hợp đồng."
+        }
+       ]
+      },
+      {
+       "id": "f-kt-8",
+       "title": "8. Chi cho người lao động",
+       "law": [
+        {
+         "doc": "L67",
+         "ref": "Điều 9 khoản 2 điểm h",
+         "text": "Các khoản lương, thù lao không được trừ."
+        },
+        {
+         "doc": "N320",
+         "ref": "Điều 10 khoản 8",
+         "text": "Điểm a đến l."
+        }
+       ],
+       "children": [
+        {
+         "id": "f-kt-8a",
+         "title": "a. Đã hạch toán nhưng không chi, không chứng từ",
+         "law": [
+          {
+           "doc": "N320",
+           "ref": "Điều 10 khoản 8 điểm a",
+           "text": "Lương và khoản phải trả khác thực tế không chi trả hoặc không có chứng từ thanh toán."
+          }
+         ]
+        },
+        {
+         "id": "f-kt-8b",
+         "title": "b. Không ghi điều kiện, mức hưởng",
+         "law": [
+          {
+           "doc": "N320",
+           "ref": "Điều 10 khoản 8 điểm b",
+           "text": "Lương, thưởng phải ghi cụ thể trong hợp đồng lao động hoặc văn bản cử người của doanh nghiệp nước ngoài, thỏa ước, quy chế tài chính, quy chế thưởng. Được trừ học phí cho con người nước ngoài tới bậc THPT, tiền nhà ghi trong hợp đồng lao động, tiền nhà cho chuyên gia theo hợp đồng giữa hai doanh nghiệp."
+          }
+         ]
+        },
+        {
+         "id": "f-kt-8c",
+         "title": "c. Lương chưa chi, dự phòng lương 17%",
+         "example": "Quỹ lương thực hiện 10 tỷ đồng: dự phòng tối đa 1,7 tỷ.",
+         "law": [
+          {
+           "doc": "N320",
+           "ref": "Điều 10 khoản 8 điểm c",
+           "text": "Lương chưa chi khi hết hạn nộp hồ sơ quyết toán không được trừ, trừ quỹ lương dự phòng tối đa 17% quỹ lương thực hiện và không được làm doanh nghiệp bị lỗ. Sau 6 tháng từ ngày kết thúc kỳ mà chưa dùng hết thì giảm chi phí năm sau."
+          }
+         ]
+        },
+        {
+         "id": "f-kt-8d",
+         "title": "d. Lương chủ doanh nghiệp, thù lao không điều hành",
+         "law": [
+          {
+           "doc": "N320",
+           "ref": "Điều 10 khoản 8 điểm d",
+           "text": "Lương chủ doanh nghiệp tư nhân, chủ công ty TNHH một thành viên do cá nhân làm chủ; thù lao sáng lập viên, thành viên hội đồng không trực tiếp điều hành."
+          }
+         ]
+        },
+        {
+         "id": "f-kt-8dd",
+         "title": "đ. Trang phục",
+         "law": [
+          {
+           "doc": "N320",
+           "ref": "Điều 10 khoản 8 điểm đ",
+           "text": "Bằng hiện vật phải có hóa đơn, chứng từ. Bằng tiền tối đa 05 triệu đồng/người/năm."
+          }
+         ]
+        },
+        {
+         "id": "f-kt-8e",
+         "title": "e, g, h. Sáng kiến, nghỉ phép, công tác phí",
+         "law": [
+          {
+           "doc": "N320",
+           "ref": "Điều 10 khoản 8 điểm e, g, h",
+           "text": "Thưởng sáng kiến cần quy chế và hội đồng nghiệm thu. Phụ cấp đi nghỉ phép theo Bộ luật Lao động. Công tác phí cần hóa đơn, quyết định cử đi; từ 05 triệu đồng do cá nhân thanh toán bằng thẻ cần quy chế cho phép và doanh nghiệp hoàn trả. Khoán công tác phí theo quy chế được trừ."
+          }
+         ]
+        },
+        {
+         "id": "f-kt-8i",
+         "title": "i. Chi thêm cho lao động nữ, dân tộc thiểu số",
+         "links": [
+          "f-ud-nu"
+         ],
+         "law": [
+          {
+           "doc": "N320",
+           "ref": "Điều 10 khoản 8 điểm i",
+           "text": "Được trừ khi đúng đối tượng, đúng mục đích theo danh mục i1, i2."
+          }
+         ]
+        },
+        {
+         "id": "f-kt-8k",
+         "title": "k, l. Trợ cấp sai quy định, thẻ gôn",
+         "law": [
+          {
+           "doc": "N320",
+           "ref": "Điều 10 khoản 8 điểm k, l",
+           "text": "Trợ cấp mất việc, thôi việc, tai nạn lao động không đúng quy định; thẻ hội viên và chi phí chơi gôn."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "f-kt-9",
+       "title": "9. Lãi vay ứng với vốn điều lệ còn thiếu",
+       "example": "Vốn thiếu 5 tỷ, tổng vay nhiều khoản 20 tỷ, lãi 1,6 tỷ: loại 5/20 × 1,6 tỷ = 400 triệu.",
+       "law": [
+        {
+         "doc": "L67",
+         "ref": "Điều 9 khoản 2 điểm i",
+         "text": "Lãi vay ứng với phần vốn điều lệ còn thiếu; lãi vay đã ghi vào giá trị đầu tư."
+        },
+        {
+         "doc": "N320",
+         "ref": "Điều 10 khoản 9",
+         "text": "Khoản vay không lớn hơn vốn còn thiếu: loại toàn bộ lãi. Khoản vay lớn hơn và có nhiều khoản: loại theo tỷ lệ vốn thiếu trên tổng tiền vay. Chỉ một khoản vay: vốn thiếu × lãi suất × thời gian góp thiếu. Đã góp đủ vốn thì lãi vay để đầu tư vào doanh nghiệp khác được trừ."
+        }
+       ]
+      },
+      {
+       "id": "f-kt-10",
+       "title": "10. Lãi vay của bên không phải tổ chức tín dụng",
+       "note": "Bộ luật Dân sự chưa có trong Project. Theo hiểu biết chung, Điều 468 giới hạn 20%/năm. Cần kiểm tra lại văn bản gốc trước khi dùng.",
+       "law": [
+        {
+         "doc": "L67",
+         "ref": "Điều 9 khoản 2 điểm i",
+         "text": "Phần vượt mức theo Bộ luật Dân sự."
+        },
+        {
+         "doc": "N320",
+         "ref": "Điều 10 khoản 10",
+         "text": "Phần lãi vượt mức quy định tại Bộ luật Dân sự không được trừ."
+        }
+       ]
+      },
+      {
+       "id": "f-kt-11",
+       "title": "11. Chi phí thu hồi dầu khí vượt tỷ lệ",
+       "law": [
+        {
+         "doc": "L67",
+         "ref": "Điều 9 khoản 2 điểm k",
+         "text": "Phần vượt tỷ lệ thu hồi."
+        },
+        {
+         "doc": "N320",
+         "ref": "Điều 10 khoản 11",
+         "text": "Vượt tỷ lệ tại hợp đồng dầu khí; hợp đồng không quy định thì phần vượt 35%."
+        }
+       ]
+      },
+      {
+       "id": "f-kt-12",
+       "title": "12. Thuế GTGT, TNDN, TNCN, tiền chậm nộp",
+       "note": "Điểm mấu chốt với thuế nhà thầu là câu chữ hợp đồng: giá net hay gross. Hợp đồng gross mà bên Việt Nam vẫn gánh thuế thì phần thuế TNDN đó dễ bị loại.",
+       "law": [
+        {
+         "doc": "L67",
+         "ref": "Điều 9 khoản 2 điểm l",
+         "text": "Thuế GTGT đã khấu trừ, thuế TNDN, tiền chậm nộp."
+        },
+        {
+         "doc": "N320",
+         "ref": "Điều 10 khoản 12",
+         "text": "GTGT đầu vào đã khấu trừ hoặc hoàn; GTGT đầu vào xe từ 9 chỗ vượt mức; thuế TNDN, trừ thuế nộp thay nhà thầu nước ngoài khi hợp đồng quy định doanh thu chưa gồm thuế; thuế TNCN, trừ hợp đồng lương không gồm thuế; tiền chậm nộp. GTGT đầu vào chưa khấu trừ hết mà không được hoàn thì được tính vào chi phí, nhưng khi đó không được khấu trừ nữa."
+        }
+       ]
+      },
+      {
+       "id": "f-kt-13",
+       "title": "13. Nộp cấp trên, hội phí vượt mức",
+       "law": [
+        {
+         "doc": "N320",
+         "ref": "Điều 10 khoản 13",
+         "text": "Đóng góp hình thành chi phí quản lý cho cấp trên; đóng góp cho Hội vượt mức quy định của Hội."
+        }
+       ]
+      },
+      {
+       "id": "f-kt-14",
+       "title": "14. Điện, nước không đủ chứng từ",
+       "law": [
+        {
+         "doc": "N320",
+         "ref": "Điều 10 khoản 14",
+         "text": "Khi chủ nhà đứng tên hợp đồng điện, nước: thiếu hóa đơn và hợp đồng thuê, hoặc thiếu chứng từ thanh toán phù hợp lượng tiêu thụ."
+        }
+       ]
+      },
+      {
+       "id": "f-kt-15",
+       "title": "15. Thuê tài sản trả trước, quyền, lợi thế kinh doanh",
+       "law": [
+        {
+         "doc": "N320",
+         "ref": "Điều 10 khoản 15",
+         "text": "Tiền thuê vượt mức phân bổ theo số năm trả trước. Sửa chữa tài sản thuê; tài liệu kỹ thuật, bằng sáng chế, nhãn hiệu, lợi thế kinh doanh không phải tài sản cố định phân bổ tối đa 03 năm. Góp vốn bằng lợi thế kinh doanh, thương hiệu không được trừ."
+        }
+       ]
+      },
+      {
+       "id": "f-kt-16",
+       "title": "16. Lỗ tỷ giá đánh giá lại cuối kỳ",
+       "links": [
+        "f-tnk-h"
+       ],
+       "law": [
+        {
+         "doc": "N320",
+         "ref": "Điều 10 khoản 16",
+         "text": "Lỗ do đánh giá lại tiền mặt, tiền gửi, tiền đang chuyển, nợ phải thu gốc ngoại tệ không được trừ. Lỗ đánh giá lại nợ phải trả được trừ. Chênh lệch thực hiện trong kỳ được tính vào chi phí."
+        }
+       ]
+      },
+      {
+       "id": "f-kt-17",
+       "title": "17. Tài trợ ngoài danh mục",
+       "law": [
+        {
+         "doc": "L67",
+         "ref": "Điều 9 khoản 2 điểm n",
+         "text": "Khoản tài trợ, trừ nhóm b5 khoản 1."
+        },
+        {
+         "doc": "N320",
+         "ref": "Điều 10 khoản 17",
+         "text": "Ủng hộ địa phương, đoàn thể, từ thiện không thuộc Điều 9 khoản 2 điểm đ."
+        }
+       ]
+      },
+      {
+       "id": "f-kt-18",
+       "title": "18. Đầu tư xây dựng cơ bản",
+       "law": [
+        {
+         "doc": "L67",
+         "ref": "Điều 9 khoản 2 điểm o",
+         "text": "Chi đầu tư xây dựng trong giai đoạn hình thành tài sản cố định."
+        },
+        {
+         "doc": "N320",
+         "ref": "Điều 10 khoản 18",
+         "text": "Lãi vay giai đoạn đầu tư tính vào giá trị đầu tư, được bù trừ với lãi tiền gửi. Chi thường xuyên để duy trì hoạt động khi chưa có doanh thu được trừ nếu đủ điều kiện."
+        }
+       ]
+      },
+      {
+       "id": "f-kt-19",
+       "title": "19. Chi liên quan vốn chủ sở hữu",
+       "law": [
+        {
+         "doc": "L67",
+         "ref": "Điều 9 khoản 2 điểm o",
+         "text": "Chi liên quan trực tiếp đến tăng, giảm vốn chủ sở hữu."
+        },
+        {
+         "doc": "N320",
+         "ref": "Điều 10 khoản 19",
+         "text": "Phát hành cổ phiếu, cổ tức (trừ cổ phiếu thuộc loại nợ phải trả), mua cổ phiếu quỹ."
+        }
+       ]
+      },
+      {
+       "id": "f-kt-20",
+       "title": "20. Tiền cấp quyền khai thác khoáng sản vượt mức",
+       "law": [
+        {
+         "doc": "N320",
+         "ref": "Điều 10 khoản 20",
+         "text": "Vượt mức phải nộp hằng năm. Số nộp bổ sung sau quyết toán được trừ tại kỳ nộp."
+        }
+       ]
+      },
+      {
+       "id": "f-kt-21",
+       "title": "21. Ngân hàng, bảo hiểm, BT, BOT, BTO",
+       "law": [
+        {
+         "doc": "L67",
+         "ref": "Điều 9 khoản 2 điểm p",
+         "text": "Chi không đúng hoặc vượt mức của ngành đặc thù."
+        },
+        {
+         "doc": "N320",
+         "ref": "Điều 10 khoản 21",
+         "text": "BT, BOT, BTO được chọn phân bổ lãi vay theo doanh thu và phải áp dụng suốt hợp đồng; phần lãi thực tế vượt mức phân bổ chuyển kỳ sau."
+        }
+       ]
+      },
+      {
+       "id": "f-kt-22",
+       "title": "22. Không tương ứng doanh thu tính thuế",
+       "law": [
+        {
+         "doc": "L67",
+         "ref": "Điều 9 khoản 2 điểm m",
+         "text": "Khoản chi không tương ứng doanh thu tính thuế."
+        },
+        {
+         "doc": "N320",
+         "ref": "Điều 10 khoản 22",
+         "text": "Trừ các khoản tại Điều 9 khoản 2 điểm i."
+        }
+       ]
+      },
+      {
+       "id": "f-kt-23",
+       "title": "23. Trái pháp luật chuyên ngành",
+       "note": "Khuyến mại vượt 50% hoặc không thông báo có rủi ro bị loại theo khoản này. Kết nối giữa hai văn bản là nhận định của người soạn, Nghị định 320 không nêu đích danh khuyến mại.",
+       "law": [
+        {
+         "doc": "L67",
+         "ref": "Điều 9 khoản 2 điểm m",
+         "text": "Không đáp ứng điều kiện chi, nội dung chi theo luật chuyên ngành."
+        },
+        {
+         "doc": "N320",
+         "ref": "Điều 10 khoản 23",
+         "text": "Làm thêm giờ vượt mức; quảng cáo hàng bị cấm hoặc chưa đăng ký; chi không đúng, vượt mức chuyên ngành."
+        },
+        {
+         "doc": "N81",
+         "ref": "Điều 6 khoản 1, 2",
+         "text": "Ví dụ về mức chuyên ngành: giá trị khuyến mại tối đa 50% giá trị hàng được khuyến mại, trừ các ngoại lệ trong Điều này."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "f-lk",
+     "title": "Chi phí với bên liên kết",
+     "form": "B4, B6",
+     "law": [
+      {
+       "doc": "N255",
+       "ref": "Điều 16",
+       "text": "Quy định riêng về chi phí của doanh nghiệp có giao dịch liên kết."
+      },
+      {
+       "doc": "N255",
+       "ref": "Điều 5",
+       "text": "Các trường hợp quan hệ liên kết, ví dụ nắm trực tiếp hoặc gián tiếp từ 25% vốn góp; bảo lãnh, cho vay từ 25% vốn góp và trên 50% nợ trung, dài hạn."
+      }
+     ],
+     "children": [
+      {
+       "id": "f-lk-1",
+       "title": "Giao dịch không đúng bản chất độc lập",
+       "law": [
+        {
+         "doc": "N255",
+         "ref": "Điều 16 khoản 1",
+         "text": "Không được trừ khi trả cho bên liên kết không có hoạt động liên quan; có quy mô, chức năng không tương xứng giá trị giao dịch; hoặc cư trú tại nơi không thu thuế TNDN và không góp phần tạo doanh thu, giá trị."
+        }
+       ]
+      },
+      {
+       "id": "f-lk-2",
+       "title": "Dịch vụ nội bộ tập đoàn",
+       "note": "Phân bổ chi phí nhân sự biệt phái và phí quản lý là trọng tâm thanh tra. Nên giữ bằng chứng lợi ích theo từng dịch vụ, không gộp chung.",
+       "law": [
+        {
+         "doc": "N255",
+         "ref": "Điều 16 khoản 2 điểm a",
+         "text": "Được trừ khi dịch vụ có giá trị thương mại, phục vụ trực tiếp kinh doanh, bên độc lập cũng sẽ trả tiền, giá theo nguyên tắc độc lập và áp dụng thống nhất trong tập đoàn, có đủ hợp đồng, chứng từ, phương pháp tính, yếu tố phân bổ."
+        },
+        {
+         "doc": "N255",
+         "ref": "Điều 16 khoản 2 điểm b",
+         "text": "Không được trừ: chỉ phục vụ bên liên kết khác, lợi ích cổ đông, trùng lặp, lợi ích chỉ do là thành viên tập đoàn, phần cộng thêm của trung gian không tạo giá trị."
+        }
+       ]
+      },
+      {
+       "id": "f-lk-30",
+       "title": "Trần lãi vay 30% EBITDA",
+       "formula": "Lãi vay thuần được trừ ≤ 30% × (Lợi nhuận thuần HĐKD + Lãi vay thuần + Khấu hao). Lãi vay thuần = Lãi vay − Lãi tiền gửi, cho vay",
+       "form": "Vượt trần: B4. Phần chuyển kỳ sau được trừ: B11",
+       "example": "Lợi nhuận thuần 10 tỷ, lãi vay 9 tỷ, lãi tiền gửi 1 tỷ, khấu hao 2 tỷ. Lãi vay thuần 8 tỷ, EBITDA 20 tỷ, trần 6 tỷ: loại 2 tỷ.",
+       "note": "Trần áp dụng cho toàn bộ lãi vay, kể cả vay ngân hàng độc lập, chỉ cần doanh nghiệp có giao dịch liên kết.",
+       "law": [
+        {
+         "doc": "N255",
+         "ref": "Điều 16 khoản 3 điểm a",
+         "text": "Mức trần 30%."
+        },
+        {
+         "doc": "N255",
+         "ref": "Điều 16 khoản 3 điểm b",
+         "text": "Phần vượt chuyển sang kỳ sau khi kỳ sau còn dư trần, liên tục không quá 05 năm kể từ năm tiếp sau năm phát sinh."
+        },
+        {
+         "doc": "N255",
+         "ref": "Điều 16 khoản 3 điểm c",
+         "text": "Không áp dụng với tổ chức tín dụng, tổ chức kinh doanh bảo hiểm, vay ODA, vay ưu đãi của Chính phủ, chương trình mục tiêu quốc gia, dự án phúc lợi xã hội."
+        },
+        {
+         "doc": "N255",
+         "ref": "Điều 20 khoản 3",
+         "text": "Doanh nghiệp được miễn kê khai, miễn lập hồ sơ vẫn phải áp dụng trần này."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "f-tnk",
+   "sign": "+",
+   "title": "Thu nhập khác",
+   "law": [
+    {
+     "doc": "L67",
+     "ref": "Điều 3 khoản 2",
+     "text": "Danh mục thu nhập khác, điểm a đến o."
+    },
+    {
+     "doc": "N320",
+     "ref": "Điều 3 khoản 3",
+     "text": "Chi tiết điểm a đến v."
+    }
+   ],
+   "children": [
+    {
+     "id": "f-tnk-a",
+     "title": "Chuyển nhượng vốn, chứng khoán, bất động sản, dự án",
+     "links": [
+      "f-rieng"
+     ],
+     "law": [
+      {
+       "doc": "N320",
+       "ref": "Điều 3 khoản 3 điểm a, b, c",
+       "text": "Không gồm khoản thu trực tiếp từ phát hành cổ phiếu, bán cổ phiếu quỹ và khoản làm tăng, giảm vốn chủ sở hữu. Doanh nghiệp kinh doanh bất động sản thì chuyển nhượng bất động sản là hoạt động chính."
+      }
+     ]
+    },
+    {
+     "id": "f-tnk-d",
+     "title": "Bản quyền, cho thuê, thanh lý tài sản",
+     "law": [
+      {
+       "doc": "N320",
+       "ref": "Điều 3 khoản 3 điểm d, đ, e",
+       "text": "Tính trên phần còn lại sau khi trừ giá vốn hoặc giá trị còn lại và chi phí liên quan."
+      }
+     ]
+    },
+    {
+     "id": "f-tnk-g",
+     "title": "Lãi tiền gửi, cho vay, bán ngoại tệ",
+     "law": [
+      {
+       "doc": "N320",
+       "ref": "Điều 3 khoản 3 điểm g",
+       "text": "Gồm lãi trả chậm, trả góp, phí bảo lãnh và phí khác trong hợp đồng vay. Ngoại tệ: tiền bán trừ giá mua."
+      }
+     ]
+    },
+    {
+     "id": "f-tnk-h",
+     "title": "Chênh lệch tỷ giá",
+     "links": [
+      "f-kt-16"
+     ],
+     "law": [
+      {
+       "doc": "N320",
+       "ref": "Điều 3 khoản 3 điểm h1",
+       "text": "Chênh lệch phát sinh trong kỳ và đánh giá lại nợ phải trả: liên quan trực tiếp hoạt động chính thì tính vào hoạt động đó; không liên quan thì lỗ vào chi phí tài chính, lãi vào thu nhập khác."
+      },
+      {
+       "doc": "N320",
+       "ref": "Điều 3 khoản 3 điểm h3",
+       "text": "Không tính chênh lệch đánh giá lại cuối năm của tiền mặt, tiền gửi, tiền đang chuyển, nợ phải thu."
+      }
+     ]
+    },
+    {
+     "id": "f-tnk-i",
+     "title": "Trích trước không dùng, nợ đòi được, nợ vô chủ, bỏ sót",
+     "note": "Khoản phải trả treo lâu năm hay bị cơ quan thuế yêu cầu đưa vào thu nhập. Nên đối chiếu công nợ định kỳ.",
+     "law": [
+      {
+       "doc": "N320",
+       "ref": "Điều 3 khoản 3 điểm i, k",
+       "text": "Trích trước không dùng hết mà không giảm chi phí; nợ khó đòi đã xóa nay đòi được; nợ phải trả không xác định chủ nợ; thu nhập năm trước bỏ sót."
+      }
+     ]
+    },
+    {
+     "id": "f-tnk-l",
+     "title": "Phạt, bồi thường, thưởng hợp đồng",
+     "links": [
+      "f-kt-2"
+     ],
+     "law": [
+      {
+       "doc": "N320",
+       "ref": "Điều 3 khoản 3 điểm l",
+       "text": "Lấy tiền thu về trừ tiền bị phạt, bồi thường hợp đồng. Chênh lệch âm thì giảm thu nhập khác; không có thu nhập khác thì giảm thu nhập từ kinh doanh. Không gồm phạt hành chính."
+      }
+     ]
+    },
+    {
+     "id": "f-tnk-m",
+     "title": "Quà tặng, tài trợ, hỗ trợ nhận được",
+     "links": [
+      "f-mt-8"
+     ],
+     "law": [
+      {
+       "doc": "N320",
+       "ref": "Điều 3 khoản 3 điểm m",
+       "text": "Bằng tiền, hiện vật, dịch vụ không phải trả tiền; hỗ trợ tiếp thị, chiết khấu thanh toán, thưởng khuyến mại. Hiện vật tính theo giá tương đương khi nhận. Trừ hỗ trợ từ ngân sách và Quỹ Hỗ trợ đầu tư."
+      }
+     ]
+    },
+    {
+     "id": "f-tnk-n",
+     "title": "Di dời cơ sở sản xuất",
+     "law": [
+      {
+       "doc": "N320",
+       "ref": "Điều 3 khoản 3 điểm n",
+       "text": "Tiền, lợi ích nhận do bàn giao vị trí đất cũ, sau khi trừ chi phí di dời, giá trị còn lại của tài sản."
+      }
+     ]
+    },
+    {
+     "id": "f-tnk-o",
+     "title": "Đánh giá lại tài sản khi góp vốn, tổ chức lại",
+     "law": [
+      {
+       "doc": "N320",
+       "ref": "Điều 3 khoản 3 điểm o",
+       "text": "Chênh lệch tính một lần vào thu nhập khác hoặc giảm thu nhập khác. Riêng chênh lệch tăng của quyền sử dụng đất góp vốn mà bên nhận không được phân bổ: tính dần tối đa 10 năm, phải thông báo số năm phân bổ khi nộp quyết toán năm đầu."
+      }
+     ]
+    },
+    {
+     "id": "f-tnk-q",
+     "title": "Thu nhập ở nước ngoài",
+     "form": "Cộng lại thuế nước ngoài: B5",
+     "links": [
+      "f-nn"
+     ],
+     "law": [
+      {
+       "doc": "N320",
+       "ref": "Điều 3 khoản 3 điểm q",
+       "text": "Tính theo số trước thuế TNDN ở nước ngoài."
+      }
+     ]
+    },
+    {
+     "id": "f-tnk-r",
+     "title": "Phế liệu; hoàn thuế xuất nhập khẩu",
+     "law": [
+      {
+       "doc": "N320",
+       "ref": "Điều 3 khoản 3 điểm r, s",
+       "text": "Phế liệu của sản phẩm được ưu đãi thì hưởng ưu đãi theo; không ưu đãi thì là thu nhập khác. Hoàn thuế xuất, nhập khẩu trong năm: giảm chi phí; của năm trước: thu nhập khác."
+      }
+     ]
+    },
+    {
+     "id": "f-tnk-t",
+     "title": "Lợi nhuận được chia, thặng dư góp vốn",
+     "links": [
+      "f-mt-7"
+     ],
+     "law": [
+      {
+       "doc": "N320",
+       "ref": "Điều 3 khoản 3 điểm t, u",
+       "text": "Thu nhập được chia trước thuế TNDN là thu nhập chịu thuế. Chênh lệch thành viên mới góp cao hơn: thuộc doanh nghiệp, bổ sung vốn thì không chịu thuế; chia cho thành viên cũ thì là thu nhập của họ."
+      }
+     ]
+    },
+    {
+     "id": "f-tnk-ts",
+     "title": "TSCĐ từ Quỹ KH&CN chuyển sang kinh doanh",
+     "law": [
+      {
+       "doc": "T20",
+       "ref": "Điều 9 khoản 1",
+       "text": "Giá trị còn lại tính vào thu nhập khác, đồng thời được trích khấu hao vào chi phí được trừ."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "f-tnct",
+   "sign": "=",
+   "title": "Thu nhập chịu thuế",
+   "formula": "Doanh thu − Chi phí được trừ + Thu nhập khác",
+   "form": "B13 = B14 + B15",
+   "law": [
+    {
+     "doc": "L67",
+     "ref": "Điều 7 khoản 2",
+     "text": "Công thức thu nhập chịu thuế."
+    }
+   ],
+   "children": [
+    {
+     "id": "f-bt-1",
+     "title": "Bù trừ lãi lỗ giữa các hoạt động",
+     "law": [
+      {
+       "doc": "L67",
+       "ref": "Điều 7 khoản 3",
+       "text": "Được bù lỗ vào hoạt động có thu nhập do doanh nghiệp tự chọn."
+      },
+      {
+       "doc": "N320",
+       "ref": "Điều 6 khoản 2",
+       "text": "Phần còn lại áp dụng thuế suất của hoạt động còn thu nhập."
+      }
+     ]
+    },
+    {
+     "id": "f-bt-2",
+     "title": "Không bù lỗ bất động sản vào hoạt động ưu đãi",
+     "form": "C3b, D2b",
+     "law": [
+      {
+       "doc": "N320",
+       "ref": "Điều 6 khoản 3",
+       "text": "Lỗ chuyển nhượng bất động sản, dự án, quyền tham gia dự án không bù trừ với hoạt động đang hưởng ưu đãi."
+      }
+     ]
+    },
+    {
+     "id": "f-bt-3",
+     "title": "Dự án khoáng sản phải tính riêng",
+     "law": [
+      {
+       "doc": "L67",
+       "ref": "Điều 7 khoản 4",
+       "text": "Chuyển nhượng dự án, quyền thăm dò, khai thác, chế biến khoáng sản khai riêng, không bù trừ lãi lỗ."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "f-rieng",
+   "title": "Hoạt động có cách tính riêng",
+   "law": [
+    {
+     "doc": "N320",
+     "ref": "Chương III, Chương IV (Điều 13 đến 17)",
+     "text": "Chuyển nhượng vốn, chứng khoán và bất động sản."
+    }
+   ],
+   "children": [
+    {
+     "id": "f-von",
+     "title": "Chuyển nhượng vốn",
+     "formula": "Giá chuyển nhượng − Giá mua phần vốn − Chi phí chuyển nhượng",
+     "law": [
+      {
+       "doc": "N320",
+       "ref": "Điều 13",
+       "text": "Là thu nhập khác, xác định tại thời điểm chuyển quyền sở hữu vốn. Từ 05 triệu đồng phải thanh toán không dùng tiền mặt, nếu không cơ quan thuế có quyền ấn định giá. Bán toàn bộ công ty TNHH một thành viên do tổ chức sở hữu có gắn bất động sản thì khai theo chuyển nhượng bất động sản."
+      },
+      {
+       "doc": "N320",
+       "ref": "Điều 23 khoản 9 điểm a",
+       "text": "Không áp dụng thuế suất 15%, 17% và ưu đãi."
+      }
+     ]
+    },
+    {
+     "id": "f-ck",
+     "title": "Chuyển nhượng chứng khoán",
+     "formula": "Giá bán − Giá mua − Chi phí chuyển nhượng",
+     "law": [
+      {
+       "doc": "N320",
+       "ref": "Điều 14",
+       "text": "Thặng dư phát hành thêm cổ phiếu không chịu thuế. Hoán đổi cổ phiếu khi tổ chức lại nếu có thu nhập thì chịu thuế. Công ty quản lý quỹ khấu trừ 20% khi chia lợi tức cho nhà đầu tư tổ chức, trừ phần đã nộp thuế hoặc miễn thuế."
+      }
+     ]
+    },
+    {
+     "id": "f-bds",
+     "title": "Chuyển nhượng bất động sản",
+     "formula": "(Doanh thu − Giá vốn − Chi phí được trừ − Lỗ bất động sản) × 20%",
+     "form": "B15, D1 đến D8",
+     "law": [
+      {
+       "doc": "N320",
+       "ref": "Điều 15",
+       "text": "Gồm chuyển nhượng quyền sử dụng, quyền thuê đất, nhà, công trình; doanh nghiệp kinh doanh bất động sản cho thuê lại đất."
+      },
+      {
+       "doc": "N320",
+       "ref": "Điều 16 khoản 4",
+       "text": "Thuế suất 20%."
+      }
+     ],
+     "children": [
+      {
+       "id": "f-bds-dt",
+       "title": "Doanh thu bất động sản",
+       "law": [
+        {
+         "doc": "N320",
+         "ref": "Điều 17 khoản 1",
+         "text": "Theo giá hợp đồng. Nếu giá chuyển quyền sử dụng đất trên hợp đồng thấp hơn bảng giá đất tại thời điểm ký thì tính theo bảng giá đất. Thời điểm: khi bàn giao, không phụ thuộc việc đăng ký quyền sở hữu."
+        }
+       ]
+      },
+      {
+       "id": "f-bds-ud",
+       "title": "Thu tiền theo tiến độ, tạm nộp 1%",
+       "form": "E4, G5",
+       "law": [
+        {
+         "doc": "N320",
+         "ref": "Điều 17 khoản 1 điểm c",
+         "text": "Xác định được chi phí: khai theo doanh thu trừ chi phí. Chưa xác định được: tạm nộp 1% trên tiền thu, chưa tính vào doanh thu tính thuế của năm; quảng cáo, môi giới giai đoạn này chuyển sang năm đầu bàn giao. Khi bàn giao thì quyết toán lại."
+        }
+       ]
+      },
+      {
+       "id": "f-bds-cp",
+       "title": "Giá vốn và chi phí",
+       "law": [
+        {
+         "doc": "N320",
+         "ref": "Điều 17 khoản 2, 3",
+         "text": "Giá vốn đất theo nguồn gốc (giao, thuê, mua lại, góp vốn, đấu giá...); đền bù, san lấp, hạ tầng, công trình. Chi phí chung phân bổ theo m² đất chuyển quyền."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "f-mt",
+   "sign": "−",
+   "title": "Thu nhập miễn thuế",
+   "form": "C2",
+   "law": [
+    {
+     "doc": "L67",
+     "ref": "Điều 4",
+     "text": "Mười bốn nhóm trong văn bản gốc."
+    },
+    {
+     "doc": "N320",
+     "ref": "Điều 4",
+     "text": "Điều kiện chi tiết."
+    },
+    {
+     "doc": "N320",
+     "ref": "Điều 23 khoản 1",
+     "text": "Phải hạch toán riêng; không tách được thì phân bổ theo tỷ lệ doanh thu hoặc chi phí được trừ."
+    }
+   ],
+   "children": [
+    {
+     "id": "f-mt-1",
+     "title": "1, 2, 3. Nông, lâm, ngư, diêm nghiệp",
+     "law": [
+      {
+       "doc": "N320",
+       "ref": "Điều 4 khoản 1",
+       "text": "Đánh bắt hải sản; trồng trọt, chăn nuôi, nuôi trồng, chế biến nông, thủy sản tại địa bàn đặc biệt khó khăn; hợp tác xã sản xuất nông nghiệp, sản xuất muối. Chế biến phải có nguyên liệu nông, thủy sản từ 30% giá thành và không chịu thuế tiêu thụ đặc biệt."
+      },
+      {
+       "doc": "N320",
+       "ref": "Điều 4 khoản 2, 3",
+       "text": "Hợp tác xã nông nghiệp ở địa bàn khó khăn, đặc biệt khó khăn; dịch vụ kỹ thuật phục vụ trực tiếp nông nghiệp."
+      }
+     ]
+    },
+    {
+     "id": "f-mt-4",
+     "title": "4. Khoa học, công nghệ mới, sản xuất thử nghiệm",
+     "law": [
+      {
+       "doc": "L67",
+       "ref": "Điều 4 khoản 4",
+       "text": "Miễn tối đa 03 năm."
+      },
+      {
+       "doc": "N320",
+       "ref": "Điều 4 khoản 4",
+       "text": "Hợp đồng nghiên cứu, chuyển đổi số: trong thời gian hợp đồng, tối đa 03 năm. Sản phẩm từ công nghệ mới lần đầu áp dụng tại Việt Nam và sản phẩm thử nghiệm: 03 năm, cần cơ quan có thẩm quyền xác nhận."
+      }
+     ]
+    },
+    {
+     "id": "f-mt-5",
+     "title": "5, 6. Lao động yếu thế, dạy nghề đặc thù",
+     "law": [
+      {
+       "doc": "N320",
+       "ref": "Điều 4 khoản 5",
+       "text": "Từ 30% lao động là người khuyết tật, sau cai nghiện, nhiễm HIV và từ 20 lao động bình quân; không gồm tài chính, bất động sản; không miễn phần thu nhập khác."
+      },
+      {
+       "doc": "N320",
+       "ref": "Điều 4 khoản 6",
+       "text": "Dạy nghề dành riêng cho người dân tộc thiểu số, khuyết tật, trẻ em đặc biệt, đối tượng tệ nạn xã hội; dạy lẫn thì tính theo tỷ lệ người học."
+      }
+     ]
+    },
+    {
+     "id": "f-mt-7",
+     "title": "7. Cổ tức, lợi nhuận được chia sau thuế",
+     "form": "C2",
+     "note": "Một số hướng dẫn kê khai đưa cổ tức vào B12. Theo công thức Điều 7 của Luật thì đây là thu nhập miễn thuế nên sơ đồ xếp ở C2. Chỉ trừ một lần, không khai cả hai chỗ.",
+     "law": [
+      {
+       "doc": "L67",
+       "ref": "Điều 4 khoản 7",
+       "text": "Được chia từ doanh nghiệp trong nước sau khi bên đó đã nộp thuế TNDN, kể cả khi bên đó được ưu đãi thuế."
+      }
+     ]
+    },
+    {
+     "id": "f-mt-8",
+     "title": "8. Tài trợ, hỗ trợ ngân sách, bồi thường Nhà nước",
+     "law": [
+      {
+       "doc": "N320",
+       "ref": "Điều 4 khoản 8",
+       "text": "Tài trợ cho giáo dục, văn hóa, từ thiện, xã hội; tài trợ nghiên cứu khoa học từ bên không liên kết; hỗ trợ trực tiếp từ ngân sách, Quỹ Hỗ trợ đầu tư; bồi thường của Nhà nước. Dùng sai mục đích bị truy thu và phạt."
+      }
+     ]
+    },
+    {
+     "id": "f-mt-9",
+     "title": "9. Đánh giá lại để cổ phần hóa",
+     "law": [
+      {
+       "doc": "N320",
+       "ref": "Điều 4 khoản 9",
+       "text": "Doanh nghiệp Nhà nước nắm 100% vốn điều lệ cổ phần hóa, sắp xếp lại."
+      }
+     ]
+    },
+    {
+     "id": "f-mt-10",
+     "title": "10. Tín chỉ các-bon, trái phiếu xanh",
+     "law": [
+      {
+       "doc": "N320",
+       "ref": "Điều 4 khoản 10",
+       "text": "Chuyển nhượng lần đầu tín chỉ của chính doanh nghiệp được cấp; lãi trái phiếu xanh; chuyển nhượng lần đầu trái phiếu xanh mua trực tiếp từ tổ chức phát hành."
+      }
+     ]
+    },
+    {
+     "id": "f-mt-11",
+     "title": "11, 12. Nhiệm vụ Nhà nước, xã hội hóa",
+     "law": [
+      {
+       "doc": "N320",
+       "ref": "Điều 4 khoản 11, 12",
+       "text": "Ngân hàng Phát triển, Ngân hàng Chính sách xã hội, VAMC, các quỹ nhà nước phi lợi nhuận. Phần không chia của cơ sở xã hội hóa để đầu tư, tối thiểu 25% thu nhập tính thuế; quỹ chung không chia của hợp tác xã."
+      }
+     ]
+    },
+    {
+     "id": "f-mt-13",
+     "title": "13, 14. Chuyển giao công nghệ, dịch vụ sự nghiệp công",
+     "law": [
+      {
+       "doc": "N320",
+       "ref": "Điều 4 khoản 13, 14",
+       "text": "Chuyển giao công nghệ ưu tiên cho địa bàn đặc biệt khó khăn; dịch vụ sự nghiệp công cơ bản, chưa tính đủ chi phí hoặc tại địa bàn đặc biệt khó khăn."
+      }
+     ]
+    },
+    {
+     "id": "f-mt-15",
+     "title": "15. Tổng doanh thu năm không quá 1 tỷ đồng",
+     "note": "Nghị định 141 và Luật 09/2026 chưa có trong Project. Nội dung này lấy từ bài tổng hợp trên mạng, cần đối chiếu văn bản gốc trước khi áp dụng.",
+     "law": [
+      {
+       "doc": "X141",
+       "ref": "Điều 2 (bổ sung khoản 15 Điều 4 Nghị định 320)",
+       "text": "Miễn thuế cho doanh nghiệp, tổ chức thành lập theo pháp luật Việt Nam có tổng doanh thu năm từ 01 tỷ đồng trở xuống, căn cứ doanh thu kỳ trước liền kề, áp dụng từ 2026."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "f-lo",
+   "sign": "−",
+   "title": "Lỗ được chuyển",
+   "form": "C3a, D2a",
+   "law": [
+    {
+     "doc": "L67",
+     "ref": "Điều 16",
+     "text": "Chuyển lỗ liên tục không quá 05 năm kể từ năm tiếp theo năm phát sinh lỗ."
+    },
+    {
+     "doc": "N320",
+     "ref": "Điều 7",
+     "text": "Quy định chi tiết."
+    }
+   ],
+   "children": [
+    {
+     "id": "f-lo-1",
+     "title": "Toàn bộ và liên tục",
+     "note": "Năm có lãi mà bỏ qua không chuyển lỗ thì năm đó vẫn tính vào thời hạn 05 năm.",
+     "law": [
+      {
+       "doc": "N320",
+       "ref": "Điều 7 khoản 2",
+       "text": "Lỗ là chênh lệch âm về thu nhập tính thuế, chưa gồm lỗ năm trước. Phải chuyển toàn bộ và liên tục, không được chọn năm để chuyển. Lỗ giữa các quý trong năm được bù trừ khi tạm nộp."
+      }
+     ]
+    },
+    {
+     "id": "f-lo-2",
+     "title": "Khi thanh tra xác định lại lỗ",
+     "law": [
+      {
+       "doc": "N320",
+       "ref": "Điều 7 khoản 2 điểm b1",
+       "text": "Theo kết luận thanh tra, vẫn bảo đảm giới hạn 05 năm."
+      }
+     ]
+    },
+    {
+     "id": "f-lo-3",
+     "title": "Lỗ khoáng sản, lỗ bất động sản cũ",
+     "law": [
+      {
+       "doc": "N320",
+       "ref": "Điều 7 khoản 3",
+       "text": "Lỗ chuyển nhượng dự án khoáng sản chỉ chuyển vào chính hoạt động đó."
+      },
+      {
+       "doc": "N320",
+       "ref": "Điều 25 khoản 4",
+       "text": "Lỗ phát sinh trước Nghị định còn hạn thì tiếp tục chuyển. Lỗ bất động sản, dự án các kỳ trước không chuyển vào lãi của hoạt động ưu đãi."
+      }
+     ]
+    },
+    {
+     "id": "f-lo-4",
+     "title": "Chia, tách, sáp nhập, chuyển đổi",
+     "law": [
+      {
+       "doc": "N320",
+       "ref": "Điều 7 khoản 4",
+       "text": "Doanh nghiệp sau chuyển đổi kế thừa lỗ theo năm phát sinh. Chia, tách thì phân bổ theo tỷ lệ vốn chủ sở hữu."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "f-tntt",
+   "sign": "=",
+   "title": "Thu nhập tính thuế",
+   "formula": "Thu nhập chịu thuế − (Thu nhập miễn thuế + Lỗ được chuyển)",
+   "form": "C4, D3",
+   "law": [
+    {
+     "doc": "L67",
+     "ref": "Điều 7 khoản 1",
+     "text": "Công thức thu nhập tính thuế."
+    }
+   ]
+  },
+  {
+   "id": "f-quy",
+   "sign": "−",
+   "title": "Trích Quỹ phát triển KH&CN",
+   "form": "C5, D4",
+   "law": [
+    {
+     "doc": "L67",
+     "ref": "Điều 17 khoản 1",
+     "text": "Trích tối đa 20% thu nhập tính thuế hằng năm."
+    }
+   ],
+   "children": [
+    {
+     "id": "f-quy-1",
+     "title": "Phải dùng ít nhất 70% trong 05 năm",
+     "form": "E6",
+     "law": [
+      {
+       "doc": "L67",
+       "ref": "Điều 17 khoản 2",
+       "text": "Không dùng, dùng không hết 70% hoặc sai mục đích thì nộp lại thuế trên phần đó và tiền lãi. Thuế suất là mức áp dụng khi trích quỹ."
+      },
+      {
+       "doc": "N320",
+       "ref": "Điều 22 khoản 2",
+       "text": "Phần không dùng hết: lãi suất trái phiếu kho bạc kỳ hạn 05 năm (hoặc 10 năm), tính 02 năm."
+      },
+      {
+       "doc": "L67",
+       "ref": "Điều 17 khoản 2",
+       "text": "Phần sai mục đích: mức tiền chậm nộp, tính từ khi trích đến khi thu hồi."
+      }
+     ]
+    },
+    {
+     "id": "f-quy-2",
+     "title": "Chọn một trong hai quỹ",
+     "law": [
+      {
+       "doc": "N320",
+       "ref": "Điều 22 khoản 3",
+       "text": "Đã trích Quỹ theo Nghị quyết 198/2025/QH15 thì không trích quỹ theo Luật thuế TNDN. Nộp Báo cáo trích lập, sử dụng cùng quyết toán."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "f-ts",
+   "sign": "×",
+   "title": "Thuế suất",
+   "form": "C7a, C8a",
+   "law": [
+    {
+     "doc": "L67",
+     "ref": "Điều 10",
+     "text": "Mức phổ thông 20% và các mức khác."
+    }
+   ],
+   "children": [
+    {
+     "id": "f-ts-20",
+     "title": "20%: phổ thông",
+     "law": [
+      {
+       "doc": "L67",
+       "ref": "Điều 10 khoản 1",
+       "text": "Áp dụng khi không thuộc các mức khác."
+      }
+     ]
+    },
+    {
+     "id": "f-ts-15",
+     "title": "15%: doanh thu không quá 3 tỷ đồng",
+     "links": [
+      "f-ts-dk"
+     ],
+     "law": [
+      {
+       "doc": "L67",
+       "ref": "Điều 10 khoản 2",
+       "text": "Tổng doanh thu năm không quá 03 tỷ đồng, căn cứ kỳ trước liền kề."
+      }
+     ]
+    },
+    {
+     "id": "f-ts-17",
+     "title": "17%: trên 3 tỷ đến 50 tỷ đồng",
+     "links": [
+      "f-ts-dk"
+     ],
+     "law": [
+      {
+       "doc": "L67",
+       "ref": "Điều 10 khoản 3",
+       "text": "Tổng doanh thu năm từ trên 03 tỷ đến không quá 50 tỷ đồng, căn cứ kỳ trước liền kề."
+      }
+     ]
+    },
+    {
+     "id": "f-ts-dk",
+     "title": "Điều kiện của mức 15% và 17%",
+     "note": "Công ty FDI nhỏ có công ty mẹ lớn thường không được dùng 15%, 17% vì điều kiện quan hệ liên kết.",
+     "law": [
+      {
+       "doc": "N320",
+       "ref": "Điều 11 khoản 4",
+       "text": "Doanh thu gồm bán hàng (không gồm giảm trừ), tài chính và thu nhập khác của kỳ trước. Kỳ trước dưới 12 tháng thì quy đổi ra 12 tháng. Mới thành lập: dự kiến doanh thu để tạm nộp, cuối năm tính lại."
+      },
+      {
+       "doc": "L67",
+       "ref": "Điều 18 khoản 4",
+       "text": "Không áp dụng cho công ty con, công ty có quan hệ liên kết với doanh nghiệp không đủ điều kiện mức này."
+      },
+      {
+       "doc": "L67",
+       "ref": "Điều 18 khoản 3",
+       "text": "Không áp dụng cho chuyển nhượng vốn, bất động sản, dự án, kinh doanh ở nước ngoài, khoáng sản, trò chơi điện tử trên mạng, hàng chịu thuế tiêu thụ đặc biệt."
+      },
+      {
+       "doc": "N320",
+       "ref": "Điều 23 khoản 9 điểm d",
+       "text": "Không áp dụng cho thu nhập khác không liên quan hoạt động được ưu đãi."
+      }
+     ]
+    },
+    {
+     "id": "f-ts-db",
+     "title": "25% đến 50%: dầu khí, tài nguyên quý hiếm",
+     "form": "C8, C8a",
+     "law": [
+      {
+       "doc": "L67",
+       "ref": "Điều 10 khoản 4",
+       "text": "Dầu khí 25% đến 50% theo quyết định của Thủ tướng. Tài nguyên quý hiếm 50%; 40% nếu từ 70% diện tích mỏ ở địa bàn đặc biệt khó khăn."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "f-ud",
+   "sign": "−",
+   "title": "Ưu đãi: thuế suất, miễn, giảm",
+   "form": "C10 = C11 + C12 + C13",
+   "law": [
+    {
+     "doc": "L67",
+     "ref": "Điều 12 đến 15; Điều 18",
+     "text": "Đối tượng, mức và điều kiện ưu đãi."
+    },
+    {
+     "doc": "N320",
+     "ref": "Điều 18 đến 21; Điều 23",
+     "text": "Quy định chi tiết."
+    },
+    {
+     "doc": "N441",
+     "ref": "Điều 2 đến 5",
+     "text": "Sửa đổi phần công nghệ cao, công nghệ chiến lược, địa bàn."
+    }
+   ],
+   "children": [
+    {
+     "id": "f-ud-dk",
+     "title": "Điều kiện chung",
+     "note": "Mất ưu đãi thường do quên hạch toán riêng thu nhập khác như lãi tiền gửi, thanh lý tài sản, cho thuê.",
+     "law": [
+      {
+       "doc": "L67",
+       "ref": "Điều 18 khoản 1, 2",
+       "text": "Thực hiện chế độ kế toán, hóa đơn, nộp thuế theo kê khai; hạch toán riêng thu nhập ưu đãi. Không áp dụng diện dự án mới cho sáp nhập, chia tách, chuyển đổi chủ sở hữu."
+      },
+      {
+       "doc": "L67",
+       "ref": "Điều 12 khoản 1",
+       "text": "Nhiều mức ưu đãi cho cùng khoản thu nhập thì chọn mức có lợi nhất."
+      },
+      {
+       "doc": "N320",
+       "ref": "Điều 23 khoản 10",
+       "text": "Kỳ nào không đủ điều kiện thì kỳ đó nộp 20% và vẫn tính vào thời gian ưu đãi."
+      },
+      {
+       "doc": "N320",
+       "ref": "Điều 23 khoản 9",
+       "text": "Các khoản thu nhập bị loại khỏi ưu đãi."
+      }
+     ]
+    },
+    {
+     "id": "f-ud-ng",
+     "title": "Ngành, nghề và địa bàn ưu đãi",
+     "note": "Nghị định 96/2026 chưa có trong Project nên sơ đồ không liệt kê tên địa bàn.",
+     "law": [
+      {
+       "doc": "N320",
+       "ref": "Điều 18 khoản 2",
+       "text": "Danh mục ngành, nghề điểm a đến u."
+      },
+      {
+       "doc": "N441",
+       "ref": "Điều 2 khoản 1, 3, 4",
+       "text": "Viết lại điểm a, điểm e; thêm e1 (công nghệ chiến lược, công nghệ cao nhóm 1) và e2 (sản xuất sản phẩm công nghệ cao)."
+      },
+      {
+       "doc": "N441",
+       "ref": "Điều 2 khoản 6",
+       "text": "Địa bàn khó khăn và đặc biệt khó khăn xác định theo Điều 22 Nghị định 96/2026/NĐ-CP."
+      },
+      {
+       "doc": "N320",
+       "ref": "Điều 18 khoản 3 điểm c",
+       "text": "Khu kinh tế, khu công nghệ cao, khu nông nghiệp ứng dụng công nghệ cao, khu công nghệ số tập trung."
+      }
+     ]
+    },
+    {
+     "id": "f-ud-ts",
+     "title": "Thuế suất ưu đãi",
+     "form": "C11",
+     "law": [
+      {
+       "doc": "L67",
+       "ref": "Điều 13",
+       "text": "Các mức 10%, 15%, 17%."
+      }
+     ],
+     "children": [
+      {
+       "id": "f-ud-10-25",
+       "title": "10% trong 25 năm",
+       "law": [
+        {
+         "doc": "N441",
+         "ref": "Điều 3 khoản 1 (khoản 1a Điều 19)",
+         "text": "Trung tâm R&D công nghệ chiến lược, doanh nghiệp công nghệ chiến lược, trung tâm R&D công nghệ cao, doanh nghiệp công nghệ cao nhóm 1. Áp dụng từ 01/7/2026."
+        }
+       ]
+      },
+      {
+       "id": "f-ud-10-15",
+       "title": "10% trong 15 năm",
+       "law": [
+        {
+         "doc": "N320",
+         "ref": "Điều 19 khoản 1",
+         "text": "Dự án mới thuộc điểm a, b, c, d, đ; doanh nghiệp điểm e; dự án điểm g (từ 12.000 tỷ đồng), điểm h; dự án mới tại địa bàn đặc biệt khó khăn, khu công nghệ cao, khu nông nghiệp ứng dụng công nghệ cao, khu công nghệ số tập trung, khu kinh tế trên địa bàn ưu đãi (kể cả có trên 50% diện tích dự án)."
+        }
+       ]
+      },
+      {
+       "id": "f-ud-10-tg",
+       "title": "10% suốt thời gian hoạt động",
+       "law": [
+        {
+         "doc": "N320",
+         "ref": "Điều 19 khoản 2",
+         "text": "Lâm sản, nông sản tại địa bàn khó khăn; điểm i (rừng, giống, bảo quản nông sản, muối), r (xã hội hóa), s (nhà ở xã hội); xuất bản; báo chí; hợp tác xã nông nghiệp ngoài địa bàn ưu đãi."
+        }
+       ]
+      },
+      {
+       "id": "f-ud-15",
+       "title": "15% suốt thời gian hoạt động",
+       "law": [
+        {
+         "doc": "N320",
+         "ref": "Điều 19 khoản 3",
+         "text": "Trồng trọt, chăn nuôi, nuôi trồng, chế biến nông, thủy sản ngoài địa bàn ưu đãi."
+        }
+       ]
+      },
+      {
+       "id": "f-ud-17",
+       "title": "17% trong 10 năm hoặc suốt thời gian",
+       "law": [
+        {
+         "doc": "N320",
+         "ref": "Điều 19 khoản 4",
+         "text": "10 năm: dự án mới ngành m, n, o; dự án mới tại địa bàn khó khăn; dự án mới tại khu kinh tế ngoài địa bàn ưu đãi."
+        },
+        {
+         "doc": "N441",
+         "ref": "Điều 3 khoản 2",
+         "text": "Thêm doanh nghiệp sản xuất sản phẩm công nghệ cao, từ 01/7/2026."
+        },
+        {
+         "doc": "N320",
+         "ref": "Điều 19 khoản 5",
+         "text": "Suốt thời gian: quỹ tín dụng nhân dân, tài chính vi mô, ngân hàng hợp tác xã."
+        }
+       ]
+      },
+      {
+       "id": "f-ud-kd",
+       "title": "Kéo dài thời gian, thời điểm bắt đầu",
+       "law": [
+        {
+         "doc": "N320",
+         "ref": "Điều 19 khoản 6",
+         "text": "Thủ tướng quyết định kéo dài tối đa 15 năm cho dự án lớn đủ tiêu chí."
+        },
+        {
+         "doc": "N441",
+         "ref": "Điều 3 khoản 3 (khoản 7 Điều 19)",
+         "text": "Tính từ năm đầu tiên dự án có doanh thu, hoặc từ năm được cấp giấy chứng nhận, văn bản xác nhận nếu cấp sau. Cấp nhiều lần thì tính lần đầu."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "f-ud-mg",
+     "title": "Miễn thuế, giảm 50%",
+     "form": "C12, C13",
+     "law": [
+      {
+       "doc": "L67",
+       "ref": "Điều 14",
+       "text": "Mức tối đa theo từng nhóm."
+      }
+     ],
+     "children": [
+      {
+       "id": "f-ud-49",
+       "title": "Miễn 4 năm, giảm 50% 9 năm tiếp",
+       "law": [
+        {
+         "doc": "N320",
+         "ref": "Điều 20 khoản 1 điểm a",
+         "text": "Thu nhập hưởng 10% trong 15 năm."
+        },
+        {
+         "doc": "N441",
+         "ref": "Điều 4 khoản 1",
+         "text": "Bổ sung nhóm 10% trong 25 năm."
+        },
+        {
+         "doc": "N320",
+         "ref": "Điều 20 khoản 1 điểm b",
+         "text": "Xã hội hóa tại địa bàn khó khăn, đặc biệt khó khăn. Ngoài địa bàn này: miễn tối đa 4 năm, giảm tối đa 5 năm."
+        }
+       ]
+      },
+      {
+       "id": "f-ud-24",
+       "title": "Miễn 2 năm, giảm 50% 4 năm tiếp",
+       "law": [
+        {
+         "doc": "N320",
+         "ref": "Điều 20 khoản 2",
+         "text": "Thu nhập hưởng 17% trong 10 năm tại Điều 19 khoản 4."
+        }
+       ]
+      },
+      {
+       "id": "f-ud-tinh",
+       "title": "Tính từ năm nào",
+       "law": [
+        {
+         "doc": "N441",
+         "ref": "Điều 4 khoản 2 (khoản 4 Điều 20)",
+         "text": "Từ năm đầu tiên có thu nhập chịu thuế. Không có thu nhập chịu thuế trong 03 năm đầu kể từ năm đầu có doanh thu thì tính từ năm thứ 04."
+        },
+        {
+         "doc": "N320",
+         "ref": "Điều 23 khoản 6",
+         "text": "Năm đầu dưới 12 tháng được chọn hưởng ngay hoặc đăng ký từ kỳ sau."
+        }
+       ]
+      },
+      {
+       "id": "f-ud-mr",
+       "title": "Đầu tư mở rộng",
+       "law": [
+        {
+         "doc": "N320",
+         "ref": "Điều 20 khoản 5",
+         "text": "Dự án đang còn ưu đãi: thu nhập tăng thêm hưởng theo thời gian còn lại, không phải hạch toán riêng. Đã hết ưu đãi: chỉ được miễn, giảm, không hưởng thuế suất ưu đãi, nếu đạt tiêu chí khoản 6. Không áp dụng khi mở rộng do sáp nhập, mua lại."
+        },
+        {
+         "doc": "N320",
+         "ref": "Điều 20 khoản 6",
+         "text": "Một trong ba: nguyên giá tăng từ 40 tỷ đồng (20 tỷ tại địa bàn khó khăn, đặc biệt khó khăn); tăng từ 20% tổng nguyên giá; tăng từ 20% công suất thiết kế."
+        },
+        {
+         "doc": "T20",
+         "ref": "Điều 8",
+         "text": "Thông báo số vốn đăng ký cho cơ quan thuế cùng thời điểm nộp quyết toán, chậm nhất vào năm thực hiện dự án."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "f-ud-khac",
+     "title": "Miễn, giảm khác",
+     "form": "C12, C13",
+     "law": [
+      {
+       "doc": "L67",
+       "ref": "Điều 15",
+       "text": "Năm nhóm."
+      }
+     ],
+     "children": [
+      {
+       "id": "f-ud-nu",
+       "title": "Nhiều lao động nữ, dân tộc thiểu số",
+       "links": [
+        "f-kt-8i"
+       ],
+       "law": [
+        {
+         "doc": "N320",
+         "ref": "Điều 21 khoản 1",
+         "text": "Sản xuất, xây dựng, vận tải có 10 đến 100 lao động nữ chiếm trên 50%, hoặc trên 100 lao động nữ chiếm trên 30%: giảm thuế bằng số chi thêm cho lao động nữ."
+        },
+        {
+         "doc": "N320",
+         "ref": "Điều 21 khoản 2",
+         "text": "Giảm bằng số chi thêm cho lao động dân tộc thiểu số."
+        }
+       ]
+      },
+      {
+       "id": "f-ud-cg",
+       "title": "Chuyển giao công nghệ, dịch vụ công tại địa bàn khó khăn",
+       "law": [
+        {
+         "doc": "N320",
+         "ref": "Điều 21 khoản 3",
+         "text": "Giảm 50% thuế trên phần thu nhập đó."
+        }
+       ]
+      },
+      {
+       "id": "f-ud-ho",
+       "title": "Hộ kinh doanh lên doanh nghiệp",
+       "law": [
+        {
+         "doc": "N320",
+         "ref": "Điều 21 khoản 4",
+         "text": "Miễn 02 năm liên tục kể từ khi có thu nhập chịu thuế, cho doanh nghiệp thuộc mức 15%, 17%. Hộ phải hoạt động liên tục ít nhất 12 tháng; người góp vốn cao nhất, người đại diện không thuộc trường hợp bị loại tại điểm d."
+        }
+       ]
+      },
+      {
+       "id": "f-ud-cl",
+       "title": "Khoa học, đại học công lập phi lợi nhuận",
+       "law": [
+        {
+         "doc": "N320",
+         "ref": "Điều 21 khoản 5",
+         "text": "Miễn thuế với khoản thu theo phạm vi quy định."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "f-ud-ct",
+     "title": "Chuyển tiếp ưu đãi cũ",
+     "law": [
+      {
+       "doc": "L67",
+       "ref": "Điều 20",
+       "text": "Được chọn ưu đãi theo luật lúc cấp phép hoặc luật mới cho thời gian còn lại."
+      },
+      {
+       "doc": "N320",
+       "ref": "Điều 25 khoản 1, 2, 3",
+       "text": "Dự án mới, dự án mở rộng trước ngày Luật có hiệu lực hưởng tiếp hoặc chuyển sang mức mới cao hơn; tính từ kỳ 2025. Khoản thu nhập không còn thuộc diện ưu đãi thì dừng từ 01/10/2025."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "f-nn",
+   "sign": "−",
+   "title": "Thuế đã nộp ở nước ngoài, thuế bổ sung toàn cầu",
+   "form": "C16",
+   "law": [
+    {
+     "doc": "L67",
+     "ref": "Điều 3 khoản 4, 5",
+     "text": "Được trừ thuế đã nộp ở nước ngoài và thuế bổ sung theo quy định IIR vào thuế phải nộp tại Việt Nam."
+    },
+    {
+     "doc": "N320",
+     "ref": "Điều 12 khoản 2",
+     "text": "Có Hiệp định thì theo Hiệp định. Chưa có thì tính 20%, không dùng thuế suất ưu đãi, trừ thuế đã nộp nhưng không quá số thuế tính theo luật Việt Nam. Lãi lỗ ở nước ngoài không bù trừ với trong nước."
+    },
+    {
+     "doc": "N320",
+     "ref": "Điều 12 khoản 2 điểm c",
+     "text": "Thuế bổ sung được phân bổ cũng được trừ, tổng số trừ không vượt thuế tính theo luật Việt Nam."
+    }
+   ]
+  },
+  {
+   "id": "f-g30",
+   "sign": "−",
+   "title": "Giảm 30% cho năm 2026, 2027",
+   "form": "C15",
+   "note": "Xếp ở C15 là cách hiểu của người soạn theo tên chỉ tiêu \"miễn, giảm theo từng thời kỳ\". Lưu ý ngưỡng 10 tỷ xét doanh thu của chính năm 2026, 2027, khác ngưỡng 3 tỷ và 50 tỷ xét năm trước.",
+   "law": [
+    {
+     "doc": "N398",
+     "ref": "Điều 3 khoản 1, 3",
+     "text": "Doanh nghiệp, hợp tác xã, đơn vị sự nghiệp, tổ chức khác thành lập theo pháp luật Việt Nam có doanh thu năm 2026, 2027 không quá 10 tỷ đồng (bán hàng không gồm giảm trừ, tài chính, thu nhập khác). Loại trường hợp chia, tách mà tổng doanh thu trên 10 tỷ."
+    },
+    {
+     "doc": "N398",
+     "ref": "Điều 3 khoản 2",
+     "text": "Tính trên thuế phải nộp sau khi đã trừ ưu đãi, áp dụng cho toàn bộ thu nhập, kể cả thu nhập tại Điều 18 khoản 3 của Luật."
+    },
+    {
+     "doc": "N398",
+     "ref": "Điều 3 khoản 4",
+     "text": "Tự xác định khi tạm nộp quý. Thực tế vượt 10 tỷ thì nộp đủ phần thiếu."
+    }
+   ]
+  },
+  {
+   "id": "f-pp",
+   "title": "Tính theo tỷ lệ % trên doanh thu",
+   "law": [
+    {
+     "doc": "L67",
+     "ref": "Điều 11 khoản 2",
+     "text": "Ba nhóm không tính theo thu nhập."
+    }
+   ],
+   "children": [
+    {
+     "id": "f-pp-nt",
+     "title": "Nhà thầu nước ngoài",
+     "formula": "Thuế = Doanh thu tính thuế × Tỷ lệ %. Hợp đồng net: Doanh thu tính thuế = Doanh thu net ÷ (1 − Tỷ lệ %)",
+     "example": "Phí dịch vụ net 950 triệu: doanh thu tính thuế TNDN = 950 ÷ 0,95 = 1.000 triệu, thuế 50 triệu.",
+     "law": [
+      {
+       "doc": "N320",
+       "ref": "Điều 12 khoản 3",
+       "text": "Dịch vụ 5% (quản lý nhà hàng, khách sạn, casino 10%); dịch vụ gắn hàng hóa không tách được 2%; cung cấp hàng hóa 1%; bản quyền 10%; thuê máy bay, tàu biển 2%; thuê máy móc, phương tiện khác 5%; lãi vay 5%; chuyển nhượng chứng khoán, tái bảo hiểm ra nước ngoài 0,1%; phái sinh 2%; chuyển nhượng vốn 2%; xây dựng, vận tải, hoạt động khác 2%."
+      },
+      {
+       "doc": "T20",
+       "ref": "Điều 7 khoản 1, 2",
+       "text": "Trường hợp áp dụng và không áp dụng."
+      },
+      {
+       "doc": "T20",
+       "ref": "Điều 7 khoản 4, 5",
+       "text": "Cách xác định doanh thu. Không tách được các hoạt động thì áp tỷ lệ cao nhất cho toàn hợp đồng."
+      }
+     ]
+    },
+    {
+     "id": "f-pp-3t",
+     "title": "Doanh thu không quá 3 tỷ, không xác định được chi phí",
+     "law": [
+      {
+       "doc": "N320",
+       "ref": "Điều 12 khoản 4",
+       "text": "Hàng hóa 0,3%; sản xuất, vận tải, xây dựng có vật tư 1,2%; dịch vụ, xây dựng không vật tư 1,5%; cho thuê tài sản, đại lý bảo hiểm, xổ số, đa cấp 4%; nội dung số 4%; khác 0,5%."
+      }
+     ]
+    },
+    {
+     "id": "f-pp-sn",
+     "title": "Hợp tác xã, đơn vị sự nghiệp, tổ chức khác",
+     "law": [
+      {
+       "doc": "N320",
+       "ref": "Điều 12 khoản 5",
+       "text": "Dịch vụ 5%, riêng giáo dục, y tế, biểu diễn nghệ thuật 2%; hàng hóa 1%; khác 2%."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "f-nop",
+   "sign": "=",
+   "title": "Còn phải nộp",
+   "formula": "Thuế phải nộp theo quyết toán − Thuế đã tạm nộp",
+   "form": "I = E − G",
+   "children": [
+    {
+     "id": "f-nop-1",
+     "title": "Tạm nộp theo quý",
+     "note": "Nghị định 252/2026 chưa có trong Project, nội dung lấy từ nguồn công khai.",
+     "law": [
+      {
+       "doc": "X252",
+       "ref": "Điều 24",
+       "text": "Hạn là ngày cuối cùng của tháng đầu quý sau. Tổng tạm nộp 4 quý không thấp hơn 80% thuế theo quyết toán, thiếu thì tính tiền chậm nộp."
+      }
+     ]
+    },
+    {
+     "id": "f-nop-2",
+     "title": "Quyết toán năm",
+     "law": [
+      {
+       "doc": "X252",
+       "ref": "Điều 10",
+       "text": "Hồ sơ nộp chậm nhất ngày cuối cùng của tháng thứ 3 kể từ ngày kết thúc năm. Kỳ dương lịch 2026: 31/3/2027."
+      },
+      {
+       "doc": "T20",
+       "ref": "Điều 4 khoản 2",
+       "text": "Doanh nghiệp tự xác định điều kiện ưu đãi và số lỗ được trừ."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
