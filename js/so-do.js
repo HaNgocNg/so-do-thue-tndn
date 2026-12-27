@@ -38,7 +38,7 @@ export function taoSoDo(khung, lop, day, khiChon) {
       b.className = 'bung'
       b.textContent = mo ? '−' : n.children.length
       b.setAttribute('aria-expanded', mo)
-      b.setAttribute('aria-label', `${mo ? 'Thu gọn' : 'Mở'} ${n.title}`)
+      b.setAttribute('aria-label', `${mo ? 'Collapse' : 'Expand'} ${n.title}`)
       b.onclick = () => batTat(n.id)
       the.append(b)
     }

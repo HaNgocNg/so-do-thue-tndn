@@ -10,7 +10,7 @@ export async function batDauGhiChu(khiDoi) {
   const nut = $('nut-tk'), hop = $('hop-dn')
   const capNhat = phien => {
     nguoi = phien?.user || null
-    nut.textContent = nguoi ? 'Đăng xuất' : 'Đăng nhập'
+    nut.textContent = nguoi ? 'Sign out' : 'Sign in'
     khiDoi()
   }
   nut.hidden = false
@@ -21,7 +21,7 @@ export async function batDauGhiChu(khiDoi) {
     $('dn-loi').textContent = ''
     const { error } = await supabase.auth.signInWithPassword({ email: $('dn-email').value, password: $('dn-mk').value })
     $('dn-mk').value = ''
-    if (error) $('dn-loi').textContent = 'Không đăng nhập được. Kiểm tra lại email và mật khẩu.'
+    if (error) $('dn-loi').textContent = 'Could not sign in. Check your email and password.'
     else hop.close()
   }
   const { data } = await supabase.auth.getSession()
@@ -34,11 +34,11 @@ export async function veGhiChu(khu, idNhanh) {
   if (!supabase) return
   const o = document.createElement('div')
   khu.append(o)
-  if (!nguoi) { o.innerHTML = '<h3>Ghi chú của tôi</h3><p>Đăng nhập ở góc dưới để ghi chú cho nhánh này.</p>'; return }
-  o.innerHTML = '<h3><label for="gc">Ghi chú của tôi</label></h3><textarea id="gc" disabled></textarea><button class="chinh">Lưu</button> <span role="status"></span>'
+  if (!nguoi) { o.innerHTML = '<h3>My notes</h3><p>Sign in at the bottom right to add notes to this branch.</p>'; return }
+  o.innerHTML = '<h3><label for="gc">My notes</label></h3><textarea id="gc" disabled></textarea><button class="chinh">Save</button> <span role="status"></span>'
   const [ta, nut, bao] = [o.querySelector('textarea'), o.querySelector('button'), o.querySelector('span')]
   const { data, error } = await supabase.from('notes').select('content').eq('node_id', idNhanh).maybeSingle()
-  if (error) { bao.textContent = 'Không tải được ghi chú.'; nut.disabled = true; return }
+  if (error) { bao.textContent = 'Could not load your note.'; nut.disabled = true; return }
   ta.value = data?.content || ''
   ta.disabled = false
   nut.onclick = async () => {
@@ -46,6 +46,6 @@ export async function veGhiChu(khu, idNhanh) {
     const { error } = await supabase.from('notes')
       .upsert({ user_id: nguoi.id, node_id: idNhanh, content: ta.value, updated_at: new Date().toISOString() })
     nut.disabled = false
-    bao.textContent = error ? 'Chưa lưu được, thử lại.' : 'Đã lưu.'
+    bao.textContent = error ? 'Not saved. Try again.' : 'Saved.'
   }
 }
