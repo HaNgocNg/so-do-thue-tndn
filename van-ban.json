@@ -1,0 +1,90 @@
+[
+ {
+  "code": "L67",
+  "name": "Law on Corporate Income Tax No. 67/2025/QH15",
+  "short": "CIT Law",
+  "in_project": true,
+  "summary": "Effective 1 October 2025, applies from the 2025 tax period. The Project copy is the original text, not consolidated with later amending laws.",
+  "url": null
+ },
+ {
+  "code": "N320",
+  "name": "Decree 320/2025/ND-CP",
+  "short": "Decree 320",
+  "in_project": true,
+  "summary": "Effective 15 December 2025. Details the CIT Law.",
+  "url": null
+ },
+ {
+  "code": "N441",
+  "name": "Decree 441/2026/ND-CP",
+  "short": "Decree 441",
+  "in_project": true,
+  "summary": "Effective 14 December 2026. Amends Decree 320: documents, payments, high-tech incentives and locations.",
+  "url": null
+ },
+ {
+  "code": "T20",
+  "name": "Circular 20/2026/TT-BTC",
+  "short": "Circular 20",
+  "in_project": true,
+  "summary": "Effective 12 March 2026. Expense files, timing of revenue, foreign contractors.",
+  "url": null
+ },
+ {
+  "code": "N255",
+  "name": "Decree 255/2026/ND-CP",
+  "short": "Decree 255",
+  "in_project": true,
+  "summary": "Effective 1 July 2026, applies from the 2026 tax period. Related-party transactions, replacing Decree 132/2020.",
+  "url": null
+ },
+ {
+  "code": "N398",
+  "name": "Decree 398/2026/ND-CP",
+  "short": "Decree 398",
+  "in_project": true,
+  "summary": "Dated 29 October 2026. 30% CIT reduction for 2026 and 2027.",
+  "url": null
+ },
+ {
+  "code": "N181",
+  "name": "Decree 181/2025/ND-CP",
+  "short": "Decree 181",
+  "in_project": true,
+  "summary": "VAT: non-cash payment documents.",
+  "url": null
+ },
+ {
+  "code": "N81",
+  "name": "Decree 81/2018/ND-CP",
+  "short": "Decree 81",
+  "in_project": true,
+  "summary": "Promotion limits.",
+  "url": null
+ },
+ {
+  "code": "T89",
+  "name": "Form 03/TNDN, Circular 89/2026/TT-BTC",
+  "short": "Circular 89",
+  "in_project": false,
+  "summary": "Item codes of the 2026 CIT finalisation return.",
+  "url": "https://luatvietnam.vn/bieu-mau/mau-so-03-tndnmau-to-khai-quyet-toan-thue-thu-nhap-doanh-nghiep-571-107591-article.html"
+ },
+ {
+  "code": "X141",
+  "name": "Decree 141/2026/ND-CP",
+  "short": "Decree 141",
+  "in_project": false,
+  "summary": "CIT exemption for annual revenue up to VND 1 billion.",
+  "url": "https://einvoice.vn/tin-tuc/nghi-dinh-141-2026-nd-cp-dieu-chinh-chinh-sach-thue-hkd-cnkd"
+ },
+ {
+  "code": "X252",
+  "name": "Decree 252/2026/ND-CP",
+  "short": "Decree 252",
+  "in_project": false,
+  "summary": "Provisional payment and finalisation under Tax Administration Law 108/2025.",
+  "url": "https://kpmg.com/vn/vi/insights/2026/07/decree-252-on-tax-administration.html"
+ }
+]

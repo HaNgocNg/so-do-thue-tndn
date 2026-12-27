@@ -1,6 +1,6 @@
-# Sơ đồ thuế TNDN
+# Vietnam CIT map (sơ đồ thuế TNDN)
 
-Web gồm hai sơ đồ tư duy: chiều xuôi (doanh thu đến thuế phải nộp) và chiều ngược (lợi nhuận kế toán qua chỉ tiêu 03/TNDN), kèm bảng thử số. Viết bằng HTML, CSS, JavaScript thuần, không cần bước build, để bạn đọc được toàn bộ code.
+Web gồm hai sơ đồ tư duy: chiều xuôi (doanh thu đến thuế phải nộp) và chiều ngược (lợi nhuận kế toán qua chỉ tiêu 03/TNDN), kèm bảng thử số. Giao diện tiếng Anh, có tên gốc tiếng Việt dưới mỗi tiêu đề và tìm được bằng cả hai thứ tiếng. Viết bằng HTML, CSS, JavaScript thuần, không cần bước build, để bạn đọc được toàn bộ code.
 
 Ba dịch vụ, mỗi cái một việc:
 
@@ -24,7 +24,7 @@ Nên làm trên máy tính. Sau bước 2 web đã chạy, bước 3 và 4 thêm
 1. Vào vercel.com, đăng nhập bằng GitHub.
 2. **Add New > Project**, chọn repository vừa tạo, **Import**.
 3. Framework Preset để **Other**, ô Build Command để trống. Bấm **Deploy**.
-4. Mở địa chỉ `.vercel.app` được cấp. Góc dưới ghi "Dữ liệu: file JSON trong thư mục data" là đúng.
+4. Mở địa chỉ `.vercel.app` được cấp. Góc dưới ghi "Data: JSON files in the data folder" là đúng.
 
 ### 3. Supabase
 
@@ -40,11 +40,15 @@ Nên làm trên máy tính. Sau bước 2 web đã chạy, bước 3 và 4 thêm
 2. Vercel, project của bạn, **Settings > Environment Variables**, thêm hai biến:
    - `SUPABASE_URL` = Project URL
    - `SUPABASE_PUBLISHABLE_KEY` = Publishable key
-3. **Deployments > Redeploy**. Góc dưới web đổi thành "Dữ liệu: Supabase" và có nút Đăng nhập.
+3. **Deployments > Redeploy**. Góc dưới web đổi thành "Data: Supabase" và có nút Sign in.
 
 **Không dùng secret key (`sb_secret_...`)** ở bất kỳ chỗ nào trong web này. Key đó bỏ qua mọi lớp bảo vệ.
 
 Gói miễn phí của Supabase có thể tạm dừng project lâu không dùng. Khi đó web tự chuyển về file JSON, vào Supabase bật lại là xong.
+
+## Cập nhật từ bản tiếng Việt cũ
+
+Trên GitHub, mở repository, chọn **Add file > Upload files**, kéo toàn bộ file và thư mục vào rồi **Commit changes**. File trùng tên được ghi đè, Vercel tự cập nhật. Nếu đã chạy SQL trên Supabase thì chạy lại cả hai file theo thứ tự 01, 02.
 
 ## Đọc code theo thứ tự này
 
@@ -73,6 +77,6 @@ Cần cài Node.js. Trong thư mục này chạy `npx serve` rồi mở địa c
 
 ## Cập nhật khi luật đổi
 
-Mỗi nhánh có `law`: danh sách `{doc, ref, text}`, trong đó `doc` là mã ở `data/van-ban.json`. Phần `note` là lưu ý thực hành, không phải nội dung văn bản. Danh sách văn bản còn thiếu nằm ở màn hình Văn bản.
+Mỗi nhánh có `law`: danh sách `{doc, ref, text}`, trong đó `doc` là mã ở `data/van-ban.json`. Phần `note` là lưu ý thực hành, không phải nội dung văn bản. Danh sách văn bản còn thiếu nằm ở màn hình Sources.
 
 `02_nap_du_lieu.sql` ghi đè nội dung sơ đồ trong Supabase bằng nội dung file JSON. Nếu bạn đã sửa trực tiếp trong Supabase thì chép về JSON trước. Ghi chú riêng không bị ảnh hưởng.
