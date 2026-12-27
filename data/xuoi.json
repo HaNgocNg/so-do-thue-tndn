@@ -1793,7 +1793,8 @@
        "title": "16. Foreign exchange losses on year-end revaluation",
        "title_vi": "16. Lỗ tỷ giá đánh giá lại cuối kỳ",
        "links": [
-        "f-tnk-h"
+        "f-tnk-h",
+        "f-fx"
        ],
        "law": [
         {
@@ -2063,6 +2064,9 @@
        "ref": "Article 3, Clause 3, Point g",
        "text": "Includes deferred payment and instalment interest, guarantee fees and other fees in loan contracts. Foreign currency: selling proceeds less purchase cost."
       }
+     ],
+     "links": [
+      "f-fx"
      ]
     },
     {
@@ -2070,7 +2074,8 @@
      "title": "Foreign exchange differences",
      "title_vi": "Chênh lệch tỷ giá",
      "links": [
-      "f-kt-16"
+      "f-kt-16",
+      "f-fx"
      ],
      "law": [
       {
@@ -2206,6 +2211,210 @@
        "text": "The net book value is included in other income and may also be depreciated as a deductible expense."
       }
      ]
+    }
+   ]
+  },
+  {
+   "id": "f-fx",
+   "title": "Foreign exchange differences: realised and unrealised",
+   "title_vi": "Chênh lệch tỷ giá: đã thực hiện và chưa thực hiện",
+   "note": "Two questions decide everything. (1) Realised or unrealised? (2) If unrealised, is the balance cash and receivables, or payables? Realised: always counts. Unrealised on payables: counts. Unrealised on cash and receivables: does not count until realised. \"Realised\" and \"unrealised\" are working terms; the Decree says \"arising in the period\" and \"from year-end revaluation\".",
+   "links": [
+    "f-tnk-h",
+    "f-kt-16"
+   ],
+   "law": [
+    {
+     "doc": "N320",
+     "ref": "Article 3, Clause 3, Point h",
+     "text": "Income side: differences arising in the period and from revaluing payables count; revaluation of cash and receivables is excluded."
+    },
+    {
+     "doc": "N320",
+     "ref": "Article 10, Clause 16",
+     "text": "Expense side: the mirror rule for losses."
+    }
+   ],
+   "children": [
+    {
+     "id": "f-fx-1",
+     "title": "1. Realised: always counts for tax",
+     "title_vi": "1. Đã thực hiện: luôn tính vào thu nhập hoặc chi phí",
+     "formula": "Amount in foreign currency × (Rate at the transaction date − Rate on initial recognition)",
+     "example": "Receivable USD 10,000 recorded at 25,000 and collected at 25,300: gain 10,000 × 300 = VND 3 million, taxable.",
+     "note": "For a payable the direction is reversed: a higher rate at payment is a loss.",
+     "law": [
+      {
+       "doc": "N320",
+       "ref": "Article 3, Clause 3, Point h2",
+       "text": "Taxable difference: rate when the foreign-currency item arises (is settled) against the rate on initial recognition."
+      },
+      {
+       "doc": "N320",
+       "ref": "Article 10, Clause 16, Point b",
+       "text": "Same measure for deductible losses on receivables, loans granted, cash, deposits and cash in transit."
+      }
+     ],
+     "children": [
+      {
+       "id": "f-fx-1a",
+       "title": "Selling foreign currency",
+       "title_vi": "Bán ngoại tệ",
+       "formula": "Selling proceeds − Purchase cost of the currency sold",
+       "links": [
+        "f-tnk-g"
+       ],
+       "law": [
+        {
+         "doc": "N320",
+         "ref": "Article 3, Clause 3, Point g2",
+         "text": "Income from selling foreign currency is total proceeds less total purchase price or cost of the currency sold."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "f-fx-2",
+     "title": "2. Unrealised at year end: depends on the balance",
+     "title_vi": "2. Chưa thực hiện cuối kỳ: tùy loại số dư",
+     "law": [
+      {
+       "doc": "N320",
+       "ref": "Article 3, Clause 3, Point h3; Article 10, Clause 16",
+       "text": "The Decree separates cash and receivables from payables."
+      }
+     ],
+     "children": [
+      {
+       "id": "f-fx-2a",
+       "title": "Cash, deposits, cash in transit, receivables: excluded",
+       "title_vi": "Tiền, tiền gửi, tiền đang chuyển, phải thu: loại ra",
+       "form": "Loss: B4. Gain: B12",
+       "example": "Receivable USD 10,000 recorded at 25,000, year-end rate 25,500: accounting gain VND 5 million. Deduct 5 million in B12.",
+       "links": [
+        "r-b4-16",
+        "r-b12-1"
+       ],
+       "law": [
+        {
+         "doc": "N320",
+         "ref": "Article 3, Clause 3, Point h3",
+         "text": "Revaluation gains are not included in taxable income."
+        },
+        {
+         "doc": "N320",
+         "ref": "Article 10, Clause 16",
+         "text": "Revaluation losses are not deductible."
+        }
+       ]
+      },
+      {
+       "id": "f-fx-2b",
+       "title": "Payables: included",
+       "title_vi": "Nợ phải trả: tính thuế ngay",
+       "form": "No adjustment",
+       "example": "Payable USD 10,000 recorded at 25,000, year-end rate 25,500: loss VND 5 million, deductible this year.",
+       "note": "Foreign-currency borrowings are normally treated as payables here. A common error is to add back or deduct the whole net revaluation without separating the payables part.",
+       "law": [
+        {
+         "doc": "N320",
+         "ref": "Article 3, Clause 3, Point h1",
+         "text": "Revaluation gains on payables count as income."
+        },
+        {
+         "doc": "N320",
+         "ref": "Article 10, Clause 16",
+         "text": "Revaluation losses on payables are carved out of the non-deductible list, so they are deductible."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "f-fx-3",
+     "title": "3. Following year: reverse what was excluded",
+     "title_vi": "3. Năm sau: hoàn lại phần đã loại",
+     "form": "B7, B12",
+     "note": "The adjustment is needed when the books carry the revalued balance into the new year.",
+     "links": [
+      "r-b7-3",
+      "r-b12-3"
+     ],
+     "law": [
+      {
+       "doc": "N320",
+       "ref": "Article 3, Clause 3, Point h2; Article 10, Clause 16, Point b",
+       "text": "On realisation, tax compares with the rate on initial recognition, not with last year-end's rate."
+      }
+     ],
+     "children": [
+      {
+       "id": "f-fx-3a",
+       "title": "Two-year example: receivable",
+       "title_vi": "Ví dụ 2 năm: khoản phải thu",
+       "example": "USD 10,000 recorded at 25,000; year-end 25,500; collected next year at 25,300. Year 1: accounting +5 million, B12 −5, tax 0. Year 2: accounting −2 million, B7 +5, tax +3. Total for both: +3 million.",
+       "links": [
+        "r-b12-1",
+        "r-b7-3"
+       ]
+      },
+      {
+       "id": "f-fx-3b",
+       "title": "Two-year example: receivable with a loss first",
+       "title_vi": "Ví dụ 2 năm: phải thu lỗ trước",
+       "example": "USD 10,000 recorded at 25,500; year-end 25,000; collected at 25,200. Year 1: accounting −5 million, B4 +5, tax 0. Year 2: accounting +2 million, B12 −5, tax −3. Total for both: −3 million.",
+       "links": [
+        "r-b4-16",
+        "r-b12-3"
+       ]
+      },
+      {
+       "id": "f-fx-3c",
+       "title": "Two-year example: payable",
+       "title_vi": "Ví dụ 2 năm: khoản phải trả",
+       "example": "USD 10,000 recorded at 25,000; year-end 25,500; paid at 25,300. Year 1: accounting −5 million, tax −5. Year 2: accounting +2 million, tax +2. No adjustment in either year. Total for both: −3 million."
+      }
+     ]
+    },
+    {
+     "id": "f-fx-4",
+     "title": "4. Which income does it belong to?",
+     "title_vi": "4. Thuộc thu nhập nào",
+     "note": "This matters most when the core business enjoys incentives, because the difference may then follow the incentivised income.",
+     "links": [
+      "f-ud-dk"
+     ],
+     "law": [
+      {
+       "doc": "N320",
+       "ref": "Article 3, Clause 3, Point h1",
+       "text": "Directly related to revenue and costs of the core business: goes into that activity's income or expense. Not directly related: a loss is a financial expense, a gain is other income."
+      },
+      {
+       "doc": "N320",
+       "ref": "Article 10, Clause 16, Point a",
+       "text": "For operating enterprises, including while building fixed assets, differences from foreign-currency transactions go to financial income or financial expense of the period."
+      }
+     ]
+    },
+    {
+     "id": "f-fx-5",
+     "title": "5. Summary table for the return",
+     "title_vi": "5. Bảng tổng hợp để lập tờ khai",
+     "note": "Realised gain or loss: no adjustment, except the reversal of prior-year amounts. Unrealised gain on cash and receivables: B12. Unrealised loss on cash and receivables: B4. Unrealised gain or loss on payables: no adjustment. Prior-year excluded gain now realised: B7. Prior-year excluded loss now realised: B12.",
+     "links": [
+      "r-b4-16",
+      "r-b12-1",
+      "r-b7-3",
+      "r-b12-3"
+     ]
+    },
+    {
+     "id": "f-fx-6",
+     "title": "6. Schedule to keep, and open points",
+     "title_vi": "6. Bảng theo dõi và điểm còn mở",
+     "note": "Keep one line per balance: currency, original rate, year-end rate, unrealised amount, type (cash and receivables, or payables), amount excluded this year, amount reversed. If the books show only a net revaluation figure, split it back to gross first. Not covered by the Project documents: which bank rate to use for revaluation (accounting regime), and exchange differences of a new enterprise before it starts operating. Clause 16a speaks only of enterprises already operating."
     }
    ]
   },

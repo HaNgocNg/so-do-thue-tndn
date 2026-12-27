@@ -552,7 +552,8 @@
          "form": "B4",
          "note": "Separate the year-end revaluation of accounts 111, 112 and 131 from account 635. Do not disallow the portion on accounts 331 and 341.",
          "links": [
-          "f-kt-16"
+          "f-kt-16",
+          "f-fx"
          ],
          "law": [
           {
@@ -851,7 +852,8 @@
        "form": "B7",
        "note": "The counterpart of last year's B12. Without tracking, this gain is missed.",
        "links": [
-        "f-tnk-h"
+        "f-tnk-h",
+        "f-fx"
        ],
        "law": [
         {
@@ -1015,7 +1017,8 @@
        "title_vi": "Lãi tỷ giá đánh giá lại tiền, phải thu",
        "form": "B12",
        "links": [
-        "f-tnk-h"
+        "f-tnk-h",
+        "f-fx"
        ],
        "law": [
         {
@@ -1052,7 +1055,8 @@
        "title_vi": "Lỗ tỷ giá năm trước đã loại nay thực hiện",
        "form": "B12",
        "links": [
-        "f-kt-16"
+        "f-kt-16",
+        "f-fx"
        ],
        "law": [
         {
