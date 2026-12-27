@@ -2,6 +2,7 @@
   "name": "so-do-thue-tndn",
   "private": true,
   "type": "module",
+  "engines": { "node": "22.x" },
   "scripts": {
     "seed": "node scripts/tao-seed.mjs",
     "kiem-tra": "node --test scripts/kiem-tra.mjs"

@@ -959,7 +959,7 @@
        "id": "f-kt-5",
        "title": "5. Provisions not in line with regulations",
        "title_vi": "5. Dự phòng không đúng quy định",
-       "note": "Detailed provision levels are in a separate circular that is not in the Project. Auditors often require provisions based on actual risk, so the accounting figure is often higher than the tax figure.",
+       "note": "Accounting provisions often follow actual risk, so they can be higher than the tax figure. The part above Circular 48 is added back.",
        "law": [
         {
          "doc": "L67",
@@ -970,6 +970,218 @@
          "doc": "N320",
          "ref": "Article 10, Clause 5",
          "text": "Provisions for inventory devaluation, financial investments, doubtful debts, warranties, and professional risk of valuation and audit firms."
+        },
+        {
+         "doc": "T48",
+         "ref": "Articles 3 to 7",
+         "text": "Level and method of each provision, amended by Circular 24/2022."
+        }
+       ],
+       "children": [
+        {
+         "id": "f-dp-ntc",
+         "title": "Common principles",
+         "title_vi": "Nguyên tắc chung",
+         "example": "Balance brought forward 100. Required this year 140: expense 40. Required 70: reverse 30.",
+         "links": [
+          "r-b12-2"
+         ],
+         "law": [
+          {
+           "doc": "T48",
+           "ref": "Article 3",
+           "text": "Provisions are made at the date of the annual financial statements. No provision under this Circular for overseas investments."
+          },
+          {
+           "doc": "T48",
+           "ref": "Articles 4 to 7",
+           "text": "Compare the required balance with the existing balance. Equal: no entry. Higher: add the difference. Lower: reverse the difference."
+          }
+         ]
+        },
+        {
+         "id": "f-dp-ktk",
+         "title": "Inventory devaluation",
+         "title_vi": "Dự phòng giảm giá hàng tồn kho",
+         "formula": "Quantity × (Cost − Net realisable value)",
+         "example": "1,000 units, cost 50, net realisable value 42: provision 1,000 × 8 = 8,000.",
+         "note": "Group policies based on ageing (for example 50% after 6 months) do not meet this test. Add back the part without evidence of net realisable value.",
+         "law": [
+          {
+           "doc": "T48",
+           "ref": "Article 4",
+           "text": "Inventory whose cost is above net realisable value, with valid invoices and documents proving cost, and owned by the enterprise at the reporting date. Calculated item by item with a schedule."
+          },
+          {
+           "doc": "T48",
+           "ref": "Article 4",
+           "text": "Damaged or expired inventory: a disposal council decides. The actual loss is the uncollectible difference after compensation and disposal proceeds."
+          }
+         ]
+        },
+        {
+         "id": "f-dp-ck",
+         "title": "Securities",
+         "title_vi": "Dự phòng giảm giá chứng khoán",
+         "formula": "Book value − Quantity × Market price",
+         "links": [
+          "f-ck"
+         ],
+         "law": [
+          {
+           "doc": "T48",
+           "ref": "Article 5",
+           "text": "Listed: closing price on the latest trading day. UPCoM: average reference price of the last 30 trading days. Corporate bonds: latest price within 10 days, otherwise no provision."
+          },
+          {
+           "doc": "T48",
+           "ref": "Article 5",
+           "text": "No trading for 30 days, or delisted: use the rule for losses on other investments."
+          },
+          {
+           "doc": "T24",
+           "ref": "Article 1",
+           "text": "Government bonds, Government-guaranteed bonds and municipal bonds are excluded."
+          }
+         ]
+        },
+        {
+         "id": "f-dp-dt",
+         "title": "Losses on other investments",
+         "title_vi": "Dự phòng tổn thất đầu tư khác",
+         "formula": "Ownership % × (Owners' invested capital − Owners' equity of the investee)",
+         "example": "Investee: invested capital 10,000, equity 7,000. You own 30%, book value 3,000: provision 30% × 3,000 = 900.",
+         "law": [
+          {
+           "doc": "T48",
+           "ref": "Article 5",
+           "text": "For capital in subsidiaries, joint ventures, associates and long-term investments that make losses. Capped at the book value of the investment, using financial statements at the same date."
+          }
+         ]
+        },
+        {
+         "id": "f-dp-no",
+         "title": "Doubtful debts",
+         "title_vi": "Dự phòng nợ phải thu khó đòi",
+         "links": [
+          "v-dk"
+         ],
+         "law": [
+          {
+           "doc": "T48",
+           "ref": "Article 6",
+           "text": "Receivables that are overdue, or not yet due but unlikely to be collected. Evidence: contract, invoice, handover or acceptance minutes, debt reconciliation or demand letter with proof of sending. No provision for dividends and profits receivable."
+          }
+         ],
+         "children": [
+          {
+           "id": "f-dp-no1",
+           "title": "Rates by overdue period",
+           "title_vi": "Mức trích theo thời gian quá hạn",
+           "example": "Debt of 200 overdue 14 months: 200 × 50% = 100.",
+           "law": [
+            {
+             "doc": "T48",
+             "ref": "Article 6",
+             "text": "6 months to under 1 year: 30%. 1 to under 2 years: 50%. 2 to under 3 years: 70%. From 3 years: 100%."
+            },
+            {
+             "doc": "T48",
+             "ref": "Article 6",
+             "text": "The overdue period runs from the original due date. Extensions agreed between the parties are ignored."
+            }
+           ]
+          },
+          {
+           "id": "f-dp-no2",
+           "title": "Telecom and retail debts of individuals",
+           "title_vi": "Nợ cước viễn thông, bán lẻ của cá nhân",
+           "law": [
+            {
+             "doc": "T48",
+             "ref": "Article 6",
+             "text": "3 to under 6 months: 30%. 6 to under 9 months: 50%. 9 to under 12 months: 70%. From 12 months: 100%."
+            }
+           ]
+          },
+          {
+           "id": "f-dp-no3",
+           "title": "Net off with payables to the same party",
+           "title_vi": "Bù trừ với nợ phải trả cùng đối tượng",
+           "example": "Example in the Circular (VND million): receivables 5 (7 months), 15 (13 months), 10 (25 months), total 30; payable to the same party 10, net 20. Provision: 5/30 × 20 × 30% = 1; 15/30 × 20 × 50% = 5; 10/30 × 20 × 70% = 4.67.",
+           "note": "A frequent audit finding: a provision made on the gross balance while a payable to the same party exists.",
+           "law": [
+            {
+             "doc": "T48",
+             "ref": "Article 6",
+             "text": "If the enterprise also owes the debtor, the provision is made on the net amount, allocated by overdue period, based on a reconciliation signed by both sides."
+            }
+           ]
+          },
+          {
+           "id": "f-dp-no4",
+           "title": "Not yet due, but the debtor is failing",
+           "title_vi": "Chưa đến hạn nhưng khó thu hồi",
+           "law": [
+            {
+             "doc": "T48",
+             "ref": "Article 6",
+             "text": "Debtor bankrupt or in bankruptcy proceedings, absconded, prosecuted, detained, on trial, serving a sentence, or seriously ill or deceased: the enterprise estimates the loss itself."
+            }
+           ]
+          },
+          {
+           "id": "f-dp-no5",
+           "title": "Writing off debts",
+           "title_vi": "Xóa nợ không có khả năng thu hồi",
+           "links": [
+            "f-tnk"
+           ],
+           "law": [
+            {
+             "doc": "T48",
+             "ref": "Article 6",
+             "text": "Write-off needs one of the listed cases and a full dossier. It includes debts still uncollected 3 years after a 100% provision (1 year for telecom and retail debts). Keep tracking off balance sheet for at least 10 years. Later recoveries are income."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "id": "f-dp-bh",
+         "title": "Warranty",
+         "title_vi": "Dự phòng bảo hành",
+         "example": "Sales with warranty 40,000: the ceiling is 5% × 40,000 = 2,000.",
+         "law": [
+          {
+           "doc": "T48",
+           "ref": "Article 7",
+           "text": "Committed warranty only. Up to 5% of the sales revenue of goods and services, and up to 5% of the contract value for construction. The unused part is reversed to income when the warranty ends."
+          }
+         ]
+        },
+        {
+         "id": "f-dp-nn",
+         "title": "Professional risk of valuation and audit firms",
+         "title_vi": "Dự phòng rủi ro nghề nghiệp",
+         "law": [
+          {
+           "doc": "N320",
+           "ref": "Article 10, Clause 5",
+           "text": "Provisions of valuation and independent audit firms made under their own rules are also within scope."
+          }
+         ]
+        },
+        {
+         "id": "f-dp-ss",
+         "title": "Accounting figure versus tax figure",
+         "title_vi": "So sánh số kế toán và số thuế",
+         "example": "Expected credit loss 500, Circular 48 allows 320: add back 180 in B4. Next year the debt is collected and 500 is reversed: only 320 is taxed, so deduct 180 in B12.",
+         "note": "Make a table for each provision: accounting balance, tax balance under Circular 48, difference. Add back the yearly increase of the difference in B4; deduct the decrease in B12.",
+         "links": [
+          "r-b4-5",
+          "r-b12-2"
+         ]
         }
        ]
       },
@@ -990,6 +1202,270 @@
         }
        ],
        "children": [
+        {
+         "id": "f-kh",
+         "title": "How depreciation is calculated (accounting and tax base)",
+         "title_vi": "Cách trích khấu hao theo Thông tư 45/2013 hợp nhất",
+         "law": [
+          {
+           "doc": "V12",
+           "ref": "Consolidated text of Circular 45/2013/TT-BTC",
+           "text": "Consolidates Circulars 45/2013, 147/2016, 28/2017 and 30/2025. It sets the levels that CIT rules refer to."
+          },
+          {
+           "doc": "N320",
+           "ref": "Article 10, Clause 6, Point d",
+           "text": "Depreciation above Ministry of Finance levels is not deductible."
+          }
+         ],
+         "children": [
+          {
+           "id": "f-kh-1",
+           "title": "1. Is it a fixed asset?",
+           "title_vi": "1. Tiêu chuẩn tài sản cố định",
+           "note": "Below VND 30 million it is a tool, allocated over at most 3 years.",
+           "law": [
+            {
+             "doc": "V12",
+             "ref": "Article 3, Clause 1",
+             "text": "All three: certain future economic benefits, useful life above 1 year, and reliably measured cost from VND 30 million."
+            },
+            {
+             "doc": "V12",
+             "ref": "Article 3, Clause 2",
+             "text": "Internally developed intangibles must meet 7 conditions."
+            }
+           ],
+           "children": [
+            {
+             "id": "f-kh-1a",
+             "title": "Costs that are not intangible assets",
+             "title_vi": "Chi phí không phải TSCĐ vô hình",
+             "law": [
+              {
+               "doc": "V12",
+               "ref": "Article 3, Clause 3",
+               "text": "Set-up, training, pre-opening advertising, research and relocation costs; costs to use technical know-how, patents, trademarks and business advantages. Allocated to expense over at most 3 years."
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "id": "f-kh-2",
+           "title": "2. Historical cost",
+           "title_vi": "2. Nguyên giá",
+           "links": [
+            "v-vao-kd"
+           ],
+           "law": [
+            {
+             "doc": "V12",
+             "ref": "Article 4",
+             "text": "Purchase price, non-refundable taxes and direct costs to bring the asset into use. Special rules for self-built, exchanged, contributed, donated and finance-leased assets."
+            }
+           ],
+           "children": [
+            {
+             "id": "f-kh-2a",
+             "title": "Upgrade or repair?",
+             "title_vi": "Nâng cấp hay sửa chữa",
+             "note": "Test: does the work add capacity, life or quality above the original design? If yes, capitalise.",
+             "law": [
+              {
+               "doc": "V12",
+               "ref": "Article 7",
+               "text": "Upgrades increase historical cost. Repairs are expensed, or allocated over at most 3 years. Assets needing cyclical repairs may accrue the cost by estimate, then settle to actual."
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "id": "f-kh-3",
+           "title": "3. Assets that are not depreciated",
+           "title_vi": "3. Tài sản không trích khấu hao",
+           "links": [
+            "f-kt-6a",
+            "f-kt-6e4"
+           ],
+           "law": [
+            {
+             "doc": "V12",
+             "ref": "Article 9, Clause 1",
+             "text": "Fully depreciated but still used, lost awaiting settlement, held for others, not used in business, welfare assets (with exceptions) and long-term land use rights."
+            },
+            {
+             "doc": "V12",
+             "ref": "Article 9, Clause 9",
+             "text": "Depreciation starts on the day the asset goes into use for business and stops on the day it is withdrawn."
+            }
+           ]
+          },
+          {
+           "id": "f-kh-4",
+           "title": "4. Useful life",
+           "title_vi": "4. Thời gian trích khấu hao",
+           "law": [
+            {
+             "doc": "V12",
+             "ref": "Article 10",
+             "text": "New tangible assets: within the range in Appendix 1. A life outside the range, or a change, needs a plan and approval, and may be changed only once per asset."
+            }
+           ],
+           "children": [
+            {
+             "id": "f-kh-4a",
+             "title": "Main ranges in Appendix 1",
+             "title_vi": "Khung thời gian chính trong Phụ lục 1",
+             "example": "Company uses 4 years for a car, range 6 to 10. Cost 1,200: accounting 300 per year, tax maximum 200. Add back 100 per year.",
+             "links": [
+              "r-b4-6"
+             ],
+             "law": [
+              {
+               "doc": "V12",
+               "ref": "Appendix 1",
+               "text": "Solid buildings 25 to 50 years; other buildings 6 to 25; road vehicles 6 to 10; construction machinery 8 to 15; telecom, electronic and IT machinery 3 to 15; computers and management tools 3 to 8; other intangible assets 2 to 20."
+              }
+             ]
+            },
+            {
+             "id": "f-kh-4b",
+             "title": "Used assets",
+             "title_vi": "Tài sản đã qua sử dụng",
+             "formula": "Fair value ÷ Price of a new equivalent asset × Life of the new asset",
+             "example": "Fair value 300, new price 500, new life 10 years: 300 ÷ 500 × 10 = 6 years.",
+             "law": [
+              {
+               "doc": "V12",
+               "ref": "Article 10",
+               "text": "Formula for used tangible assets."
+              }
+             ]
+            },
+            {
+             "id": "f-kh-4c",
+             "title": "Intangible assets",
+             "title_vi": "Tài sản cố định vô hình",
+             "law": [
+              {
+               "doc": "V12",
+               "ref": "Article 11",
+               "text": "Set by the enterprise, at most 20 years. Definite-term land use rights: the permitted term. Intellectual property: the protection term."
+              }
+             ]
+            },
+            {
+             "id": "f-kh-4d",
+             "title": "BOT and business cooperation projects",
+             "title_vi": "Dự án BOT, hợp đồng hợp tác kinh doanh",
+             "law": [
+              {
+               "doc": "V12",
+               "ref": "Article 12",
+               "text": "Life may follow the period of operation and capital recovery of the project."
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "id": "f-kh-5",
+           "title": "5. Method",
+           "title_vi": "5. Phương pháp trích",
+           "law": [
+            {
+             "doc": "V12",
+             "ref": "Article 13",
+             "text": "Three methods. Notify the tax authority before use and apply consistently. The method may be changed once per asset."
+            }
+           ],
+           "children": [
+            {
+             "id": "f-kh-5a",
+             "title": "Straight line",
+             "title_vi": "Đường thẳng",
+             "formula": "Historical cost ÷ Useful life",
+             "example": "120 million over 10 years = 12 million per year, 1 million per month.",
+             "law": [
+              {
+               "doc": "V12",
+               "ref": "Article 13; Appendix 2",
+               "text": "Default method."
+              }
+             ],
+             "children": [
+              {
+               "id": "f-kh-5a1",
+               "title": "Accelerated: at most 2 times",
+               "title_vi": "Khấu hao nhanh: tối đa 2 lần",
+               "links": [
+                "f-kt-6d"
+               ],
+               "law": [
+                {
+                 "doc": "V12",
+                 "ref": "Article 13",
+                 "text": "For machinery, measuring equipment, transport, management tools, livestock and perennial gardens. At most 2 times the straight-line level, and the business must be profitable. The excess is not deductible."
+                }
+               ]
+              }
+             ]
+            },
+            {
+             "id": "f-kh-5b",
+             "title": "Declining balance with adjustment",
+             "title_vi": "Số dư giảm dần có điều chỉnh",
+             "formula": "Net book value × (Straight-line rate × Coefficient)",
+             "example": "Cost 50 million, 5 years: rate 20% × 2 = 40%. Years: 20; 12; 7.2; 5.4; 5.4 million.",
+             "law": [
+              {
+               "doc": "V12",
+               "ref": "Article 13; Appendix 2",
+               "text": "For new machinery and measuring equipment in fast-changing technology. Coefficient 1.5 up to 4 years, 2.0 over 4 to 6 years, 2.5 over 6 years. Switch to straight line when it gives a higher amount."
+              }
+             ]
+            },
+            {
+             "id": "f-kh-5c",
+             "title": "Units of production",
+             "title_vi": "Số lượng, khối lượng sản phẩm",
+             "formula": "Output × (Historical cost ÷ Total designed output)",
+             "example": "450 million ÷ 2,400,000 m³ = VND 187.5 per m³. Output 14,000 m³ in a month: 2,625,000.",
+             "law": [
+              {
+               "doc": "V12",
+               "ref": "Article 13; Appendix 2",
+               "text": "For assets directly making products, with a known designed output and actual capacity use of at least 100% of design."
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "id": "f-kh-6",
+           "title": "6. Then apply the CIT limits",
+           "title_vi": "6. Áp các giới hạn của thuế TNDN",
+           "note": "A correct accounting charge can still be disallowed: car cost above VND 1.6 billion, asset not used for business, no ownership documents, or idle too long.",
+           "links": [
+            "f-kt-6a",
+            "f-kt-6b",
+            "f-kt-6d",
+            "f-kt-6e1",
+            "f-kt-6e2",
+            "f-kt-6e4"
+           ],
+           "law": [
+            {
+             "doc": "N320",
+             "ref": "Article 10, Clause 6",
+             "text": "Tax limits, listed in the branches next to this one."
+            }
+           ]
+          }
+         ]
+        },
         {
          "id": "f-kt-6a",
          "title": "a. Assets not used for business",
@@ -1747,49 +2223,8 @@
      "text": "Taxable income formula."
     }
    ],
-   "children": [
-    {
-     "id": "f-bt-1",
-     "title": "Offsetting profits and losses between activities",
-     "title_vi": "Bù trừ lãi lỗ giữa các hoạt động",
-     "law": [
-      {
-       "doc": "L67",
-       "ref": "Article 7, Clause 3",
-       "text": "Losses may be offset against a profitable activity of the enterprise's choice."
-      },
-      {
-       "doc": "N320",
-       "ref": "Article 6, Clause 2",
-       "text": "The remaining income is taxed at the rate of the activity that still has income."
-      }
-     ]
-    },
-    {
-     "id": "f-bt-2",
-     "title": "No offset of real estate losses against incentivised activities",
-     "title_vi": "Không bù lỗ bất động sản vào hoạt động ưu đãi",
-     "form": "C3b, D2b",
-     "law": [
-      {
-       "doc": "N320",
-       "ref": "Article 6, Clause 3",
-       "text": "Losses from transfers of real estate, projects and rights to participate in projects cannot be offset against activities enjoying tax incentives."
-      }
-     ]
-    },
-    {
-     "id": "f-bt-3",
-     "title": "Mineral projects calculated separately",
-     "title_vi": "Dự án khoáng sản phải tính riêng",
-     "law": [
-      {
-       "doc": "L67",
-       "ref": "Article 7, Clause 4",
-       "text": "Transfers of mineral projects and of exploration, mining and processing rights are declared separately, with no offsetting."
-      }
-     ]
-    }
+   "links": [
+    "f-lo-a"
    ]
   },
   {
@@ -2062,73 +2497,284 @@
   {
    "id": "f-lo",
    "sign": "−",
-   "title": "Losses carried forward",
-   "title_vi": "Lỗ được chuyển",
-   "form": "C3a, D2a",
+   "title": "Losses: offset first, then carry forward",
+   "title_vi": "Lỗ: bù trừ trước, kết chuyển sau",
+   "formula": "Assessable income = Taxable income − (Exempt income + Losses carried forward)",
+   "form": "C3a, C3b, D2a, D2b",
+   "note": "The sign is minus. Work in this order: (1) offset profits and losses of this year between activities, (2) then use losses of the last 5 years.",
    "law": [
     {
      "doc": "L67",
-     "ref": "Article 16",
-     "text": "Losses may be carried forward for up to 5 consecutive years from the year after the loss arose."
+     "ref": "Article 7, Clause 3; Article 16",
+     "text": "Offsetting between activities, and carrying losses forward."
     },
     {
      "doc": "N320",
-     "ref": "Article 7",
+     "ref": "Articles 6, 7",
      "text": "Detailed rules."
     }
    ],
    "children": [
     {
-     "id": "f-lo-1",
-     "title": "In full and consecutively",
-     "title_vi": "Toàn bộ và liên tục",
-     "note": "If a profitable year goes by without using the loss, that year still counts towards the 5-year limit.",
+     "id": "f-lo-a",
+     "title": "Step 1. Offset within the same year",
+     "title_vi": "Bước 1. Bù trừ lỗ trong cùng kỳ tính thuế",
+     "example": "Trading +500, services −200, real estate −100 (no incentives): 500 − 200 − 100 = 200 taxable income.",
      "law": [
       {
        "doc": "N320",
-       "ref": "Article 7, Clause 2",
-       "text": "A loss is the negative difference in assessable income, excluding prior-year losses. It must be carried forward in full and consecutively; years cannot be chosen. Quarterly losses may be offset within the year for provisional payments."
+       "ref": "Article 6, Clause 1",
+       "text": "Taxable income from business is the total income of all business activities in the tax period."
+      }
+     ],
+     "children": [
+      {
+       "id": "f-bt-1",
+       "title": "General principle: the company chooses where to offset",
+       "title_vi": "Nguyên tắc chung: doanh nghiệp tự chọn hoạt động để bù trừ",
+       "example": "Activity A (rate 20%) +300, activity B (rate 10%) +300, activity C −200. Offset against A: A 100 × 20% + B 300 × 10% = 50. Offset against B: A 300 × 20% + B 100 × 10% = 70. Offsetting against the 20% income saves 20.",
+       "note": "Offset against the income with the highest rate first. Keep a separate profit and loss for each activity to support the choice.",
+       "links": [
+        "f-ud"
+       ],
+       "law": [
+        {
+         "doc": "L67",
+         "ref": "Article 7, Clause 3",
+         "text": "Losses may be offset against a profitable activity of the enterprise's choice."
+        },
+        {
+         "doc": "N320",
+         "ref": "Article 6, Clause 2",
+         "text": "A loss-making activity may be offset against the income of any profitable activities the enterprise chooses, except in Clauses 3 and 4. The income left is taxed at the rate of the activity that still has income."
+        }
+       ]
+      },
+      {
+       "id": "f-bt-2",
+       "title": "Exception 1: real estate and project transfer losses",
+       "title_vi": "Ngoại lệ 1: lỗ bất động sản, chuyển nhượng dự án",
+       "form": "C3b, D2b",
+       "example": "Real estate −100, incentivised factory +300, trading (20%) +60. Only 60 can be offset. The remaining 40 is carried forward.",
+       "note": "The ban covers incentivised income only. Offset against ordinary income is allowed.",
+       "links": [
+        "f-bds"
+       ],
+       "law": [
+        {
+         "doc": "N320",
+         "ref": "Article 6, Clause 3",
+         "text": "Losses from transfers of real estate, investment projects and rights to participate in projects cannot be offset against income of activities enjoying tax incentives."
+        },
+        {
+         "doc": "N320",
+         "ref": "Article 16, Clause 2",
+         "text": "Loss rules for real estate transfers."
+        }
+       ],
+       "children": [
+        {
+         "id": "f-bt-2a",
+         "title": "Reverse direction: business losses against real estate profit",
+         "title_vi": "Chiều ngược lại: lỗ kinh doanh bù vào lãi bất động sản",
+         "note": "Clause 3 restricts losses from real estate only. For a business loss set against real estate profit, the general principle in Clause 2 applies.",
+         "law": [
+          {
+           "doc": "N320",
+           "ref": "Article 6, Clauses 2, 3",
+           "text": "General principle and its exception."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "f-bt-3",
+       "title": "Exception 2: mineral projects stand alone",
+       "title_vi": "Ngoại lệ 2: dự án khoáng sản tính riêng",
+       "law": [
+        {
+         "doc": "N320",
+         "ref": "Article 6, Clause 4",
+         "text": "Income from transfers of mineral exploration, exploitation and processing projects, participation rights and mineral rights is declared separately. Neither profit nor loss may be offset with business activities of the period."
+        }
+       ]
+      },
+      {
+       "id": "f-bt-4",
+       "title": "Exception 3: overseas projects",
+       "title_vi": "Ngoại lệ 3: dự án đầu tư ở nước ngoài",
+       "links": [
+        "f-nn"
+       ],
+       "law": [
+        {
+         "doc": "N320",
+         "ref": "Article 12, Clause 2, Point b5",
+         "text": "Profits and losses of overseas projects are not offset with domestic income."
+        }
+       ]
+      },
+      {
+       "id": "f-bt-5",
+       "title": "Matrix: which loss can meet which profit",
+       "title_vi": "Bảng đối chiếu: lỗ nào bù được vào lãi nào",
+       "note": "Ordinary business loss → ordinary, real estate or incentivised income: yes. Real estate or project loss → ordinary income: yes; incentivised income: no. Mineral transfer loss → only the same activity in later years. Overseas loss → not against domestic income.",
+       "law": [
+        {
+         "doc": "N320",
+         "ref": "Article 6, Clauses 2 to 4; Article 7, Clause 3; Article 12, Clause 2",
+         "text": "Sources of the matrix."
+        }
+       ]
       }
      ]
     },
     {
-     "id": "f-lo-2",
-     "title": "Losses adjusted by tax audit",
-     "title_vi": "Khi thanh tra xác định lại lỗ",
+     "id": "f-lo-b",
+     "title": "Step 2. Carry forward for up to 5 years",
+     "title_vi": "Bước 2. Kết chuyển lỗ tối đa 5 năm",
+     "form": "C3a, D2a",
+     "links": [
+      "r-c3"
+     ],
      "law": [
       {
-       "doc": "N320",
-       "ref": "Article 7, Clause 2, Point b1",
-       "text": "Follow the audit conclusion, still within the 5-year limit."
-      }
-     ]
-    },
-    {
-     "id": "f-lo-3",
-     "title": "Mineral losses and old real estate losses",
-     "title_vi": "Lỗ khoáng sản, lỗ bất động sản cũ",
-     "law": [
-      {
-       "doc": "N320",
-       "ref": "Article 7, Clause 3",
-       "text": "Losses from mineral project transfers may be carried forward only against that same activity."
+       "doc": "L67",
+       "ref": "Article 16",
+       "text": "Up to 5 consecutive years from the year after the loss arose."
       },
       {
        "doc": "N320",
-       "ref": "Article 25, Clause 4",
-       "text": "Losses arising before the Decree and still within the time limit continue to be carried forward. Prior-period real estate and project losses cannot be used against incentivised income."
+       "ref": "Article 7, Clause 2",
+       "text": "After annual finalisation, the loss is carried in full and consecutively to the taxable income of the following years."
       }
-     ]
-    },
-    {
-     "id": "f-lo-4",
-     "title": "Division, merger and conversion",
-     "title_vi": "Chia, tách, sáp nhập, chuyển đổi",
-     "law": [
+     ],
+     "children": [
       {
-       "doc": "N320",
-       "ref": "Article 7, Clause 4",
-       "text": "The successor inherits losses tracked by year of origin. On division or separation, losses are allocated by the ratio of owners' equity."
+       "id": "f-lo-0",
+       "title": "What counts as a tax loss",
+       "title_vi": "Lỗ tính thuế là gì",
+       "note": "It is not the accounting loss. An accounting loss of 500 with 200 of non-deductible expenses is a tax loss of 300.",
+       "links": [
+        "r-b13"
+       ],
+       "law": [
+        {
+         "doc": "N320",
+         "ref": "Article 7, Clause 1",
+         "text": "The negative difference in assessable income, not including losses carried from earlier years."
+        }
+       ]
+      },
+      {
+       "id": "f-lo-1",
+       "title": "In full and consecutively",
+       "title_vi": "Toàn bộ và liên tục",
+       "example": "Loss 2024: 1,000. Taxable income 2025: 300, 2026: 400, 2027: 500. Use 300, then 400, then 300. In 2027, 200 remains assessable.",
+       "note": "If a profitable year goes by without using the loss, that year still counts towards the 5-year limit.",
+       "law": [
+        {
+         "doc": "N320",
+         "ref": "Article 7, Clause 2",
+         "text": "The company cannot pick years or keep the loss for a year with a higher rate."
+        }
+       ]
+      },
+      {
+       "id": "f-lo-5",
+       "title": "Counting the 5 years, and losing the balance",
+       "title_vi": "Đếm 5 năm và lỗ hết hạn",
+       "example": "Loss of 2021: usable from 2022 to 2026. Whatever is left after the 2026 finalisation lapses.",
+       "law": [
+        {
+         "doc": "N320",
+         "ref": "Article 7, Clause 2, Point b2",
+         "text": "A loss not used after 5 years from the year following the loss can no longer be carried."
+        }
+       ]
+      },
+      {
+       "id": "f-lo-6",
+       "title": "New losses while old losses are still carried",
+       "title_vi": "Phát sinh lỗ mới khi đang chuyển lỗ cũ",
+       "example": "Loss 2023: 600, loss 2025: 200. The first expires after 2028, the second after 2030. Track them on separate lines.",
+       "note": "Use the oldest loss first so that it does not lapse. The Decree does not state an order, so this is practice.",
+       "law": [
+        {
+         "doc": "N320",
+         "ref": "Article 7, Clause 2, Point b",
+         "text": "Each new loss (excluding losses carried in) has its own 5-year period."
+        }
+       ]
+      },
+      {
+       "id": "f-lo-7",
+       "title": "Quarterly provisional use",
+       "title_vi": "Chuyển lỗ tạm thời theo quý",
+       "links": [
+        "f-nop-1"
+       ],
+       "law": [
+        {
+         "doc": "N320",
+         "ref": "Article 7, Clause 2",
+         "text": "Losses may be used provisionally in quarterly income, then finally in the annual return."
+        },
+        {
+         "doc": "N320",
+         "ref": "Article 7, Clause 2, Point a",
+         "text": "A loss of one quarter is offset against later quarters of the same year. At finalisation, the loss of the whole year is determined."
+        }
+       ]
+      },
+      {
+       "id": "f-lo-2",
+       "title": "Losses adjusted by tax audit",
+       "title_vi": "Khi thanh tra xác định lại lỗ",
+       "note": "An audit of the loss year also changes later years. Rebuild the loss schedule and amend the affected returns.",
+       "law": [
+        {
+         "doc": "N320",
+         "ref": "Article 7, Clause 2, Point b1",
+         "text": "If the audited loss differs from the declared loss, follow the audit conclusion, still in full, consecutively and within 5 years."
+        }
+       ]
+      },
+      {
+       "id": "f-lo-3",
+       "title": "Mineral losses and old real estate losses",
+       "title_vi": "Lỗ khoáng sản, lỗ bất động sản cũ",
+       "law": [
+        {
+         "doc": "N320",
+         "ref": "Article 7, Clause 3",
+         "text": "Losses from mineral project transfers may be carried forward only against that same activity, up to 5 years."
+        },
+        {
+         "doc": "N320",
+         "ref": "Article 25, Clause 4",
+         "text": "Losses that arose before the Decree and are still in time, including real estate and project losses, continue to be carried. Prior-period real estate and project losses cannot be used against incentivised income."
+        }
+       ]
+      },
+      {
+       "id": "f-lo-4",
+       "title": "Division, merger and conversion",
+       "title_vi": "Chia, tách, sáp nhập, chuyển đổi",
+       "law": [
+        {
+         "doc": "N320",
+         "ref": "Article 7, Clause 4",
+         "text": "Losses finalised before conversion, change of owner, merger or consolidation are tracked by year of origin. They are offset against income of the same year or carried forward within the original 5 years. On division or separation, losses are allocated by the ratio of owners' equity divided."
+        }
+       ]
+      },
+      {
+       "id": "f-lo-8",
+       "title": "Loss schedule to keep",
+       "title_vi": "Bảng theo dõi lỗ nên có",
+       "note": "Columns: year of loss, activity (ordinary, real estate, mineral), loss declared, loss after audit, used in each year, balance, expiry year. Auditors ask for this first."
       }
      ]
     }

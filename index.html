@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Vietnam CIT map</title>
-<meta name="claude:search" content="Interactive mind map of Vietnam corporate income tax (CIT, thuế TNDN): top-down from revenue to tax payable, and bottom-up from accounting profit through the items of Form 03/TNDN. Every branch cites its legal article. Includes search and a tax calculator.">
+<title>Vietnam tax map: CIT and VAT</title>
+<meta name="claude:search" content="Interactive mind maps of Vietnam corporate income tax (CIT, thuế TNDN) and value added tax (VAT, thuế GTGT). Every branch cites its legal article and return item. Includes search, a CIT calculator and an AI question page.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;800&display=swap">
 <link rel="stylesheet" href="css/style.css">
@@ -13,24 +13,20 @@
 
 <!-- 1. Đầu trang: tên, ô tìm kiếm, các thẻ chuyển màn hình -->
 <header>
-  <h1>Vietnam CIT map</h1>
+  <h1>Vietnam tax map</h1>
+  <div id="chon-thue" role="group" aria-label="Tax"></div>
   <div class="tim">
-    <input id="o-tim" type="search" placeholder="Search: interest, B4, Article 10…" aria-label="Search both maps" autocomplete="off">
+    <input id="o-tim" type="search" placeholder="Search: loss, input VAT, B4…" aria-label="Search all maps" autocomplete="off">
     <ul id="kq-tim" hidden></ul>
   </div>
-  <nav aria-label="Views">
-    <button data-man="xuoi">Top-down</button>
-    <button data-man="nguoc">From profit</button>
-    <button data-man="thu-so">Calculator</button>
-    <button data-man="van-ban">Sources</button>
-  </nav>
+  <nav id="menu" aria-label="Views"></nav>
 </header>
 
-<!-- 2. Dải công thức: bấm vào thành phần nào thì sơ đồ nhảy tới nhánh đó -->
+<!-- 2. Công thức: bấm vào thành phần nào thì sơ đồ nhảy tới nhánh đó -->
 <div id="cong-thuc" aria-label="Formula"></div>
 
 <main>
-  <!-- 3. Màn hình sơ đồ (dùng chung cho chiều xuôi và chiều ngược) -->
+  <!-- 3. Màn hình sơ đồ (dùng chung cho mọi sơ đồ) -->
   <section id="man-so-do">
     <div id="khung" aria-label="Mind map">
       <div id="lop"><svg id="day" aria-hidden="true"></svg></div>
@@ -49,7 +45,10 @@
   <!-- 4. Màn hình thử số: js/thu-so.js tính lại mỗi khi gõ -->
   <section id="man-thu-so" class="cuon" hidden></section>
 
-  <!-- 5. Màn hình văn bản căn cứ -->
+  <!-- 5. Màn hình hỏi AI: js/hoi-dap.js gửi câu hỏi tới api/hoi.js -->
+  <section id="man-hoi-dap" class="cuon" hidden></section>
+
+  <!-- 6. Màn hình văn bản căn cứ -->
   <section id="man-van-ban" class="cuon" hidden></section>
 </main>
 

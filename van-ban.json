@@ -52,7 +52,7 @@
   "name": "Decree 181/2025/ND-CP",
   "short": "Decree 181",
   "in_project": true,
-  "summary": "VAT: non-cash payment documents.",
+  "summary": "Effective 1 July 2025. Details the VAT Law. The Project copy is the original text, before Decree 359/2025.",
   "url": null
  },
  {
@@ -61,6 +61,62 @@
   "short": "Decree 81",
   "in_project": true,
   "summary": "Promotion limits.",
+  "url": null
+ },
+ {
+  "code": "L48",
+  "name": "Law on Value Added Tax No. 48/2024/QH15",
+  "short": "VAT Law",
+  "in_project": true,
+  "summary": "Effective 1 July 2025. The Project copy is the original text, before Law 149/2025.",
+  "url": null
+ },
+ {
+  "code": "T69",
+  "name": "Circular 69/2025/TT-BTC",
+  "short": "Circular 69",
+  "in_project": true,
+  "summary": "VAT percentages on revenue, foreign contractors, refund calculations.",
+  "url": null
+ },
+ {
+  "code": "N174",
+  "name": "Decree 174/2025/ND-CP",
+  "short": "Decree 174",
+  "in_project": true,
+  "summary": "8% VAT rate from 1 July 2025 to 31 December 2026.",
+  "url": null
+ },
+ {
+  "code": "M01",
+  "name": "Form 01/GTGT, Circular 89/2026/TT-BTC",
+  "short": "Form 01/GTGT",
+  "in_project": true,
+  "summary": "Item codes and notes of the VAT return.",
+  "url": null
+ },
+ {
+  "code": "T48",
+  "name": "Circular 48/2019/TT-BTC",
+  "short": "Circular 48",
+  "in_project": true,
+  "summary": "Provisions: inventory, investments, doubtful debts, warranty.",
+  "url": null
+ },
+ {
+  "code": "T24",
+  "name": "Circular 24/2022/TT-BTC",
+  "short": "Circular 24",
+  "in_project": true,
+  "summary": "Effective 25 May 2022. Amends Circular 48/2019 on securities.",
+  "url": null
+ },
+ {
+  "code": "V12",
+  "name": "Consolidated text 12/VBHN-BTC of Circular 45/2013/TT-BTC",
+  "short": "Circular 45 (consolidated)",
+  "in_project": true,
+  "summary": "Management, use and depreciation of fixed assets.",
   "url": null
  },
  {
@@ -76,7 +132,7 @@
   "name": "Decree 141/2026/ND-CP",
   "short": "Decree 141",
   "in_project": false,
-  "summary": "CIT exemption for annual revenue up to VND 1 billion.",
+  "summary": "CIT exemption for annual revenue up to VND 1 billion, and the same revenue threshold for business households.",
   "url": "https://einvoice.vn/tin-tuc/nghi-dinh-141-2026-nd-cp-dieu-chinh-chinh-sach-thue-hkd-cnkd"
  },
  {
@@ -86,5 +142,21 @@
   "in_project": false,
   "summary": "Provisional payment and finalisation under Tax Administration Law 108/2025.",
   "url": "https://kpmg.com/vn/vi/insights/2026/07/decree-252-on-tax-administration.html"
+ },
+ {
+  "code": "X149",
+  "name": "Law No. 149/2025/QH15 amending the VAT Law",
+  "short": "Law 149",
+  "in_project": false,
+  "summary": "Effective 1 January 2026. Household threshold, farm products, scrap rate, refund condition.",
+  "url": "https://amis.misa.vn/259585/tong-hop-5-diem-moi-cua-luat-thue-gtgt-sua-doi-2025/"
+ },
+ {
+  "code": "X359",
+  "name": "Decree 359/2025/ND-CP amending Decree 181",
+  "short": "Decree 359",
+  "in_project": false,
+  "summary": "Effective 1 January 2026. Removes the seller condition for refunds.",
+  "url": "https://amis.misa.vn/?p=260177"
  }
 ]

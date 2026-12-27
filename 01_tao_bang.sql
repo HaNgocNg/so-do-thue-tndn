@@ -11,10 +11,10 @@ create table if not exists public.documents (
   url        text
 );
 
--- Bảng 2: các nhánh của hai sơ đồ. parent_id trỏ về nhánh cha.
+-- Bảng 2: các nhánh của các sơ đồ. parent_id trỏ về nhánh cha.
 create table if not exists public.nodes (
   id        text primary key,
-  map       text not null check (map in ('xuoi','nguoc')),
+  map       text not null,
   parent_id text references public.nodes(id) on delete cascade,
   sort      int  not null,
   sign      text,
@@ -29,6 +29,8 @@ create table if not exists public.nodes (
 
 -- Tên gốc tiếng Việt của nhánh. Viết riêng để chạy lại được trên bảng đã tạo từ bản cũ.
 alter table public.nodes add column if not exists title_vi text;
+-- Bản cũ chỉ cho phép 2 sơ đồ thuế TNDN. Bỏ giới hạn đó để thêm được VAT và sắc thuế khác.
+alter table public.nodes drop constraint if exists nodes_map_check;
 
 -- Bảng 3: ghi chú riêng, mỗi người một ghi chú cho mỗi nhánh
 create table if not exists public.notes (

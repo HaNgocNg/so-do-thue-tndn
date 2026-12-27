@@ -450,7 +450,9 @@
          "form": "B4",
          "note": "Common where a company follows group useful lives that differ from the Ministry of Finance range.",
          "links": [
-          "f-kt-6"
+          "f-kt-6",
+          "f-kh",
+          "f-kh-4a"
          ],
          "law": [
           {
@@ -512,7 +514,9 @@
          "form": "B4",
          "note": "Compare accounting and tax figures for each provision. When reversed the next year, deduct in B12.",
          "links": [
-          "f-kt-5"
+          "f-kt-5",
+          "f-dp-ss",
+          "f-dp-no"
          ],
          "law": [
           {
@@ -1030,7 +1034,8 @@
        "note": "This treatment follows from avoiding double taxation; the Decree has no express wording on it. Keep last year's return to prove the amount was disallowed.",
        "links": [
         "f-kt-5",
-        "f-kt-7"
+        "f-kt-7",
+        "f-dp-ss"
        ],
        "law": [
         {
@@ -1132,7 +1137,10 @@
      "form": "C3a, C3b",
      "links": [
       "f-lo",
-      "f-bt-2"
+      "f-bt-2",
+      "f-lo-a",
+      "f-lo-b",
+      "f-lo-8"
      ],
      "law": [
       {

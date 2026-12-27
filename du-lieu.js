@@ -1,5 +1,6 @@
 // du-lieu.js: lấy nội dung sơ đồ.
-// Ưu tiên đọc từ Supabase. Nếu chưa cài hoặc Supabase đang nghỉ thì đọc 3 file trong thư mục data/.
+// Ưu tiên đọc từ Supabase. Nếu chưa cài hoặc Supabase đang nghỉ thì đọc các file trong thư mục data/.
+import { SO_DO } from './thue.js'
 
 export let supabase = null          // các file khác dùng chung kết nối này
 
@@ -34,18 +35,20 @@ async function docSupabase() {
   if (nodes.error) throw nodes.error
   if (docs.error) throw docs.error
   if (!nodes.data.length) throw new Error('Bảng nodes chưa có dữ liệu')
-  return {
-    xuoi: ghepCay(nodes.data.filter(d => d.map === 'xuoi')),
-    nguoc: ghepCay(nodes.data.filter(d => d.map === 'nguoc')),
-    vanBan: docs.data,
-    nguon: 'Data: Supabase',
+  const kq = { vanBan: docs.data, nguon: 'Data: Supabase' }
+  for (const so in SO_DO) {
+    kq[so] = ghepCay(nodes.data.filter(d => d.map === so))
+    // Supabase còn dữ liệu bản cũ thì thiếu sơ đồ mới: báo lỗi để dùng file JSON
+    if (!kq[so]) throw new Error(`Supabase chưa có sơ đồ "${so}". Chạy lại 2 file trong thư mục supabase/.`)
   }
+  return kq
 }
 
 async function docFile() {
-  const doc = ten => fetch(`data/${ten}.json`).then(r => r.json())
-  const [xuoi, nguoc, vanBan] = await Promise.all([doc('xuoi'), doc('nguoc'), doc('van-ban')])
-  return { xuoi, nguoc, vanBan, nguon: 'Data: JSON files in the data folder' }
+  const doc = ten => fetch(`data/${ten}.json`).then(r => { if (!r.ok) throw new Error(`Thiếu file data/${ten}.json`); return r.json() })
+  const ten = Object.keys(SO_DO)
+  const [vanBan, ...cay] = await Promise.all([doc('van-ban'), ...ten.map(doc)])
+  return { vanBan, nguon: 'Data: JSON files in the data folder', ...Object.fromEntries(ten.map((t, i) => [t, cay[i]])) }
 }
 
 export async function taiDuLieu() {
