@@ -1,0 +1,1912 @@
+{
+ "id": "v-root",
+ "title": "VAT payable",
+ "title_vi": "Thuế GTGT phải nộp",
+ "formula": "Output VAT − Creditable input VAT − Credit brought forward ± Adjustments",
+ "form": "[40]",
+ "example": "Output VAT 500; creditable input VAT 320; credit brought forward 50. [36] = 500 − 320 = 180. [40a] = 180 − 50 = 130 payable.",
+ "law": [
+  {
+   "doc": "L48",
+   "ref": "Article 11, Clause 1, Point a",
+   "text": "Under the credit method, VAT payable equals output VAT less creditable input VAT."
+  },
+  {
+   "doc": "M01",
+   "ref": "Items [36], [40a], [40]",
+   "text": "The return also brings in the credit from the previous period, adjustments, VAT handed over and investment-project VAT."
+  }
+ ],
+ "children": [
+  {
+   "id": "v-pp",
+   "title": "Step 0. Which method applies?",
+   "title_vi": "Bước 0. Phương pháp tính thuế",
+   "law": [
+    {
+     "doc": "L48",
+     "ref": "Article 10",
+     "text": "Two methods: the credit method and the direct method."
+    }
+   ],
+   "children": [
+    {
+     "id": "v-pp-kt",
+     "title": "Credit method",
+     "title_vi": "Phương pháp khấu trừ",
+     "formula": "Output VAT − Creditable input VAT",
+     "note": "This map follows the credit method, because most companies use it and Form 01/GTGT is built on it.",
+     "law": [
+      {
+       "doc": "L48",
+       "ref": "Article 11, Clause 2",
+       "text": "For businesses keeping full books, invoices and documents: annual revenue from VND 1 billion, or voluntary registration. Business households and individuals are excluded."
+      }
+     ],
+     "children": [
+      {
+       "id": "v-pp-kt1",
+       "title": "Annual revenue from VND 1 billion",
+       "title_vi": "Doanh thu năm từ 1 tỷ đồng",
+       "example": "Started in July, taxable revenue VND 600 million in 6 months: 600 ÷ 6 × 12 = VND 1.2 billion, so the credit method applies.",
+       "law": [
+        {
+         "doc": "N181",
+         "ref": "Article 21, Clause 1, Point a",
+         "text": "Revenue is the total of taxable sales on the returns from November of the previous year to October of the current year (or Q4 to Q3). The method is then kept for 2 consecutive years."
+        },
+        {
+         "doc": "N181",
+         "ref": "Article 21, Clause 1, Points b, c",
+         "text": "New businesses annualise: revenue ÷ months of operation × 12. A full-year suspension uses the revenue of the year before the suspension."
+        }
+       ]
+      },
+      {
+       "id": "v-pp-kt2",
+       "title": "Voluntary registration",
+       "title_vi": "Tự nguyện áp dụng",
+       "law": [
+        {
+         "doc": "N181",
+         "ref": "Article 21, Clause 2",
+         "text": "Open to: operating companies below VND 1 billion with full books; new companies formed from an investment project, buying or receiving fixed assets, or having a lease of premises; foreign organisations with a permanent establishment; other organisations able to account for input and output VAT."
+        }
+       ]
+      },
+      {
+       "id": "v-pp-kt3",
+       "title": "Foreign suppliers for oil and gas; new branches",
+       "title_vi": "Nhà cung cấp nước ngoài cho dầu khí; chi nhánh mới",
+       "law": [
+        {
+         "doc": "N181",
+         "ref": "Article 21, Clauses 3, 4",
+         "text": "For oil and gas exploration, the Vietnamese party declares, credits and pays on behalf of the foreign supplier. A new branch that declares separately follows the method of its company."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "v-pp-gt",
+     "title": "Direct method on value added: gold, silver, gems",
+     "title_vi": "Trực tiếp trên GTGT: vàng, bạc, đá quý",
+     "formula": "(Selling price − Corresponding purchase price) × Rate",
+     "example": "Sold for 1,100, bought for 990 (both VAT inclusive): value added 110 × 10% = 11 payable.",
+     "law": [
+      {
+       "doc": "L48",
+       "ref": "Article 12, Clause 1",
+       "text": "For buying, selling and crafting gold, silver and gems. The activity must be accounted for separately."
+      },
+      {
+       "doc": "N181",
+       "ref": "Article 22, Clause 4",
+       "text": "Negative value added is offset against positive value added, then carried to later periods of the same calendar year only. It cannot pass to the next year."
+      }
+     ]
+    },
+    {
+     "id": "v-pp-dt",
+     "title": "Direct method on revenue",
+     "title_vi": "Trực tiếp trên doanh thu",
+     "formula": "Revenue × %",
+     "law": [
+      {
+       "doc": "L48",
+       "ref": "Article 12, Clause 2",
+       "text": "For companies and cooperatives below VND 1 billion that did not volunteer for the credit method, business households and individuals, and foreign organisations without a permanent establishment. Revenue includes surcharges and extra fees."
+      },
+      {
+       "doc": "T69",
+       "ref": "Article 5 and Appendix I",
+       "text": "List of activities under each percentage."
+      },
+      {
+       "doc": "X149",
+       "ref": "Article 1, Clause 3",
+       "text": "From 1 January 2026, Clause 3 of Article 12 (presumptive tax for households) is repealed."
+      }
+     ],
+     "children": [
+      {
+       "id": "v-pp-dt1",
+       "title": "1%: distribution and supply of goods",
+       "title_vi": "1%: phân phối, cung cấp hàng hóa",
+       "law": [
+        {
+         "doc": "L48",
+         "ref": "Article 12, Clause 2, Point b1",
+         "text": "1% of revenue."
+        }
+       ]
+      },
+      {
+       "id": "v-pp-dt5",
+       "title": "5%: services, construction without materials",
+       "title_vi": "5%: dịch vụ, xây dựng không bao thầu nguyên vật liệu",
+       "law": [
+        {
+         "doc": "L48",
+         "ref": "Article 12, Clause 2, Point b2",
+         "text": "5% of revenue."
+        }
+       ]
+      },
+      {
+       "id": "v-pp-dt3",
+       "title": "3%: production, transport, services with goods, construction with materials",
+       "title_vi": "3%: sản xuất, vận tải, dịch vụ gắn với hàng hóa, xây dựng có bao thầu",
+       "law": [
+        {
+         "doc": "L48",
+         "ref": "Article 12, Clause 2, Point b3",
+         "text": "3% of revenue."
+        }
+       ]
+      },
+      {
+       "id": "v-pp-dt2",
+       "title": "2%: other business activities",
+       "title_vi": "2%: hoạt động kinh doanh khác",
+       "law": [
+        {
+         "doc": "L48",
+         "ref": "Article 12, Clause 2, Point b4",
+         "text": "2% of revenue."
+        }
+       ]
+      },
+      {
+       "id": "v-pp-dt8",
+       "title": "20% cut of the percentage until 31 December 2026",
+       "title_vi": "Giảm 20% mức tỷ lệ % đến 31/12/2026",
+       "example": "Services: 5% × (1 − 20%) = 4%.",
+       "links": [
+        "v-tx-8"
+       ],
+       "law": [
+        {
+         "doc": "N174",
+         "ref": "Article 1, Clause 2, Point b",
+         "text": "For goods and services eligible for the rate cut, the percentage used for direct-method invoices is reduced by 20%."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "v-pp-doi",
+     "title": "Changing between methods",
+     "title_vi": "Chuyển đổi phương pháp",
+     "links": [
+      "f-kt-12"
+     ],
+     "law": [
+      {
+       "doc": "N181",
+       "ref": "Article 23, Clause 10",
+       "text": "Direct to credit: input VAT is creditable from the first period declared under the credit method."
+      },
+      {
+       "doc": "N181",
+       "ref": "Article 23, Clause 11",
+       "text": "Credit to direct: input VAT not yet credited goes to CIT expense or asset cost, except purchases of VND 5 million or more without non-cash payment."
+      },
+      {
+       "doc": "M01",
+       "ref": "Note on items [37], [38]",
+       "text": "The remaining credit is taken out through item [37] in the last period before the change."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v-ai",
+   "title": "Who pays VAT",
+   "title_vi": "Người nộp thuế",
+   "law": [
+    {
+     "doc": "L48",
+     "ref": "Article 3",
+     "text": "Goods and services used for production, business and consumption in Vietnam are taxable, except those in Article 5."
+    },
+    {
+     "doc": "L48",
+     "ref": "Article 4",
+     "text": "List of taxpayers."
+    }
+   ],
+   "children": [
+    {
+     "id": "v-ai-1",
+     "title": "Businesses selling taxable goods and services",
+     "title_vi": "Cơ sở kinh doanh hàng hóa, dịch vụ chịu thuế",
+     "law": [
+      {
+       "doc": "L48",
+       "ref": "Article 4, Clause 1",
+       "text": "Organisations, households and individuals doing taxable business."
+      },
+      {
+       "doc": "N181",
+       "ref": "Article 3, Clause 1",
+       "text": "Includes foreign-invested companies, foreign parties to business cooperation contracts, foreign organisations operating without a legal entity, and export processing enterprises for their other business activities."
+      }
+     ]
+    },
+    {
+     "id": "v-ai-2",
+     "title": "Importers",
+     "title_vi": "Người nhập khẩu",
+     "law": [
+      {
+       "doc": "L48",
+       "ref": "Article 4, Clause 2",
+       "text": "Organisations and individuals importing taxable goods."
+      }
+     ]
+    },
+    {
+     "id": "v-ai-3",
+     "title": "Buyers of services from foreign parties without a permanent establishment",
+     "title_vi": "Bên Việt Nam mua dịch vụ của nước ngoài",
+     "links": [
+      "v-nt"
+     ],
+     "law": [
+      {
+       "doc": "L48",
+       "ref": "Article 4, Clause 3",
+       "text": "The Vietnamese business is the taxpayer for services (including services attached to goods) bought from non-residents without a permanent establishment."
+      }
+     ]
+    },
+    {
+     "id": "v-ai-4",
+     "title": "Foreign e-commerce and digital platform suppliers",
+     "title_vi": "Nhà cung cấp nước ngoài trên nền tảng số",
+     "law": [
+      {
+       "doc": "L48",
+       "ref": "Article 4, Clause 4",
+       "text": "The foreign supplier, the foreign platform operator that withholds, or the Vietnamese credit-method business that buys through the platform and withholds on its behalf."
+      }
+     ]
+    },
+    {
+     "id": "v-ai-5",
+     "title": "Platforms with a payment function",
+     "title_vi": "Sàn thương mại điện tử có chức năng thanh toán",
+     "law": [
+      {
+       "doc": "L48",
+       "ref": "Article 4, Clause 5",
+       "text": "They withhold, pay and declare VAT for households and individuals selling on the platform."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v-kct",
+   "title": "Not subject to VAT (26 groups)",
+   "title_vi": "Đối tượng không chịu thuế (26 nhóm)",
+   "form": "[26]",
+   "note": "Not subject to VAT is different from 0%. At 0% input VAT is creditable; here it is not.",
+   "links": [
+    "v-tx-0"
+   ],
+   "law": [
+    {
+     "doc": "L48",
+     "ref": "Article 5, Clauses 1 to 26",
+     "text": "List of non-taxable goods and services."
+    },
+    {
+     "doc": "L48",
+     "ref": "Article 5, Clause 27",
+     "text": "Input VAT for non-taxable goods and services is neither creditable nor refundable, unless the 0% rate applies."
+    }
+   ],
+   "children": [
+    {
+     "id": "v-kct-nn",
+     "title": "Agriculture, animal feed, salt",
+     "title_vi": "Nông nghiệp, thức ăn chăn nuôi, muối",
+     "note": "Under Decree 359/2025 (secondary source), sales by a company or cooperative to households, individuals and other organisations stay at 5%.",
+     "links": [
+      "v-tx-5"
+     ],
+     "law": [
+      {
+       "doc": "L48",
+       "ref": "Article 5, Clauses 1 to 4, 6",
+       "text": "Unprocessed or simply preprocessed farm, forest and fishery products sold by the producer or at import; livestock breeds and plant propagation material; animal and aquatic feed; salt; irrigation, ploughing and harvesting services."
+      },
+      {
+       "doc": "N181",
+       "ref": "Article 4, Clause 1",
+       "text": "Simple preprocessing includes cleaning, drying, peeling, milling, deboning, chilling, freezing, salting and similar."
+      },
+      {
+       "doc": "X149",
+       "ref": "Article 1, Clause 1",
+       "text": "From 1 January 2026, companies and cooperatives that buy these products and sell them to other companies or cooperatives do not declare VAT on the sale but may still credit input VAT."
+      }
+     ]
+    },
+    {
+     "id": "v-kct-dat",
+     "title": "Transfer of land use rights; public housing sold to tenants",
+     "title_vi": "Chuyển quyền sử dụng đất; nhà ở công",
+     "links": [
+      "v-gia-bds"
+     ],
+     "law": [
+      {
+       "doc": "L48",
+       "ref": "Article 5, Clauses 5, 7",
+       "text": "State-owned housing sold to its tenants, and transfers of land use rights."
+      }
+     ]
+    },
+    {
+     "id": "v-kct-bh",
+     "title": "Life, health and agricultural insurance; reinsurance",
+     "title_vi": "Bảo hiểm nhân thọ, sức khỏe, nông nghiệp; tái bảo hiểm",
+     "note": "Other property and liability insurance is taxable.",
+     "law": [
+      {
+       "doc": "L48",
+       "ref": "Article 5, Clause 8",
+       "text": "Life, health and other insurance relating to people; livestock, crop and fishery insurance; reinsurance; certain oil and gas insurance."
+      }
+     ]
+    },
+    {
+     "id": "v-kct-tc",
+     "title": "Finance, banking, securities and capital transfers",
+     "title_vi": "Tài chính, ngân hàng, chứng khoán, chuyển nhượng vốn",
+     "note": "Intercompany loan interest falls here. It counts in total revenue when shared input VAT is allocated.",
+     "links": [
+      "f-von",
+      "f-ck"
+     ],
+     "law": [
+      {
+       "doc": "L48",
+       "ref": "Article 5, Clause 9",
+       "text": "Credit services; loans by non-credit institutions; securities business; capital transfers, including sale of a company where the buyer takes over all rights and obligations; sale of debts; foreign currency trading; derivatives."
+      },
+      {
+       "doc": "L48",
+       "ref": "Article 5, Clause 9, Point d",
+       "text": "Capital transfer does not include transfer of an investment project or sale of assets."
+      },
+      {
+       "doc": "N181",
+       "ref": "Article 4, Clause 4, Point đ",
+       "text": "Sale of debts also covers certificates of deposit traded between non-credit institutions."
+      }
+     ]
+    },
+    {
+     "id": "v-kct-yt",
+     "title": "Healthcare, veterinary, elderly care, funerals",
+     "title_vi": "Y tế, thú y, chăm sóc người cao tuổi, tang lễ",
+     "law": [
+      {
+       "doc": "L48",
+       "ref": "Article 5, Clauses 10, 11, 24",
+       "text": "Medical examination and treatment (including medicine inside a treatment package), care for the elderly and disabled, veterinary services, funeral services, artificial body parts, crutches and wheelchairs."
+      }
+     ]
+    },
+    {
+     "id": "v-kct-gd",
+     "title": "Education, books, press, public broadcasting",
+     "title_vi": "Giáo dục, sách báo, phát thanh truyền hình",
+     "law": [
+      {
+       "doc": "L48",
+       "ref": "Article 5, Clauses 13 to 15",
+       "text": "Teaching and vocational training; State-funded broadcasting; newspapers, textbooks, political, legal, scientific and technical books."
+      },
+      {
+       "doc": "N181",
+       "ref": "Article 4, Clause 7",
+       "text": "Amounts collected and paid on behalf by schools are not taxable. Goods and services supplied to schools are taxable."
+      }
+     ]
+    },
+    {
+     "id": "v-kct-cc",
+     "title": "Public transport and community works",
+     "title_vi": "Vận tải công cộng, công trình cộng đồng",
+     "law": [
+      {
+       "doc": "L48",
+       "ref": "Article 5, Clauses 12, 16",
+       "text": "Public buses, trams and inland waterway transport; repair and construction funded at least 50% by community contributions or humanitarian aid."
+      }
+     ]
+    },
+    {
+     "id": "v-kct-cn",
+     "title": "Technology transfer, intellectual property, software",
+     "title_vi": "Chuyển giao công nghệ, sở hữu trí tuệ, phần mềm",
+     "note": "Exported technology and IP do not get 0% (Article 9, Clause 1, Point d).",
+     "law": [
+      {
+       "doc": "L48",
+       "ref": "Article 5, Clause 21",
+       "text": "Technology transfer, transfer of intellectual property rights, software products and software services."
+      },
+      {
+       "doc": "N181",
+       "ref": "Article 4, Clause 13",
+       "text": "If machinery comes with the technology, its value must be separated. Otherwise the whole contract is taxable."
+      }
+     ]
+    },
+    {
+     "id": "v-kct-xnk",
+     "title": "Transit, temporary import, non-tariff zones",
+     "title_vi": "Chuyển khẩu, tạm nhập tái xuất, khu phi thuế quan",
+     "law": [
+      {
+       "doc": "L48",
+       "ref": "Article 5, Clause 20",
+       "text": "Goods in transit; temporary import and re-export; temporary export and re-import; materials imported to process exports under contracts with foreign parties; trade between foreign countries and non-tariff zones."
+      }
+     ]
+    },
+    {
+     "id": "v-kct-nk",
+     "title": "Special imports: aid, gifts, R&D equipment, aircraft, defence",
+     "title_vi": "Hàng nhập khẩu đặc thù",
+     "law": [
+      {
+       "doc": "L48",
+       "ref": "Article 5, Clauses 17 to 19, 22, 26",
+       "text": "Equipment not yet made in Vietnam for research or oil and gas; aircraft, rigs and ships not yet made in Vietnam; defence and security products; humanitarian aid; gold bars at import; gifts and luggage within duty-free limits; disaster relief."
+      }
+     ]
+    },
+    {
+     "id": "v-kct-ks",
+     "title": "Exported raw minerals and listed mineral products",
+     "title_vi": "Xuất khẩu tài nguyên, khoáng sản",
+     "note": "These exports get neither 0% nor input credit.",
+     "law": [
+      {
+       "doc": "L48",
+       "ref": "Article 5, Clause 23",
+       "text": "Unprocessed minerals, and processed minerals on the Government list, when exported."
+      },
+      {
+       "doc": "N181",
+       "ref": "Article 4, Clause 14 and Appendices I, II",
+       "text": "Lists of products."
+      }
+     ]
+    },
+    {
+     "id": "v-kct-ho",
+     "title": "Small households, national reserves, fees and charges",
+     "title_vi": "Hộ kinh doanh nhỏ, dự trữ quốc gia, phí và lệ phí",
+     "note": "The Project copy of the VAT Law still shows VND 200 million. Use the newer threshold.",
+     "law": [
+      {
+       "doc": "L48",
+       "ref": "Article 5, Clause 25",
+       "text": "Households and individuals with annual revenue up to VND 200 million; assets sold by non-business persons; national reserves; statutory fees and charges."
+      },
+      {
+       "doc": "X149",
+       "ref": "Article 1, Clause 1",
+       "text": "The threshold is raised to VND 500 million from 1 January 2026."
+      },
+      {
+       "doc": "X141",
+       "ref": "Article 1",
+       "text": "For business households the threshold becomes VND 1 billion a year from 1 January 2026."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v-ra",
+   "sign": "+",
+   "title": "Output VAT",
+   "title_vi": "Thuế GTGT đầu ra",
+   "formula": "Taxable price × VAT rate",
+   "form": "[28] = [31] + [33]; [35] = [28]",
+   "example": "Price before VAT 1,000 × 10% = 100. If the invoice shows only 1,000 and no VAT line, output VAT is still 100, borne by the seller.",
+   "law": [
+    {
+     "doc": "L48",
+     "ref": "Article 11, Clause 1, Point b",
+     "text": "Total VAT of goods and services sold shown on VAT invoices. Each invoice: taxable price × rate."
+    },
+    {
+     "doc": "L48",
+     "ref": "Article 16, Clause 1, Point a",
+     "text": "If the VAT invoice does not show the VAT amount, output VAT is the full payment price × rate."
+    }
+   ],
+   "children": [
+    {
+     "id": "v-gia",
+     "title": "Taxable price",
+     "title_vi": "Giá tính thuế",
+     "law": [
+      {
+       "doc": "L48",
+       "ref": "Article 7",
+       "text": "Taxable price by type of transaction."
+      },
+      {
+       "doc": "N181",
+       "ref": "Articles 5 to 14",
+       "text": "Detailed rules."
+      }
+     ],
+     "children": [
+      {
+       "id": "v-gia-1",
+       "title": "General rule: price before VAT",
+       "title_vi": "Nguyên tắc: giá bán chưa có thuế GTGT",
+       "example": "Price 1,000 + special consumption tax 350 = taxable price 1,350.",
+       "law": [
+        {
+         "doc": "L48",
+         "ref": "Article 7, Clause 1, Point a",
+         "text": "Selling price before VAT, including special consumption tax and environmental protection tax if any."
+        }
+       ]
+      },
+      {
+       "id": "v-gia-nk",
+       "title": "Imported goods",
+       "title_vi": "Hàng nhập khẩu",
+       "formula": "Customs value + Import duty + Additional import duties + Special consumption tax + Environmental protection tax",
+       "example": "Customs value 1,000, duty 10% = 100: taxable price 1,100, import VAT at 10% = 110.",
+       "law": [
+        {
+         "doc": "L48",
+         "ref": "Article 7, Clause 1, Point b",
+         "text": "Formula for imports."
+        },
+        {
+         "doc": "N181",
+         "ref": "Article 5, Clause 2",
+         "text": "If import duty is exempt, the price is the customs value. If duty is reduced, use the reduced duty. A later change of use that triggers duty also triggers additional VAT."
+        }
+       ]
+      },
+      {
+       "id": "v-gia-tdt",
+       "title": "Barter, internal consumption, gifts",
+       "title_vi": "Trao đổi, tiêu dùng nội bộ, biếu tặng",
+       "links": [
+        "f-dt"
+       ],
+       "law": [
+        {
+         "doc": "L48",
+         "ref": "Article 7, Clause 1, Point c",
+         "text": "Taxable price of the same or equivalent goods and services at that time."
+        },
+        {
+         "doc": "N181",
+         "ref": "Article 6, Clause 1",
+         "text": "No VAT on: goods issued to continue production, goods and services used for business (including self-built fixed assets), assets moved between dependent units, on restructuring, or between a company and its wholly owned units under conditions, and assets contributed as capital."
+        }
+       ]
+      },
+      {
+       "id": "v-gia-km",
+       "title": "Promotions: price of zero",
+       "title_vi": "Khuyến mại: giá tính thuế bằng 0",
+       "note": "The usual audit issue is a missing notification or registration of the programme. Without it the free goods are taxed at market price.",
+       "links": [
+        "f-kt-7"
+       ],
+       "law": [
+        {
+         "doc": "N181",
+         "ref": "Article 6, Clause 2",
+         "text": "Zero for samples, free goods, vouchers, lucky draws and loyalty rewards run under trade law. For price reductions, use the reduced price. If the promotion does not follow trade law, tax it as a gift."
+        },
+        {
+         "doc": "N81",
+         "ref": "Article 6, Clauses 1, 2",
+         "text": "Promotional value capped at 50% of the value of the promoted goods, subject to the exceptions in this Article."
+        }
+       ]
+      },
+      {
+       "id": "v-gia-thue",
+       "title": "Leases and instalment sales",
+       "title_vi": "Cho thuê, bán trả góp",
+       "law": [
+        {
+         "doc": "L48",
+         "ref": "Article 7, Clause 1, Points d, đ",
+         "text": "Leases: rent before VAT for each period, or the prepaid amount for the lease term. Instalment sales: the one-off price, excluding instalment interest."
+        }
+       ]
+      },
+      {
+       "id": "v-gia-xd",
+       "title": "Processing and construction",
+       "title_vi": "Gia công, xây dựng, lắp đặt",
+       "law": [
+        {
+         "doc": "N181",
+         "ref": "Article 7, Clauses 2, 3",
+         "text": "Processing: the contract fee including labour, fuel, auxiliary materials and other costs. Construction: value of the work handed over, including materials if the contractor supplies them."
+        }
+       ]
+      },
+      {
+       "id": "v-gia-bds",
+       "title": "Real estate: less deductible land price",
+       "title_vi": "Bất động sản: trừ giá đất",
+       "formula": "Selling price before VAT − Deductible land price",
+       "example": "Contract 5,000, deductible land price 1,000, buyer pays 30% = 1,500: taxable price 1,500 − 30% × 1,000 = 1,200.",
+       "links": [
+        "f-bds"
+       ],
+       "law": [
+        {
+         "doc": "L48",
+         "ref": "Article 7, Clause 1, Point h",
+         "text": "The land use fee or land rent paid to the State is deducted."
+        },
+        {
+         "doc": "N181",
+         "ref": "Article 8, Clauses 1 to 4",
+         "text": "How the deductible land price is set for land allocated or leased by the State, land received by transfer or capital contribution, and BT contracts."
+        },
+        {
+         "doc": "N181",
+         "ref": "Article 8, Clauses 5, 6",
+         "text": "Progress payments: the land price is deducted in proportion to cash received over contract value. Apartments: per square metre of floor area, excluding shared areas."
+        },
+        {
+         "doc": "N181",
+         "ref": "Article 8, Clause 7",
+         "text": "If the land fee cannot be determined for land received by transfer or contribution, the taxable price is the whole transfer price before VAT."
+        }
+       ]
+      },
+      {
+       "id": "v-gia-hh",
+       "title": "Agency and brokerage commission",
+       "title_vi": "Hoa hồng đại lý, môi giới",
+       "law": [
+        {
+         "doc": "N181",
+         "ref": "Article 9, Clause 1",
+         "text": "Commission before VAT. No VAT on commission for agents selling at the principal's price for postal, telecom, lottery, airline, coach, train and ship tickets, international transport, 0% aviation and maritime services, insurance, and non-taxable goods and services."
+        }
+       ]
+      },
+      {
+       "id": "v-gia-gom",
+       "title": "Prices that already include VAT",
+       "title_vi": "Giá đã có thuế GTGT",
+       "formula": "Payment price ÷ (1 + rate)",
+       "example": "Ticket price 110,000 at 10%: 110,000 ÷ 1.1 = 100,000 before VAT, VAT 10,000.",
+       "law": [
+        {
+         "doc": "L48",
+         "ref": "Article 7, Clause 1, Point k",
+         "text": "Formula for invoices showing a VAT-inclusive price."
+        },
+        {
+         "doc": "L48",
+         "ref": "Article 16, Clause 2",
+         "text": "The price printed on stamps, tickets and cards already includes VAT."
+        }
+       ]
+      },
+      {
+       "id": "v-gia-khac",
+       "title": "Casinos, tours, pawn, printing, transport, telecom",
+       "title_vi": "Casino, lữ hành, cầm đồ, in, vận tải, viễn thông",
+       "law": [
+        {
+         "doc": "N181",
+         "ref": "Article 10",
+         "text": "Casino and gaming: amounts collected less amounts refunded and prizes paid, including special consumption tax."
+        },
+        {
+         "doc": "N181",
+         "ref": "Article 11, Clauses 2 to 6",
+         "text": "Transport: freight before VAT, own or subcontracted. Package tours: package price ÷ (1 + rate), less international airfare and foreign costs with documents. Pawn: interest and other receipts. Printing: includes paper if the printer supplies it."
+        },
+        {
+         "doc": "N181",
+         "ref": "Article 12",
+         "text": "International telecom: less connection fees paid abroad, if separated."
+        }
+       ]
+      },
+      {
+       "id": "v-gia-gt",
+       "title": "What is included and excluded",
+       "title_vi": "Khoản tính vào và không tính vào",
+       "form": "[32b]",
+       "note": "Recharges between group companies need care. A pure pass-through with documents differs from a service with a mark-up, which is taxable.",
+       "links": [
+        "f-tnk"
+       ],
+       "law": [
+        {
+         "doc": "N181",
+         "ref": "Article 14, Clause 1, Point a",
+         "text": "Included: surcharges and extra fees the business is entitled to."
+        },
+        {
+         "doc": "N181",
+         "ref": "Article 14, Clause 1, Point b",
+         "text": "Excluded: cash compensation, bonuses, third-party insurance recoveries, amounts collected on behalf of others, fees from State bodies for collection services, and financial income."
+        },
+        {
+         "doc": "N181",
+         "ref": "Article 14, Clause 2",
+         "text": "Trade discounts: use the price after discount."
+        },
+        {
+         "doc": "M01",
+         "ref": "Item [32b]",
+         "text": "Sales value excluded from the taxable price is declared here and deducted in item [27]."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "v-tx",
+     "sign": "×",
+     "title": "VAT rates",
+     "title_vi": "Thuế suất",
+     "law": [
+      {
+       "doc": "L48",
+       "ref": "Article 9",
+       "text": "Three statutory rates: 0%, 5%, 10%."
+      }
+     ],
+     "children": [
+      {
+       "id": "v-tx-0",
+       "title": "0%: exports",
+       "title_vi": "0%: xuất khẩu",
+       "form": "[29]",
+       "links": [
+        "v-hoan-xk"
+       ],
+       "law": [
+        {
+         "doc": "L48",
+         "ref": "Article 9, Clause 1",
+         "text": "Exported goods, exported services and other exports, except the cases in Point d."
+        }
+       ],
+       "children": [
+        {
+         "id": "v-tx-0a",
+         "title": "Exported goods",
+         "title_vi": "Hàng hóa xuất khẩu",
+         "law": [
+          {
+           "doc": "N181",
+           "ref": "Article 17, Clause 1",
+           "text": "Goods sold abroad and consumed outside Vietnam; goods sold to organisations in non-tariff zones and used directly for export production; goods sold in airside areas and duty-free shops."
+          }
+         ]
+        },
+        {
+         "id": "v-tx-0b",
+         "title": "Exported services",
+         "title_vi": "Dịch vụ xuất khẩu",
+         "note": "Place of consumption is the main dispute. Keep evidence of who uses the result of the service and where.",
+         "law": [
+          {
+           "doc": "N181",
+           "ref": "Article 17, Clause 2",
+           "text": "Services supplied directly to foreign parties and consumed outside Vietnam. An individual customer must be outside Vietnam while the service is performed."
+          },
+          {
+           "doc": "N181",
+           "ref": "Article 17, Clause 2, Point b",
+           "text": "Services to organisations in non-tariff zones used directly for export production, including transport, container lifting and cargo handling for export processing enterprises."
+          }
+         ]
+        },
+        {
+         "id": "v-tx-0c",
+         "title": "International transport, aviation, maritime, other",
+         "title_vi": "Vận tải quốc tế, hàng không, hàng hải và khác",
+         "law": [
+          {
+           "doc": "N181",
+           "ref": "Article 17, Clause 3",
+           "text": "International transport including its domestic leg; aviation and maritime services for international transport; construction abroad or in non-tariff zones; digital content supplied abroad with evidence of consumption outside Vietnam; spare parts for repairs for foreign parties; transitional processing for export; non-taxable goods and services when exported."
+          }
+         ]
+        },
+        {
+         "id": "v-tx-0d",
+         "title": "Cases that do not get 0%",
+         "title_vi": "Trường hợp không được 0%",
+         "law": [
+          {
+           "doc": "N181",
+           "ref": "Article 17, Clause 4, Points a to i",
+           "text": "Technology and IP transferred abroad, reinsurance, credit, capital transfers, derivatives, post and telecom, listed minerals, imported tobacco and alcohol re-exported, domestic petrol sold into non-tariff zones, cars sold into non-tariff zones."
+          },
+          {
+           "doc": "N181",
+           "ref": "Article 17, Clause 4, Point k",
+           "text": "Services performed in Vietnam for foreign parties: sports, art shows, entertainment, conferences, hotels, training, advertising, tours, services linked to selling goods in Vietnam, and non-cash payment services."
+          },
+          {
+           "doc": "N181",
+           "ref": "Article 17, Clause 4, Point l",
+           "text": "To non-tariff zones: rental of houses, offices, hotels and warehouses, employee shuttles, and catering, except industrial meals and catering inside the zone."
+          }
+         ]
+        },
+        {
+         "id": "v-tx-0e",
+         "title": "Documents required for 0%",
+         "title_vi": "Điều kiện hồ sơ để được 0%",
+         "links": [
+          "v-dk-xk"
+         ],
+         "law": [
+          {
+           "doc": "N181",
+           "ref": "Article 18, Clause 1",
+           "text": "Goods: export contract, non-cash payment documents, customs declaration."
+          },
+          {
+           "doc": "N181",
+           "ref": "Article 18, Clause 2",
+           "text": "Services: contract and non-cash payment documents."
+          },
+          {
+           "doc": "N181",
+           "ref": "Article 18, Clauses 3 to 5",
+           "text": "Specific documents for international transport, aviation and maritime services."
+          },
+          {
+           "doc": "N181",
+           "ref": "Article 28, Clause 9",
+           "text": "Goods confirmed as exported by customs but with other documents missing: no output VAT, but no input credit. Transitional processing: taxed as a domestic sale. Exported services without non-cash payment: no output VAT and no input credit."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "v-tx-5",
+       "title": "5%",
+       "title_vi": "5%",
+       "form": "[30], [31]",
+       "law": [
+        {
+         "doc": "L48",
+         "ref": "Article 9, Clause 2",
+         "text": "List of goods and services at 5%."
+        }
+       ],
+       "children": [
+        {
+         "id": "v-tx-5a",
+         "title": "Water, fertiliser, farm machinery and services",
+         "title_vi": "Nước sạch, phân bón, máy và dịch vụ nông nghiệp",
+         "law": [
+          {
+           "doc": "L48",
+           "ref": "Article 9, Clause 2, Points a to đ, g",
+           "text": "Clean water (not bottled); fertiliser and ore for fertiliser; pesticides; services for agriculture; unprocessed farm products outside Article 5; rubber latex; fishing nets; fishing vessels; specialised farm machinery."
+          },
+          {
+           "doc": "N181",
+           "ref": "Article 19, Clause 6",
+           "text": "List of specialised farm machinery."
+          }
+         ]
+        },
+        {
+         "id": "v-tx-5b",
+         "title": "Medical devices and medicines",
+         "title_vi": "Thiết bị y tế, thuốc",
+         "note": "Without one of these documents, a product used in hospitals can still be taxed at the standard rate. Check the document for each product code.",
+         "law": [
+          {
+           "doc": "L48",
+           "ref": "Article 9, Clause 2, Point h",
+           "text": "Medical devices under medical device law; medicines for prevention and treatment; pharmaceutical ingredients."
+          },
+          {
+           "doc": "N181",
+           "ref": "Article 19, Clause 7",
+           "text": "A medical device needs an import licence, a registration certificate, a declaration of applicable standards, or must be on the Ministry of Health list. Functional foods are not medicines."
+          }
+         ]
+        },
+        {
+         "id": "v-tx-5c",
+         "title": "Teaching aids, books, toys, traditional arts, science services, social housing",
+         "title_vi": "Đồ dùng dạy học, sách, đồ chơi, nghệ thuật dân gian, KH&CN, nhà ở xã hội",
+         "law": [
+          {
+           "doc": "L48",
+           "ref": "Article 9, Clause 2, Points e, i to n",
+           "text": "Handicrafts from agricultural materials and newsprint; teaching aids; traditional performing arts; toys; books outside Article 5; science and technology services; sale and lease of social housing."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "v-tx-8",
+       "title": "8%: temporary cut, ends 31 December 2026",
+       "title_vi": "8%: giảm tạm thời, hết hạn 31/12/2026",
+       "example": "Service of 1,000 completed and invoiced on 28 December 2026: VAT 80. The same service completed and invoiced on 5 January 2027: VAT 100.",
+       "note": "Checked on 27 December 2026: the Ministry of Finance says these goods and services return to 10% from 1 January 2027. The tax point decides the rate, so check deliveries and invoices around year end.",
+       "links": [
+        "v-td",
+        "v-pp-dt8"
+       ],
+       "law": [
+        {
+         "doc": "N174",
+         "ref": "Article 1",
+         "text": "From 1 July 2025 to 31 December 2026, goods and services at 10% are taxed at 8%, with exclusions. Follows Resolution 204/2025/QH15."
+        },
+        {
+         "doc": "N174",
+         "ref": "Article 1 and Appendices I, II",
+         "text": "Excluded: telecom, finance, banking, securities, insurance, real estate, metals, mining products (except coal), and goods and services subject to special consumption tax (except petrol)."
+        }
+       ]
+      },
+      {
+       "id": "v-tx-10",
+       "title": "10%: standard rate",
+       "title_vi": "10%: thuế suất phổ thông",
+       "form": "[32], [33]",
+       "law": [
+        {
+         "doc": "L48",
+         "ref": "Article 9, Clause 3",
+         "text": "Everything not at 0% or 5%, including services of foreign suppliers without a permanent establishment sold through e-commerce and digital platforms."
+        },
+        {
+         "doc": "M01",
+         "ref": "Items [32], [33]",
+         "text": "Sales at 10%, including those reduced to 8%, are declared here."
+        }
+       ]
+      },
+      {
+       "id": "v-tx-n",
+       "title": "Several rates, scrap and by-products",
+       "title_vi": "Nhiều thuế suất, phế liệu, phụ phẩm",
+       "law": [
+        {
+         "doc": "L48",
+         "ref": "Article 9, Clause 4",
+         "text": "Declare each rate separately. If the rates are not separated, the highest rate applies to everything."
+        },
+        {
+         "doc": "L48",
+         "ref": "Article 9, Clause 5",
+         "text": "Recovered scrap, waste and by-products take the rate of the scrap item sold."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "v-td",
+     "title": "When output VAT arises (tax point)",
+     "title_vi": "Thời điểm xác định thuế GTGT",
+     "links": [
+      "v-tx-8"
+     ],
+     "law": [
+      {
+       "doc": "L48",
+       "ref": "Article 8",
+       "text": "Goods: transfer of ownership or right of use, or invoice date. Services: completion, or invoice date. Whether cash is received does not matter."
+      }
+     ],
+     "children": [
+      {
+       "id": "v-td-1",
+       "title": "Exports and imports",
+       "title_vi": "Xuất khẩu, nhập khẩu",
+       "law": [
+        {
+         "doc": "N181",
+         "ref": "Article 15",
+         "text": "Exports: set by the seller, at the latest the working day after customs clearance. Imports: same time as import duty."
+        }
+       ]
+      },
+      {
+       "id": "v-td-2",
+       "title": "Telecom, electricity, water, insurance",
+       "title_vi": "Viễn thông, điện, nước, bảo hiểm",
+       "law": [
+        {
+         "doc": "N181",
+         "ref": "Article 16, Clauses 1 to 4",
+         "text": "Periodic services: when data are reconciled, at the latest the 7th of the following month or 7 days after the agreed period. Telecom interconnection: within 2 months. Insurance: when premium revenue is recognised."
+        }
+       ]
+      },
+      {
+       "id": "v-td-3",
+       "title": "Real estate and construction",
+       "title_vi": "Bất động sản, xây dựng",
+       "note": "Long construction contracts are often short of VAT when acceptance minutes are signed but the invoice waits for payment.",
+       "law": [
+        {
+         "doc": "N181",
+         "ref": "Article 16, Clause 5",
+         "text": "Before handover, VAT arises on the day of collection or as agreed in the contract. After handover, on transfer of ownership or use."
+        },
+        {
+         "doc": "N181",
+         "ref": "Article 16, Clause 6",
+         "text": "Construction: acceptance and handover of completed work, paid or not."
+        }
+       ]
+      },
+      {
+       "id": "v-td-4",
+       "title": "Oil and gas",
+       "title_vi": "Dầu khí",
+       "law": [
+        {
+         "doc": "N181",
+         "ref": "Article 16, Clause 7",
+         "text": "Crude oil and products: when the official price is set. Piped gas: when the monthly volume is confirmed, at the latest by the filing deadline."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v-vao",
+   "sign": "−",
+   "title": "Creditable input VAT",
+   "title_vi": "Thuế GTGT đầu vào được khấu trừ",
+   "formula": "Input VAT that relates to taxable sales AND meets all conditions",
+   "form": "[25]",
+   "law": [
+    {
+     "doc": "L48",
+     "ref": "Article 11, Clause 1, Point c",
+     "text": "VAT on purchase invoices, import VAT receipts and receipts for tax paid on behalf of foreign parties, if Article 14 is met."
+    },
+    {
+     "doc": "M01",
+     "ref": "Items [23] to [25]",
+     "text": "[24] is all input VAT; [25] is the creditable part."
+    }
+   ],
+   "children": [
+    {
+     "id": "v-vao-1",
+     "title": "Test 1. Does it serve taxable business?",
+     "title_vi": "Điều kiện 1. Dùng cho hoạt động chịu thuế",
+     "law": [
+      {
+       "doc": "L48",
+       "ref": "Article 14, Clause 1",
+       "text": "Principles of input credit."
+      },
+      {
+       "doc": "N181",
+       "ref": "Article 23",
+       "text": "Detailed rules."
+      }
+     ],
+     "children": [
+      {
+       "id": "v-vao-1a",
+       "title": "Used only for taxable sales: credited in full",
+       "title_vi": "Dùng cho hoạt động chịu thuế: khấu trừ toàn bộ",
+       "links": [
+        "f-dt2-tth"
+       ],
+       "law": [
+        {
+         "doc": "N181",
+         "ref": "Article 23, Clause 1",
+         "text": "Includes uncompensated losses, with evidence, and natural wastage within the statutory norm. VAT on wastage above the norm is not creditable."
+        }
+       ]
+      },
+      {
+       "id": "v-vao-1b",
+       "title": "Shared between taxable and non-taxable sales: pro rata",
+       "title_vi": "Dùng chung: phân bổ theo tỷ lệ doanh thu",
+       "formula": "Shared input VAT × Taxable revenue ÷ Total revenue",
+       "example": "Taxable revenue 800, non-taxable 200, shared input VAT 50: creditable 50 × 800 ÷ 1,000 = 40.",
+       "law": [
+        {
+         "doc": "N181",
+         "ref": "Article 23, Clause 2",
+         "text": "Account separately; if impossible, use the revenue ratio of the period. Total revenue includes taxable and non-taxable sales, positive value added of gold and gems, and sales outside the scope of VAT. For foreign currency and securities trading, revenue is the positive margin."
+        },
+        {
+         "doc": "N181",
+         "ref": "Article 23, Clause 2, Point b",
+         "text": "Mixed investment projects: provisional ratio from the business plan, then adjusted to actual revenue over 3 years from the first revenue year. No penalty for the adjustment."
+        }
+       ]
+      },
+      {
+       "id": "v-vao-1c",
+       "title": "Gifts, promotions and advertising goods",
+       "title_vi": "Hàng cho, biếu, tặng, khuyến mại",
+       "links": [
+        "v-gia-km",
+        "v-gia-tdt"
+       ],
+       "law": [
+        {
+         "doc": "N181",
+         "ref": "Article 23, Clause 7",
+         "text": "Input VAT is creditable, whether the goods are bought or self-produced."
+        }
+       ]
+      },
+      {
+       "id": "v-vao-1d",
+       "title": "Aid-funded sales, oil exploration, customs assessments",
+       "title_vi": "Viện trợ, thăm dò dầu khí, ấn định của hải quan",
+       "law": [
+        {
+         "doc": "N181",
+         "ref": "Article 23, Clauses 3, 4, 8",
+         "text": "Credited in full. VAT paid under a customs assessment is creditable unless customs penalised fraud or evasion."
+        }
+       ]
+      },
+      {
+       "id": "v-vao-1e",
+       "title": "Fixed assets never creditable for some sectors",
+       "title_vi": "Tài sản cố định không được khấu trừ",
+       "law": [
+        {
+         "doc": "N181",
+         "ref": "Article 23, Clause 13",
+         "text": "Assets for defence and security production; assets of credit institutions, reinsurers, life insurers, securities companies, hospitals and training institutions; aircraft and yachts not used for transport, tourism or hotels. Covers rental and repair costs too."
+        }
+       ]
+      },
+      {
+       "id": "v-vao-1f",
+       "title": "Head offices and non-business units",
+       "title_vi": "Văn phòng tổng công ty, đơn vị sự nghiệp",
+       "law": [
+        {
+         "doc": "N181",
+         "ref": "Article 23, Clause 14",
+         "text": "Head offices without direct business and dependent hospitals or schools that are not VAT payers cannot credit input VAT."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "v-vao-2",
+     "title": "Test 2. Special items",
+     "title_vi": "Trường hợp đặc thù",
+     "law": [
+      {
+       "doc": "N181",
+       "ref": "Article 24",
+       "text": "Special cases."
+      }
+     ],
+     "children": [
+      {
+       "id": "v-vao-2a",
+       "title": "Employee facilities and worker housing",
+       "title_vi": "Tài sản phục vụ người lao động, nhà ở công nhân",
+       "links": [
+        "f-kt-6a"
+       ],
+       "law": [
+        {
+         "doc": "N181",
+         "ref": "Article 24, Clause 1, Points a, b",
+         "text": "Assets for employees in the production area, and housing and clinics for industrial-zone workers: full credit, if housing conditions are met."
+        }
+       ]
+      },
+      {
+       "id": "v-vao-2b",
+       "title": "Housing rent for foreign experts",
+       "title_vi": "Tiền thuê nhà cho chuyên gia nước ngoài",
+       "law": [
+        {
+         "doc": "N181",
+         "ref": "Article 24, Clause 1, Point c",
+         "text": "Creditable when the expert stays employed and paid by the foreign company and a written contract makes the Vietnamese company bear housing. Not creditable when the expert holds a management post and is paid under a labour contract with the Vietnamese company."
+        }
+       ]
+      },
+      {
+       "id": "v-vao-2c",
+       "title": "Passenger cars above VND 1.6 billion",
+       "title_vi": "Ô tô từ 9 chỗ trở xuống trên 1,6 tỷ đồng",
+       "example": "Car VND 2.4 billion, VAT 10% = 240 million. Creditable 160 million; the other 80 million is not.",
+       "links": [
+        "f-kt-6e1"
+       ],
+       "law": [
+        {
+         "doc": "N181",
+         "ref": "Article 24, Clause 4",
+         "text": "For cars up to 9 seats, only VAT on the first VND 1.6 billion (before VAT) is creditable. Exceptions: transport, tourism, hotels, and demonstration or test-drive cars of dealers."
+        }
+       ]
+      },
+      {
+       "id": "v-vao-2d",
+       "title": "Capital contributed in kind; purchases through an authorised person",
+       "title_vi": "Góp vốn bằng tài sản; mua qua ủy quyền",
+       "law": [
+        {
+         "doc": "N181",
+         "ref": "Article 24, Clause 2",
+         "text": "New assets contributed with an invoice are valued including VAT, and the receiver credits the VAT."
+        },
+        {
+         "doc": "N181",
+         "ref": "Article 24, Clause 3",
+         "text": "Insurers paying repair bills in the customer's name, and founders buying for a company being set up, may credit, with non-cash payment from VND 5 million."
+        }
+       ]
+      },
+      {
+       "id": "v-vao-2e",
+       "title": "Integrated production",
+       "title_vi": "Sản xuất khép kín",
+       "law": [
+        {
+         "doc": "N181",
+         "ref": "Article 24, Clause 5",
+         "text": "Input VAT is fully creditable where non-taxable items made at one stage go into a final taxable product."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "v-dk",
+     "title": "Test 3. Documents and payment",
+     "title_vi": "Điều kiện 3. Hóa đơn, thanh toán",
+     "law": [
+      {
+       "doc": "L48",
+       "ref": "Article 14, Clause 2",
+       "text": "Invoice or tax receipt, and non-cash payment. Exports need more documents."
+      }
+     ],
+     "children": [
+      {
+       "id": "v-dk-hd",
+       "title": "Invoice or tax payment receipt",
+       "title_vi": "Hóa đơn, chứng từ nộp thuế",
+       "links": [
+        "v-nt"
+       ],
+       "law": [
+        {
+         "doc": "N181",
+         "ref": "Article 25",
+         "text": "VAT invoice, import VAT receipt, or receipt for VAT paid on behalf of a foreign party (including VAT as a percentage of revenue)."
+        }
+       ]
+      },
+      {
+       "id": "v-dk-tt",
+       "title": "Non-cash payment from VND 5 million",
+       "title_vi": "Thanh toán không dùng tiền mặt từ 5 triệu đồng",
+       "example": "Two invoices of VND 3 million from one supplier on the same day: total 6 million, so non-cash payment is needed.",
+       "links": [
+        "f-dk"
+       ],
+       "law": [
+        {
+         "doc": "N181",
+         "ref": "Article 26",
+         "text": "Required for purchases of VND 5 million or more including VAT, imports included. Cash deposited by the buyer into the seller's account does not count."
+        },
+        {
+         "doc": "N181",
+         "ref": "Article 26, Clause 3",
+         "text": "Several purchases from one seller in one day are added together."
+        }
+       ],
+       "children": [
+        {
+         "id": "v-dk-tt1",
+         "title": "Offsetting and three-party arrangements",
+         "title_vi": "Bù trừ, cấn trừ công nợ",
+         "law": [
+          {
+           "doc": "N181",
+           "ref": "Article 26, Clause 2, Points a, b",
+           "text": "The contract must provide for it. Offsetting goods needs a reconciliation signed by both sides (three sides for third-party netting). Offsetting loans needs a prior written loan contract and bank transfer proof."
+          }
+         ]
+        },
+        {
+         "id": "v-dk-tt2",
+         "title": "Payment through a third party",
+         "title_vi": "Thanh toán qua bên thứ ba",
+         "law": [
+          {
+           "doc": "N181",
+           "ref": "Article 26, Clause 2, Point c",
+           "text": "Authorised or directed payment must be stated in a written contract, and the third party must be an existing organisation or individual."
+          }
+         ]
+        },
+        {
+         "id": "v-dk-tt3",
+         "title": "Paid by an employee, then reimbursed",
+         "title_vi": "Ủy quyền cho người lao động thanh toán",
+         "law": [
+          {
+           "doc": "N181",
+           "ref": "Article 26, Clause 2, Point i",
+           "text": "Creditable if company rules authorise the employee, the employee pays without cash, and the company reimburses without cash."
+          }
+         ]
+        },
+        {
+         "id": "v-dk-tt4",
+         "title": "Deferred payment and instalments",
+         "title_vi": "Mua trả chậm, trả góp",
+         "note": "Review overdue payables each month end. This is a frequent adjustment in audits.",
+         "law": [
+          {
+           "doc": "N181",
+           "ref": "Article 26, Clause 2, Point g",
+           "text": "Credit now, with contract and invoice. If payment falls due without a non-cash document, reduce input VAT in the period the payment obligation arises."
+          }
+         ]
+        },
+        {
+         "id": "v-dk-tt5",
+         "title": "Shares, bonds, enforcement, gifts from abroad",
+         "title_vi": "Cổ phiếu, trái phiếu, cưỡng chế, quà tặng",
+         "law": [
+          {
+           "doc": "N181",
+           "ref": "Article 26, Clause 2, Points d, đ, e, h",
+           "text": "Payment in shares or bonds needs a prior written contract. Any remaining balance from VND 5 million needs non-cash payment. Payment to a State Treasury account under enforcement counts. Free imported gifts and samples need no payment document."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "v-dk-xk",
+       "title": "Extra documents for exports",
+       "title_vi": "Hồ sơ thêm cho xuất khẩu",
+       "links": [
+        "v-tx-0e"
+       ],
+       "law": [
+        {
+         "doc": "N181",
+         "ref": "Article 27",
+         "text": "Contract, sales invoice, non-cash payment and cleared customs declaration; packing list, bill of lading and insurance if any."
+        },
+        {
+         "doc": "N181",
+         "ref": "Article 27, Clause 3",
+         "text": "Money must move from the importer's account to the exporter's account. Points a to u accept listed cases such as offset against foreign loans, third-party payment stated in the contract, payment by goods, an insolvent buyer, or goods destroyed or lost."
+        },
+        {
+         "doc": "N181",
+         "ref": "Article 28",
+         "text": "Foreign e-commerce platforms, bonded warehouses abroad, trade fairs, duty-free shops, digital content, transitional processing and construction abroad."
+        }
+       ]
+      },
+      {
+       "id": "v-dk-cam",
+       "title": "Prohibited acts",
+       "title_vi": "Hành vi bị cấm",
+       "law": [
+        {
+         "doc": "L48",
+         "ref": "Article 13",
+         "text": "Buying and selling invoices, fictitious transactions, invoicing during business suspension (except for contracts signed earlier), illegal invoices, not sending e-invoice data to the tax authority, collusion."
+        },
+        {
+         "doc": "L48",
+         "ref": "Article 14, Clause 3",
+         "text": "Invoices and documents from prohibited acts give no credit."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "v-vao-ky",
+     "title": "Which period to claim",
+     "title_vi": "Kỳ kê khai khấu trừ",
+     "form": "[37], [38]",
+     "example": "A March invoice of 20 input VAT is found in August. Missing it only understated the credit, so it is declared in August.",
+     "law": [
+      {
+       "doc": "N181",
+       "ref": "Article 23, Clause 5",
+       "text": "Claim in the month or quarter the input VAT arises, whether the goods are used or still in stock. Any excess carries to the next period."
+      },
+      {
+       "doc": "N181",
+       "ref": "Article 23, Clause 6",
+       "text": "Errors may be corrected before an audit decision is announced. If the correction increases tax payable or reduces a refund, amend the original period and pay late payment interest. If it reduces tax payable or only changes the credit carried forward, declare in the period of discovery."
+      },
+      {
+       "doc": "N181",
+       "ref": "Article 23, Clause 12",
+       "text": "For items that moved from non-taxable to taxable on 1 July 2025, only input VAT from that date is creditable."
+      }
+     ]
+    },
+    {
+     "id": "v-vao-kd",
+     "title": "Input VAT that is not creditable",
+     "title_vi": "Thuế GTGT không được khấu trừ",
+     "note": "This is a direct link between the two taxes: failing the payment test loses the VAT credit and the CIT deduction together.",
+     "links": [
+      "f-cp"
+     ],
+     "law": [
+      {
+       "doc": "N181",
+       "ref": "Article 23, Clause 16",
+       "text": "It goes to deductible CIT expense or fixed asset cost under CIT law, except purchases from VND 5 million without non-cash payment."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v-truoc",
+   "sign": "−",
+   "title": "Credit brought forward and adjustments",
+   "title_vi": "Thuế còn được khấu trừ kỳ trước và điều chỉnh",
+   "formula": "[22] − [37] + [38] + [39a]",
+   "form": "[22], [37], [38], [39a]",
+   "law": [
+    {
+     "doc": "L48",
+     "ref": "Article 14, Clause 1, Point đ",
+     "text": "Input VAT not fully credited in one period is credited in the next."
+    },
+    {
+     "doc": "M01",
+     "ref": "Item [40a]",
+     "text": "[40a] = [36] − [22] + [37] − [38] − [39a], if ≥ 0."
+    }
+   ],
+   "children": [
+    {
+     "id": "v-t-22",
+     "sign": "−",
+     "title": "[22] Credit from the previous period",
+     "title_vi": "[22] Thuế còn được khấu trừ kỳ trước chuyển sang",
+     "form": "[22]",
+     "law": [
+      {
+       "doc": "M01",
+       "ref": "Item [22]",
+       "text": "Equals item [43] of the previous period."
+      }
+     ]
+    },
+    {
+     "id": "v-t-37",
+     "title": "[37] Decrease and [38] increase of prior credit",
+     "title_vi": "[37] Điều chỉnh giảm, [38] điều chỉnh tăng",
+     "form": "[37], [38]",
+     "note": "[37] decreases the credit, so it increases tax payable. Mixing up [37] and [38] is a common filing error.",
+     "law": [
+      {
+       "doc": "M01",
+       "ref": "Note on items [37], [38]",
+       "text": "Input VAT errors that reduce tax payable or only change the credit carried forward, adjusted or replacement invoices under Circular 91/2026 (Article 10, Clause 5), and a change to the direct method. No amended return is needed for these."
+      }
+     ]
+    },
+    {
+     "id": "v-t-39",
+     "sign": "−",
+     "title": "[39a] VAT handed over",
+     "title_vi": "[39a] Thuế GTGT nhận bàn giao",
+     "form": "[39a]",
+     "law": [
+      {
+       "doc": "M01",
+       "ref": "Note on item [39a]",
+       "text": "Remaining credit of an investment project that starts operating, of a closed dependent unit, or of a divided, merged or consolidated company."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v-da",
+   "sign": "−",
+   "title": "[40b] Offset with investment-project VAT",
+   "title_vi": "[40b] Bù trừ thuế GTGT của dự án đầu tư",
+   "form": "[40b] ≤ [40a]",
+   "links": [
+    "v-hoan-dt"
+   ],
+   "law": [
+    {
+     "doc": "N181",
+     "ref": "Article 30, Clause 1",
+     "text": "Input VAT of a project in the investment stage is first offset against VAT payable of current business."
+    },
+    {
+     "doc": "M01",
+     "ref": "Note on item [40b]",
+     "text": "Total of items [28a] and [28b] of Form 02/GTGT."
+    }
+   ]
+  },
+  {
+   "id": "v-kq",
+   "sign": "=",
+   "title": "Result of the period",
+   "title_vi": "Kết quả trong kỳ",
+   "formula": "[40] = [40a] − [40b], or [43] = [41] − [42]",
+   "form": "[36] to [43]",
+   "law": [
+    {
+     "doc": "M01",
+     "ref": "Items [36] to [43]",
+     "text": "Either tax is payable or a credit remains."
+    }
+   ],
+   "children": [
+    {
+     "id": "v-kq-ban",
+     "title": "Sales side: [26] to [35]",
+     "title_vi": "Phần bán ra: [26] đến [35]",
+     "formula": "[27] = [29] + [30] + [32] + [32a] − [32b]; [28] = [31] + [33]; [34] = [26] + [27] + [34a]; [35] = [28]",
+     "law": [
+      {
+       "doc": "M01",
+       "ref": "Items [26] to [35]",
+       "text": "[26] non-taxable; [29] 0%; [30], [31] 5%; [32], [33] 10%; [32a] not required to declare; [32b] excluded from taxable price; [34a] outside the scope of VAT."
+      }
+     ]
+    },
+    {
+     "id": "v-kq-36",
+     "title": "[36] VAT arising in the period",
+     "title_vi": "[36] Thuế GTGT phát sinh trong kỳ",
+     "formula": "[36] = [35] − [25]",
+     "form": "[36]",
+     "law": [
+      {
+       "doc": "M01",
+       "ref": "Item [36]",
+       "text": "Output VAT less creditable input VAT."
+      }
+     ]
+    },
+    {
+     "id": "v-kq-40",
+     "title": "[40] Tax to pay",
+     "title_vi": "[40] Còn phải nộp",
+     "formula": "[40] = [40a] − [40b]",
+     "form": "[40a], [40]",
+     "law": [
+      {
+       "doc": "M01",
+       "ref": "Items [40a], [40]",
+       "text": "When [36] − [22] + [37] − [38] − [39a] ≥ 0."
+      }
+     ]
+    },
+    {
+     "id": "v-kq-43",
+     "title": "[43] Credit carried to the next period",
+     "title_vi": "[43] Còn được khấu trừ chuyển kỳ sau",
+     "formula": "[43] = [41] − [42]",
+     "form": "[41], [42], [43]",
+     "note": "Amounts claimed in [42] leave the return. Do not carry them forward again.",
+     "links": [
+      "v-hoan"
+     ],
+     "law": [
+      {
+       "doc": "M01",
+       "ref": "Items [41] to [43]",
+       "text": "[41] is the credit not used this period; [42] ≤ [41] is the refund requested; [43] goes to item [22] of the next return."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v-hoan",
+   "title": "Refunds",
+   "title_vi": "Hoàn thuế",
+   "form": "[42]",
+   "law": [
+    {
+     "doc": "L48",
+     "ref": "Article 15",
+     "text": "Refund cases and conditions."
+    },
+    {
+     "doc": "N181",
+     "ref": "Articles 29 to 37",
+     "text": "Detailed rules."
+    }
+   ],
+   "children": [
+    {
+     "id": "v-hoan-xk",
+     "title": "Exports",
+     "title_vi": "Xuất khẩu",
+     "formula": "Refund ≤ 10% × Export revenue of the refund period",
+     "example": "Export revenue 10,000 million; export input VAT after domestic offset 1,200 million. Cap 10% × 10,000 = 1,000: refund 1,000, carry 200 to the next period.",
+     "links": [
+      "v-tx-0"
+     ],
+     "law": [
+      {
+       "doc": "N181",
+       "ref": "Article 29, Clause 1",
+       "text": "Unused input VAT of VND 300 million or more in a month or quarter. Goods imported and then exported are excluded, but not materials used for export production."
+      },
+      {
+       "doc": "N181",
+       "ref": "Article 29, Clause 2",
+       "text": "With domestic sales: account separately or allocate by export revenue over taxable revenue, offset against domestic VAT payable, and the balance must reach VND 300 million. The part above the 10% cap moves to the next refund period."
+      },
+      {
+       "doc": "T69",
+       "ref": "Appendix II",
+       "text": "Calculation of the refundable amount."
+      }
+     ]
+    },
+    {
+     "id": "v-hoan-dt",
+     "title": "Investment projects",
+     "title_vi": "Dự án đầu tư",
+     "note": "The 1-year deadline is easy to miss when a factory starts in stages. Track the first revenue date of each stage.",
+     "links": [
+      "v-da"
+     ],
+     "law": [
+      {
+       "doc": "N181",
+       "ref": "Article 30, Clause 1",
+       "text": "New or expansion projects forming fixed assets: after offset with business VAT, a balance of VND 300 million or more is refundable. A completed project must file within 1 year from the date its first revenue arises, excluding trial-run and financial income."
+      },
+      {
+       "doc": "N181",
+       "ref": "Article 30, Clause 3",
+       "text": "No refund, only carry forward: charter capital not fully contributed at filing, business conditions not met or not maintained, and mineral projects."
+      },
+      {
+       "doc": "N181",
+       "ref": "Article 30, Clause 1",
+       "text": "A project terminated during the investment stage before main output VAT arises must repay the VAT refunded."
+      }
+     ]
+    },
+    {
+     "id": "v-hoan-5",
+     "title": "Producers and service providers at 5%",
+     "title_vi": "Sản xuất, dịch vụ thuế suất 5%",
+     "links": [
+      "v-tx-5"
+     ],
+     "law": [
+      {
+       "doc": "N181",
+       "ref": "Article 31",
+       "text": "Unused input VAT of VND 300 million or more after 12 consecutive months or 4 consecutive quarters. With several rates, account separately or allocate by revenue. Trading of 5% goods does not count."
+      },
+      {
+       "doc": "N181",
+       "ref": "Article 39, Clause 2",
+       "text": "Only for input VAT arising from 1 July 2025."
+      },
+      {
+       "doc": "T69",
+       "ref": "Appendix III",
+       "text": "Calculation of the refundable amount."
+      }
+     ]
+    },
+    {
+     "id": "v-hoan-gt",
+     "title": "Dissolution and bankruptcy",
+     "title_vi": "Giải thể, phá sản",
+     "law": [
+      {
+       "doc": "N181",
+       "ref": "Article 32",
+       "text": "Overpaid VAT or unused input VAT is refunded. A closed branch or converted cooperative group passes its credit on."
+      }
+     ]
+    },
+    {
+     "id": "v-hoan-kh",
+     "title": "Tourists, ODA and aid, diplomats, treaties",
+     "title_vi": "Khách xuất cảnh, ODA, ngoại giao, điều ước quốc tế",
+     "law": [
+      {
+       "doc": "N181",
+       "ref": "Article 33 and Appendix IV",
+       "text": "Departing foreigners and overseas Vietnamese: goods from VND 2 million per shop per day, invoice within 60 days, refund of 85% of the VAT."
+      },
+      {
+       "doc": "N181",
+       "ref": "Articles 34 to 36",
+       "text": "Non-refundable ODA and aid projects, diplomatic privileges, and international treaties."
+      }
+     ]
+    },
+    {
+     "id": "v-hoan-dk",
+     "title": "Conditions for a refund",
+     "title_vi": "Điều kiện hoàn thuế",
+     "note": "The Project copies of the Law and Decree 181 still contain the seller condition. It no longer applies.",
+     "links": [
+      "v-dk"
+     ],
+     "law": [
+      {
+       "doc": "N181",
+       "ref": "Article 37, Clauses 1, 2",
+       "text": "Credit method, proper books and documents, a bank account under the tax code, and all input credit conditions."
+      },
+      {
+       "doc": "N181",
+       "ref": "Article 37, Clause 3",
+       "text": "Original rule: the seller must have declared and paid VAT on the invoices."
+      },
+      {
+       "doc": "X149",
+       "ref": "Article 1, Clause 3",
+       "text": "The seller condition (Article 15, Clause 9, Point c of the VAT Law) is repealed from 1 January 2026."
+      },
+      {
+       "doc": "X359",
+       "ref": "Amendment to Article 37, Clause 3",
+       "text": "Repealed in the Decree as well. Files received before 1 January 2026 without a refund decision also escape this condition."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v-nt",
+   "title": "Foreign contractor VAT",
+   "title_vi": "Thuế GTGT nhà thầu nước ngoài",
+   "formula": "VAT revenue × % on revenue",
+   "note": "VAT paid on behalf of the contractor is creditable for a credit-method business when the receipt is available and the service serves taxable sales.",
+   "links": [
+    "v-ai-3",
+    "v-dk-hd"
+   ],
+   "law": [
+    {
+     "doc": "L48",
+     "ref": "Article 4, Clause 3",
+     "text": "The Vietnamese party is the taxpayer."
+    },
+    {
+     "doc": "N181",
+     "ref": "Article 13",
+     "text": "Taxable price is all revenue the contractor receives, before tax, including costs the Vietnamese party pays for it."
+    },
+    {
+     "doc": "T69",
+     "ref": "Article 9",
+     "text": "Revenue and percentages."
+    }
+   ],
+   "children": [
+    {
+     "id": "v-nt-1",
+     "title": "Net contracts: gross up",
+     "title_vi": "Hợp đồng giá net: quy đổi",
+     "formula": "VAT revenue = Revenue excluding VAT ÷ (1 − VAT %)",
+     "example": "Service fee net of VAT 1,000 at 5%: 1,000 ÷ 0.95 = 1,052.63; VAT 52.63.",
+     "law": [
+      {
+       "doc": "T69",
+       "ref": "Article 9",
+       "text": "If the agreed price excludes VAT, convert it to VAT-inclusive revenue first."
+      }
+     ]
+    },
+    {
+     "id": "v-nt-2",
+     "title": "Percentages by activity",
+     "title_vi": "Tỷ lệ % theo hoạt động",
+     "note": "Separate the goods, installation and service values in the contract. It changes both VAT and CIT withholding.",
+     "law": [
+      {
+       "doc": "L48",
+       "ref": "Article 12, Clause 2, Point b",
+       "text": "Services 5%; production, transport, services with goods and construction with materials 3%; other business 2%."
+      },
+      {
+       "doc": "T69",
+       "ref": "Article 9, Clause 6, Point b",
+       "text": "If the activities in one contract cannot be separated, the highest percentage applies to the whole contract. Construction with materials or machinery: 3% on the whole contract if not separated; if separated, no VAT on materials and machinery that already bore import VAT or are non-taxable."
+      },
+      {
+       "doc": "T69",
+       "ref": "Article 9, Clause 6, Point c",
+       "text": "Machinery supplied with services in Vietnam: each part at its own percentage if separated, otherwise 3% on the whole."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,90 +1,162 @@
 [
  {
   "code": "L67",
-  "name": "Luật Thuế TNDN 67/2025/QH15",
-  "short": "Luật",
+  "name": "Law on Corporate Income Tax No. 67/2025/QH15",
+  "short": "CIT Law",
   "in_project": true,
-  "summary": "Hiệu lực 01/10/2025, áp dụng từ kỳ 2025. Bản trong Project là văn bản gốc, chưa hợp nhất các luật sửa đổi.",
+  "summary": "Effective 1 October 2025, applies from the 2025 tax period. The Project copy is the original text, not consolidated with later amending laws.",
   "url": null
  },
  {
   "code": "N320",
-  "name": "Nghị định 320/2025/NĐ-CP",
-  "short": "Nghị định 320",
+  "name": "Decree 320/2025/ND-CP",
+  "short": "Decree 320",
   "in_project": true,
-  "summary": "Hiệu lực 15/12/2025. Quy định chi tiết Luật Thuế TNDN.",
+  "summary": "Effective 15 December 2025. Details the CIT Law.",
   "url": null
  },
  {
   "code": "N441",
-  "name": "Nghị định 441/2026/NĐ-CP",
-  "short": "Nghị định 441",
+  "name": "Decree 441/2026/ND-CP",
+  "short": "Decree 441",
   "in_project": true,
-  "summary": "Hiệu lực 14/12/2026. Sửa Nghị định 320: chứng từ, thanh toán, ưu đãi công nghệ cao, địa bàn.",
+  "summary": "Effective 14 December 2026. Amends Decree 320: documents, payments, high-tech incentives and locations.",
   "url": null
  },
  {
   "code": "T20",
-  "name": "Thông tư 20/2026/TT-BTC",
-  "short": "Thông tư 20",
+  "name": "Circular 20/2026/TT-BTC",
+  "short": "Circular 20",
   "in_project": true,
-  "summary": "Hiệu lực 12/3/2026. Hồ sơ chi phí, thời điểm doanh thu, nhà thầu nước ngoài.",
+  "summary": "Effective 12 March 2026. Expense files, timing of revenue, foreign contractors.",
   "url": null
  },
  {
   "code": "N255",
-  "name": "Nghị định 255/2026/NĐ-CP",
-  "short": "Nghị định 255",
+  "name": "Decree 255/2026/ND-CP",
+  "short": "Decree 255",
   "in_project": true,
-  "summary": "Hiệu lực 01/7/2026, áp dụng từ kỳ 2026. Giao dịch liên kết, thay Nghị định 132/2020.",
+  "summary": "Effective 1 July 2026, applies from the 2026 tax period. Related-party transactions, replacing Decree 132/2020.",
   "url": null
  },
  {
   "code": "N398",
-  "name": "Nghị định 398/2026/NĐ-CP",
-  "short": "Nghị định 398",
+  "name": "Decree 398/2026/ND-CP",
+  "short": "Decree 398",
   "in_project": true,
-  "summary": "Hiệu lực 29/10/2026. Giảm 30% thuế cho năm 2026, 2027.",
+  "summary": "Dated 29 October 2026. 30% CIT reduction for 2026 and 2027.",
   "url": null
  },
  {
   "code": "N181",
-  "name": "Nghị định 181/2025/NĐ-CP",
-  "short": "Nghị định 181",
+  "name": "Decree 181/2025/ND-CP",
+  "short": "Decree 181",
   "in_project": true,
-  "summary": "Thuế GTGT: chứng từ thanh toán không dùng tiền mặt.",
+  "summary": "Effective 1 July 2025. Details the VAT Law. The Project copy is the original text, before Decree 359/2025.",
   "url": null
  },
  {
   "code": "N81",
-  "name": "Nghị định 81/2018/NĐ-CP",
-  "short": "Nghị định 81",
+  "name": "Decree 81/2018/ND-CP",
+  "short": "Decree 81",
   "in_project": true,
-  "summary": "Hạn mức khuyến mại.",
+  "summary": "Promotion limits.",
+  "url": null
+ },
+ {
+  "code": "L48",
+  "name": "Law on Value Added Tax No. 48/2024/QH15",
+  "short": "VAT Law",
+  "in_project": true,
+  "summary": "Effective 1 July 2025. The Project copy is the original text, before Law 149/2025.",
+  "url": null
+ },
+ {
+  "code": "T69",
+  "name": "Circular 69/2025/TT-BTC",
+  "short": "Circular 69",
+  "in_project": true,
+  "summary": "VAT percentages on revenue, foreign contractors, refund calculations.",
+  "url": null
+ },
+ {
+  "code": "N174",
+  "name": "Decree 174/2025/ND-CP",
+  "short": "Decree 174",
+  "in_project": true,
+  "summary": "8% VAT rate from 1 July 2025 to 31 December 2026.",
+  "url": null
+ },
+ {
+  "code": "M01",
+  "name": "Form 01/GTGT, Circular 89/2026/TT-BTC",
+  "short": "Form 01/GTGT",
+  "in_project": true,
+  "summary": "Item codes and notes of the VAT return.",
+  "url": null
+ },
+ {
+  "code": "T48",
+  "name": "Circular 48/2019/TT-BTC",
+  "short": "Circular 48",
+  "in_project": true,
+  "summary": "Provisions: inventory, investments, doubtful debts, warranty.",
+  "url": null
+ },
+ {
+  "code": "T24",
+  "name": "Circular 24/2022/TT-BTC",
+  "short": "Circular 24",
+  "in_project": true,
+  "summary": "Effective 25 May 2022. Amends Circular 48/2019 on securities.",
+  "url": null
+ },
+ {
+  "code": "V12",
+  "name": "Consolidated text 12/VBHN-BTC of Circular 45/2013/TT-BTC",
+  "short": "Circular 45 (consolidated)",
+  "in_project": true,
+  "summary": "Management, use and depreciation of fixed assets.",
   "url": null
  },
  {
   "code": "T89",
-  "name": "Mẫu 03/TNDN, Thông tư 89/2026/TT-BTC",
-  "short": "Thông tư 89",
+  "name": "Form 03/TNDN, Circular 89/2026/TT-BTC",
+  "short": "Circular 89",
   "in_project": false,
-  "summary": "Mã chỉ tiêu tờ khai quyết toán 2026.",
+  "summary": "Item codes of the 2026 CIT finalisation return.",
   "url": "https://luatvietnam.vn/bieu-mau/mau-so-03-tndnmau-to-khai-quyet-toan-thue-thu-nhap-doanh-nghiep-571-107591-article.html"
  },
  {
   "code": "X141",
-  "name": "Nghị định 141/2026/NĐ-CP",
-  "short": "Nghị định 141",
+  "name": "Decree 141/2026/ND-CP",
+  "short": "Decree 141",
   "in_project": false,
-  "summary": "Miễn thuế khi doanh thu năm không quá 1 tỷ đồng.",
+  "summary": "CIT exemption for annual revenue up to VND 1 billion, and the same revenue threshold for business households.",
   "url": "https://einvoice.vn/tin-tuc/nghi-dinh-141-2026-nd-cp-dieu-chinh-chinh-sach-thue-hkd-cnkd"
  },
  {
   "code": "X252",
-  "name": "Nghị định 252/2026/NĐ-CP",
-  "short": "Nghị định 252",
+  "name": "Decree 252/2026/ND-CP",
+  "short": "Decree 252",
   "in_project": false,
-  "summary": "Tạm nộp, quyết toán theo Luật Quản lý thuế 108/2025.",
+  "summary": "Provisional payment and finalisation under Tax Administration Law 108/2025.",
   "url": "https://kpmg.com/vn/vi/insights/2026/07/decree-252-on-tax-administration.html"
+ },
+ {
+  "code": "X149",
+  "name": "Law No. 149/2025/QH15 amending the VAT Law",
+  "short": "Law 149",
+  "in_project": false,
+  "summary": "Effective 1 January 2026. Household threshold, farm products, scrap rate, refund condition.",
+  "url": "https://amis.misa.vn/259585/tong-hop-5-diem-moi-cua-luat-thue-gtgt-sua-doi-2025/"
+ },
+ {
+  "code": "X359",
+  "name": "Decree 359/2025/ND-CP amending Decree 181",
+  "short": "Decree 359",
+  "in_project": false,
+  "summary": "Effective 1 January 2026. Removes the seller condition for refunds.",
+  "url": "https://amis.misa.vn/?p=260177"
  }
 ]
