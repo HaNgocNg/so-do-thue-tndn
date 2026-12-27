@@ -15,10 +15,11 @@ export const SO_DO = {
   xuoi: {
     thue: 'cit', nhan: 'Top-down', kieu: 'xep', goc: 'CIT return item',
     cong_thuc: [
-      [['CIT payable', 'f-root', 1], '=', '(', ['Assessable income', 'f-tntt'], '−', ['S&T Fund', 'f-quy'], ')', '×', ['Tax rate', 'f-ts']],
+      [['CIT before incentives', 'f-ts', 1], '=', '(', ['Assessable income', 'f-tntt'], '−', ['S&T Fund', 'f-quy'], ')', '×', ['Tax rate', 'f-ts']],
       [['Assessable income', 'f-tntt', 1], '=', ['Taxable income', 'f-tnct'], '−', '(', ['Tax-exempt income', 'f-mt'], '+', ['Losses carried forward', 'f-lo'], ')'],
       [['Taxable income', 'f-tnct', 1], '=', ['Revenue', 'f-dt'], '−', ['Deductible expenses', 'f-cp'], '+', ['Other income', 'f-tnk']],
-      [['CIT still payable', 'f-nop', 1], '=', ['CIT payable', 'f-root'], '−', ['Incentives', 'f-ud'], '−', ['30% reduction', 'f-g30'], '−', ['Foreign tax credit', 'f-nn'], '−', ['Provisional CIT', 'f-nop-1']],
+      [['CIT payable', 'f-root', 1], '=', ['CIT before incentives', 'f-ts'], '−', ['Incentives', 'f-ud'], '−', ['30% reduction', 'f-g30'], '−', ['Foreign tax credit', 'f-nn']],
+      [['CIT still payable', 'f-nop', 1], '=', ['CIT payable', 'f-root'], '−', ['Provisional CIT paid', 'f-nop-1']],
     ],
   },
   nguoc: {
