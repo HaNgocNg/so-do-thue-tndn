@@ -63,10 +63,6 @@
        "title": "Delivered or accepted but not yet recorded",
        "title_vi": "Đã chuyển giao, nghiệm thu nhưng sổ chưa ghi",
        "form": "B2",
-       "note": "Cut-off test: compare delivery notes, acceptance minutes and export declarations around 31 December with the revenue ledger.",
-       "links": [
-        "f-dt-tg"
-       ],
        "law": [
         {
          "doc": "N320",
@@ -78,60 +74,195 @@
          "ref": "Article 5, Clause 1",
          "text": "Exports, air transport, construction, electricity and water."
         }
+       ],
+       "links": [
+        "f-dt-tg"
        ]
       },
       {
-       "id": "r-b2-2",
+       "id": "r-b2-xk",
        "sign": "+",
-       "title": "Internal consumption and barter at market price",
-       "title_vi": "Tiêu dùng nội bộ, trao đổi theo giá thị trường",
+       "title": "Exports: ownership passed before year end",
+       "title_vi": "Hàng xuất khẩu đã chuyển quyền sở hữu",
        "form": "B2",
-       "note": "Accounting usually records these at cost, so the difference is the adjustment.",
-       "links": [
-        "f-dt-nb"
-       ],
        "law": [
         {
-         "doc": "N320",
-         "ref": "Article 8, Clause 3, Point d",
-         "text": "Based on the selling price of the same or equivalent goods."
+         "doc": "T20",
+         "ref": "Article 5, Clause 1",
+         "text": "Exports: the date ownership is transferred under the contract. If it cannot be determined, follow the customs rules on determining exported goods."
         }
+       ],
+       "example": "FOB shipment loaded 30 December, recorded 5 January: revenue belongs to this year for CIT."
+      },
+      {
+       "id": "r-b2-xd",
+       "sign": "+",
+       "title": "Construction accepted but not invoiced or recorded",
+       "title_vi": "Công trình đã nghiệm thu nhưng chưa ghi doanh thu",
+       "form": "B2",
+       "law": [
+        {
+         "doc": "T20",
+         "ref": "Article 5, Clause 1",
+         "text": "Construction and installation: on acceptance of the works, work items or completed volume."
+        },
+        {
+         "doc": "N320",
+         "ref": "Article 8, Clause 3, Point k",
+         "text": "Revenue is the value accepted, including materials if the contractor supplies them."
+        }
+       ],
+       "links": [
+        "r-b12-8",
+        "v-td-3"
        ]
       },
       {
        "id": "r-b2-3",
        "sign": "+",
-       "title": "Prepaid rent and services recognised at once",
+       "title": "Prepaid rent and services: one-off recognition chosen",
        "title_vi": "Tiền thuê, dịch vụ trả trước chọn tính một lần",
        "form": "B2",
-       "links": [
-        "f-dt-ct",
-        "f-dt-gon"
-       ],
        "law": [
         {
          "doc": "N320",
          "ref": "Article 8, Clause 3, Points đ, g",
          "text": "The enterprise may choose to recognise the full amount at once, while accounting spreads it."
         }
+       ],
+       "example": "Three-year rent 3,000 received this year. Books 1,000. B2 = 2,000 this year, then B9 = 1,000 in each of the next two years.",
+       "links": [
+        "f-dt-ct",
+        "f-dt-gon"
+       ]
+      },
+      {
+       "id": "r-b2-hl",
+       "sign": "+",
+       "title": "Deferred revenue for loyalty points and future obligations",
+       "title_vi": "Doanh thu chờ phân bổ của khách hàng truyền thống",
+       "form": "B2",
+       "law": [
+        {
+         "doc": "N320",
+         "ref": "Article 8, Clause 2",
+         "text": "Goods: when ownership or the right of use is transferred. Services: when completed."
+        },
+        {
+         "doc": "N320",
+         "ref": "Article 10, Clause 7, Point b",
+         "text": "Where revenue is taxed but costs are incomplete, matching costs may be accrued, then trued up at the end of the contract."
+        }
+       ]
+      },
+      {
+       "id": "r-b2-tl",
+       "sign": "+",
+       "title": "Sales with a right of return, recorded later in the books",
+       "title_vi": "Bán hàng có quyền trả lại, kế toán ghi nhận sau",
+       "form": "B2",
+       "law": [
+        {
+         "doc": "N320",
+         "ref": "Article 8, Clause 2, Point a",
+         "text": "Revenue arises when ownership or the right to use goods is transferred."
+        }
+       ]
+      },
+      {
+       "id": "r-b2-gg",
+       "sign": "+",
+       "title": "Discounts and returns booked this year, adjusting invoice next year",
+       "title_vi": "Chiết khấu, hàng trả lại ghi năm nay, hóa đơn năm sau",
+       "form": "B2",
+       "law": [
+        {
+         "doc": "N320",
+         "ref": "Article 8, Clause 1",
+         "text": "Revenue is all proceeds the enterprise is entitled to. The CIT rules have no separate timing rule for later discounts."
+        }
+       ]
+      },
+      {
+       "id": "r-b2-2",
+       "sign": "+",
+       "title": "Barter and internal consumption at market price",
+       "title_vi": "Trao đổi, tiêu dùng nội bộ theo giá thị trường",
+       "form": "B2",
+       "law": [
+        {
+         "doc": "N320",
+         "ref": "Article 8, Clause 3, Point d",
+         "text": "Based on the selling price of the same or equivalent goods."
+        }
+       ],
+       "note": "Accounting usually records these at cost, so the difference is the adjustment.",
+       "links": [
+        "f-dt-nb"
        ]
       },
       {
        "id": "r-b2-4",
        "sign": "+",
-       "title": "Revenue deductions not accepted for tax",
-       "title_vi": "Khoản giảm trừ doanh thu thuế không chấp nhận",
+       "title": "Revenue deductions without support",
+       "title_vi": "Khoản giảm trừ doanh thu không có căn cứ",
        "form": "B2",
-       "note": "For example, discounts without a supporting policy, contract or adjusting invoice.",
-       "links": [
-        "f-dt",
-        "f-kt-23"
-       ],
        "law": [
         {
          "doc": "L67",
          "ref": "Article 8, Clause 1",
          "text": "Revenue is all proceeds from sales and services to which the enterprise is entitled."
+        }
+       ],
+       "note": "For example, discounts without a supporting policy, contract or adjusting invoice.",
+       "links": [
+        "f-dt",
+        "f-kt-23"
+       ]
+      },
+      {
+       "id": "r-b2-dl",
+       "sign": "+",
+       "title": "Agent or principal: gross or net revenue",
+       "title_vi": "Đại lý hay bên giao đại lý: doanh thu gộp hay thuần",
+       "form": "B2",
+       "law": [
+        {
+         "doc": "N320",
+         "ref": "Article 8, Clause 3, Point c",
+         "text": "Principal: total sales proceeds. Agent selling at the principal's price: the commission."
+        }
+       ]
+      },
+      {
+       "id": "r-b2-bcc",
+       "sign": "+",
+       "title": "Business cooperation contracts",
+       "title_vi": "Hợp đồng hợp tác kinh doanh (BCC)",
+       "form": "B2",
+       "law": [
+        {
+         "doc": "N320",
+         "ref": "Article 8, Clause 3, Point l",
+         "text": "Revenue sharing, product sharing, pre-tax profit sharing and after-tax profit sharing are taxed differently."
+        }
+       ],
+       "links": [
+        "f-dt-bcc",
+        "r-c2-1"
+       ]
+      },
+      {
+       "id": "r-b2-dat",
+       "sign": "+",
+       "title": "Land use right sold below the official price table",
+       "title_vi": "Giá chuyển nhượng đất thấp hơn bảng giá",
+       "form": "B2",
+       "law": [
+        {
+         "doc": "N320",
+         "ref": "Article 17, Clause 1, Point a",
+         "text": "If the contract price is below the provincial land price table at signing, use the table price."
         }
        ]
       }
@@ -157,6 +288,42 @@
        "doc": "N320",
        "ref": "Article 10, Clause 22",
        "text": "Expenses not corresponding to taxable revenue are not deductible."
+      }
+     ],
+     "children": [
+      {
+       "id": "r-b3-1",
+       "sign": "+",
+       "title": "Cost of revenue already taxed in a prior year",
+       "title_vi": "Chi phí của doanh thu đã tính thuế năm trước",
+       "form": "B3",
+       "law": [
+        {
+         "doc": "L67",
+         "ref": "Article 9, Clause 2, Point m",
+         "text": "Expenses not matching taxable revenue are not deductible."
+        },
+        {
+         "doc": "N320",
+         "ref": "Article 10, Clause 22",
+         "text": "Same rule in the Decree."
+        }
+       ],
+       "example": "Last year B2 = 500 and B10 = 350. This year the sale is booked: B9 = 500, B3 = 350."
+      },
+      {
+       "id": "r-b3-2",
+       "sign": "+",
+       "title": "Cost of goods returned, adjusted in the prior year",
+       "title_vi": "Giá vốn hàng bị trả lại đã điều chỉnh năm trước",
+       "form": "B3",
+       "law": [
+        {
+         "doc": "N320",
+         "ref": "Article 10, Clause 22",
+         "text": "Expenses not matching taxable revenue are not deductible."
+        }
+       ]
       }
      ]
     },
@@ -188,44 +355,192 @@
        "title_vi": "Hóa đơn, chứng từ, phạt",
        "children": [
         {
+         "id": "r-b4-0",
+         "sign": "+",
+         "title": "Not related to the business",
+         "title_vi": "Chi không liên quan đến sản xuất, kinh doanh",
+         "form": "B4",
+         "law": [
+          {
+           "doc": "L67",
+           "ref": "Article 9, Clause 1, Point a",
+           "text": "Expenses must actually arise and relate to production and business."
+          },
+          {
+           "doc": "N320",
+           "ref": "Article 10, Clause 1",
+           "text": "Expenses that fail any general condition."
+          }
+         ]
+        },
+        {
          "id": "r-b4-1",
          "sign": "+",
-         "title": "Missing invoices or documents; cash payments from VND 5 million",
-         "title_vi": "Thiếu hóa đơn, chứng từ, trả tiền mặt từ 05 triệu",
+         "title": "Missing or invalid invoices and documents",
+         "title_vi": "Thiếu hoặc sai hóa đơn, chứng từ",
          "form": "B4",
-         "note": "Filter ledgers 641, 642, 627 and 811 for entries from VND 5 million credited to account 111. Also check several same-day purchases from one seller.",
-         "links": [
-          "f-kt-1",
-          "f-dk"
-         ],
          "law": [
           {
            "doc": "N320",
-           "ref": "Article 10, Clause 1; Article 9, Clause 1",
-           "text": "One of the three general conditions is not met."
+           "ref": "Article 9, Clause 1, Point b",
+           "text": "Sufficient invoices and documents are required."
           },
           {
+           "doc": "N320",
+           "ref": "Article 10, Clause 1",
+           "text": "Expenses that fail any general condition."
+          }
+         ],
+         "links": [
+          "f-kt-1",
+          "f-dk"
+         ]
+        },
+        {
+         "id": "r-b4-1b",
+         "sign": "+",
+         "title": "Cash payments from VND 5 million",
+         "title_vi": "Trả tiền mặt từ 5 triệu đồng",
+         "form": "B4",
+         "law": [
+          {
+           "doc": "N320",
+           "ref": "Article 9, Clause 1, Point c",
+           "text": "Non-cash payment is required for each purchase and other payment from VND 5 million. Same-day purchases from one seller are added together."
+          },
+          {
+           "doc": "N320",
+           "ref": "Article 24, Clause 1, Point b",
+           "text": "Applies from 15 December 2025."
+          }
+         ],
+         "links": [
+          "v-dk-tt"
+         ]
+        },
+        {
+         "id": "r-b4-1c",
+         "sign": "+",
+         "title": "Invoices from suppliers with invoice risk",
+         "title_vi": "Hóa đơn của nhà cung cấp rủi ro",
+         "form": "B4",
+         "law": [
+          {
+           "doc": "N320",
+           "ref": "Article 9, Clause 1, Point b",
+           "text": "Invoices and documents must comply with the law."
+          },
+          {
+           "doc": "L48",
+           "ref": "Article 13; Article 14, Clause 3",
+           "text": "Prohibited invoice acts; invoices from such acts give no VAT credit."
+          }
+         ]
+        },
+        {
+         "id": "r-b4-1d",
+         "sign": "+",
+         "title": "Purchases without invoices: listing Form 02/TNDN",
+         "title_vi": "Mua không có hóa đơn: bảng kê 02/TNDN",
+         "form": "B4",
+         "law": [
+          {
            "doc": "N441",
-           "ref": "Article 1",
-           "text": "New rules for purchases from households and individuals, and the exception for disadvantaged areas."
+           "ref": "Article 1, Clause 1",
+           "text": "Farm products from direct producers, handicrafts, scrap collectors, belongings of individuals, and small businesses may be supported by a listing."
+          },
+          {
+           "doc": "T20",
+           "ref": "Article 3, Clause 13, Point a",
+           "text": "Payment vouchers and the listing on Form 02/TNDN signed by the legal representative or an authorised person."
+          }
+         ],
+         "links": [
+          "f-dk-d"
+         ]
+        },
+        {
+         "id": "r-b4-1e",
+         "sign": "+",
+         "title": "Bought by employees and reimbursed",
+         "title_vi": "Người lao động mua hộ rồi hoàn ứng",
+         "form": "B4",
+         "law": [
+          {
+           "doc": "N320",
+           "ref": "Article 9, Clause 1, Point c2",
+           "text": "The employee pays without cash, a policy authorises it, and the enterprise reimburses."
+          },
+          {
+           "doc": "T20",
+           "ref": "Article 3, Clause 13, Point b",
+           "text": "The file includes proof of non-cash reimbursement."
+          }
+         ]
+        },
+        {
+         "id": "r-b4-1f",
+         "sign": "+",
+         "title": "Assets leased from individuals",
+         "title_vi": "Thuê tài sản của cá nhân",
+         "form": "B4",
+         "law": [
+          {
+           "doc": "T20",
+           "ref": "Article 3, Clause 13, Point d",
+           "text": "Lease contract and payment vouchers. Tax paid on the individual's behalf is deductible if the contract states rent is net of tax."
+          }
+         ]
+        },
+        {
+         "id": "r-b4-1g",
+         "sign": "+",
+         "title": "Recorded but unpaid, without contract or handover minutes",
+         "title_vi": "Chưa thanh toán, thiếu hợp đồng, biên bản bàn giao",
+         "form": "B4",
+         "law": [
+          {
+           "doc": "N320",
+           "ref": "Article 9, Clause 1, Point c3",
+           "text": "Unpaid purchases remain deductible; if later paid in cash, reduce expense in that period."
+          },
+          {
+           "doc": "T20",
+           "ref": "Article 3, Clause 13, Point c",
+           "text": "A contract and delivery or handover minutes are required."
           }
          ]
         },
         {
          "id": "r-b4-2",
          "sign": "+",
-         "title": "Administrative penalties and late payment interest",
-         "title_vi": "Phạt hành chính, tiền chậm nộp thuế",
+         "title": "Administrative fines and late payment interest",
+         "title_vi": "Phạt hành chính, tiền chậm nộp",
          "form": "B4",
-         "note": "Review accounts 811 and 3339 against penalty decisions and late payment notices.",
-         "links": [
-          "f-kt-2"
-         ],
          "law": [
           {
            "doc": "N320",
            "ref": "Article 10, Clause 2",
            "text": "Administrative fines, including interest on late payment of tax."
+          }
+         ],
+         "example": "Late payment interest 40 and traffic fine 5: B4 = 45.",
+         "note": "Review accounts 811 and 3339 against penalty decisions and late payment notices.",
+         "links": [
+          "f-kt-2"
+         ]
+        },
+        {
+         "id": "r-b4-pv",
+         "sign": "+",
+         "title": "Contract penalties and compensation paid",
+         "title_vi": "Phạt, bồi thường vi phạm hợp đồng",
+         "form": "B4",
+         "law": [
+          {
+           "doc": "N320",
+           "ref": "Article 3, Clause 3, Point l",
+           "text": "Amounts received less contractual penalties and compensation paid are other income. A negative difference reduces other income, or business income if there is none."
           }
          ]
         },
@@ -235,70 +550,147 @@
          "title": "Electricity and water contracts held by the landlord",
          "title_vi": "Điện, nước chủ nhà đứng tên",
          "form": "B4",
-         "note": "Match the lease contract, payment documents and consumption.",
-         "links": [
-          "f-kt-14"
-         ],
          "law": [
           {
            "doc": "N320",
            "ref": "Article 10, Clause 14",
            "text": "Incomplete file where the landlord signed the utility contract."
           }
+         ],
+         "note": "Match the lease contract, payment documents and consumption.",
+         "links": [
+          "f-kt-14"
          ]
         },
         {
          "id": "r-b4-17",
          "sign": "+",
-         "title": "Non-qualifying sponsorships and charity",
-         "title_vi": "Tài trợ, từ thiện ngoài danh mục",
+         "title": "Non-qualifying sponsorships and donations",
+         "title_vi": "Tài trợ, từ thiện không đủ điều kiện",
          "form": "B4",
-         "note": "Qualifying items still need Form 01/TNDN. Without the minutes they are likely to become an adjustment.",
-         "links": [
-          "f-kt-17",
-          "f-dt2-tt"
-         ],
          "law": [
           {
            "doc": "N320",
            "ref": "Article 10, Clause 17",
            "text": "Except sponsorships under Article 9, Clause 2, Point đ."
           }
+         ],
+         "links": [
+          "f-kt-17",
+          "f-dt2-tt"
          ]
         },
         {
          "id": "r-b4-13",
          "sign": "+",
-         "title": "Contributions to superior entities; excess association fees",
+         "title": "Contributions to superior entities and excess association fees",
          "title_vi": "Phí nộp cấp trên, hội phí vượt mức",
          "form": "B4",
-         "note": "Check the association's charter and fee schedule.",
-         "links": [
-          "f-kt-13"
-         ],
          "law": [
           {
            "doc": "N320",
            "ref": "Article 10, Clause 13",
            "text": "Contributions funding a superior entity's management costs; the portion above the association's prescribed level."
           }
+         ],
+         "note": "Check the association's charter and fee schedule.",
+         "links": [
+          "f-kt-13"
          ]
         },
         {
          "id": "r-b4-23",
          "sign": "+",
-         "title": "Excess overtime; non-compliant advertising and promotions",
-         "title_vi": "Làm thêm quá giờ, quảng cáo, khuyến mại sai quy định",
+         "title": "Overtime beyond statutory hours",
+         "title_vi": "Làm thêm vượt giờ quy định",
          "form": "B4",
-         "note": "Compare timesheets with the overtime limit and check the promotion notification file.",
-         "links": [
-          "f-kt-23"
-         ],
          "law": [
           {
            "doc": "N320",
            "ref": "Article 10, Clause 23",
-           "text": "Expenses that do not meet conditions or exceed levels under specialised laws."
+           "text": "Spending that does not comply with specialised laws."
+          }
+         ],
+         "note": "Compare timesheets with the overtime limit and check the promotion notification file.",
+         "links": [
+          "f-kt-23"
+         ]
+        },
+        {
+         "id": "r-b4-km",
+         "sign": "+",
+         "title": "Promotions and advertising that break the rules",
+         "title_vi": "Khuyến mại, quảng cáo sai quy định",
+         "form": "B4",
+         "law": [
+          {
+           "doc": "N320",
+           "ref": "Article 10, Clause 23",
+           "text": "Advertising of prohibited or unregistered products; spending above specialised limits."
+          },
+          {
+           "doc": "N81",
+           "ref": "Article 6, Clauses 1, 2",
+           "text": "Promotional value is capped at 50% of the value of the promoted goods, subject to exceptions."
+          }
+         ],
+         "links": [
+          "v-gia-km"
+         ]
+        },
+        {
+         "id": "r-b4-22",
+         "sign": "+",
+         "title": "Not matched with taxable revenue",
+         "title_vi": "Không tương ứng doanh thu tính thuế",
+         "form": "B4",
+         "law": [
+          {
+           "doc": "N320",
+           "ref": "Article 10, Clause 22",
+           "text": "Except the items in Article 9, Clause 2, Point i."
+          }
+         ],
+         "note": "First check whether one of the nine exceptions in Article 9, Clause 2, Point i applies.",
+         "links": [
+          "f-kt-22",
+          "f-dt2-i"
+         ]
+        },
+        {
+         "id": "r-b4-da",
+         "sign": "+",
+         "title": "Abandoned investment projects",
+         "title_vi": "Chi phí dự án đầu tư không thực hiện",
+         "form": "B4",
+         "law": [
+          {
+           "doc": "L67",
+           "ref": "Article 9, Clause 2, Point o",
+           "text": "Capital construction costs during the investment phase to form fixed assets are not deductible."
+          },
+          {
+           "doc": "N320",
+           "ref": "Article 10, Clause 18",
+           "text": "Capital construction in the investment phase."
+          }
+         ],
+         "note": "The seminar material cites a tax office reply that refused these costs. Check whether an exception applies, such as failed product research with a report.",
+         "links": [
+          "f-i1"
+         ]
+        },
+        {
+         "id": "r-b4-ky",
+         "sign": "+",
+         "title": "Expenses of other years",
+         "title_vi": "Chi phí của kỳ khác",
+         "form": "B4",
+         "law": [
+          {
+           "doc": "L67",
+           "ref": "Article 9, Clause 2, Point m",
+           "text": "Expenses not matching taxable revenue of the period."
           }
          ]
         }
@@ -312,108 +704,235 @@
         {
          "id": "r-b4-8a",
          "sign": "+",
-         "title": "Unpaid or undocumented salaries",
-         "title_vi": "Lương chưa chi, không chứng từ",
+         "title": "Salaries and bonuses unpaid at the filing deadline",
+         "title_vi": "Lương, thưởng chưa chi khi hết hạn nộp quyết toán",
          "form": "B4",
-         "note": "Match the year-end balance of account 334 with payment documents up to the filing deadline.",
-         "links": [
-          "f-kt-8a",
-          "f-kt-8c"
-         ],
          "law": [
           {
            "doc": "N320",
-           "ref": "Article 10, Clause 8, Points a, c",
-           "text": "Not actually paid, or still unpaid at the finalisation filing deadline, except a reserve of up to 17%."
+           "ref": "Article 10, Clause 8, Point a",
+           "text": "Recorded but not paid, or no payment documents."
+          },
+          {
+           "doc": "N320",
+           "ref": "Article 10, Clause 8, Point c",
+           "text": "Unpaid at the finalisation filing deadline, except the salary reserve."
           }
+         ],
+         "example": "13th month accrued 1,000; 800 paid by 31 March. B4 = 200 this year, B12 = 200 when paid.",
+         "links": [
+          "f-kt-8a",
+          "f-kt-8c"
+         ]
+        },
+        {
+         "id": "r-b4-8c",
+         "sign": "+",
+         "title": "Salary reserve above 17%",
+         "title_vi": "Dự phòng quỹ lương vượt 17%",
+         "form": "B4",
+         "law": [
+          {
+           "doc": "N320",
+           "ref": "Article 10, Clause 8, Point c",
+           "text": "The reserve may not exceed 17% of the actual salary fund and must not cause a loss. The unused part after 6 months reduces expense."
+          }
+         ],
+         "links": [
+          "r-b7-4"
          ]
         },
         {
          "id": "r-b4-8b",
          "sign": "+",
-         "title": "Bonuses and allowances without a policy",
-         "title_vi": "Thưởng, phụ cấp không có quy chế",
+         "title": "Bonuses and allowances without written conditions",
+         "title_vi": "Thưởng, phụ cấp không ghi điều kiện, mức hưởng",
          "form": "B4",
-         "note": "Check 13th-month salary, performance bonuses and expatriate allowances first.",
-         "links": [
-          "f-kt-8b"
-         ],
          "law": [
           {
            "doc": "N320",
            "ref": "Article 10, Clause 8, Point b",
-           "text": "Conditions and amounts are not specified in internal documents."
+           "text": "Conditions and amounts must be in the labour contract, collective agreement, financial policy or bonus policy."
           }
+         ],
+         "note": "Check 13th-month salary, performance bonuses and expatriate allowances first.",
+         "links": [
+          "f-kt-8b"
+         ]
+        },
+        {
+         "id": "r-b4-8nn",
+         "sign": "+",
+         "title": "Expatriate benefits outside the rules",
+         "title_vi": "Phúc lợi cho chuyên gia nước ngoài ngoài quy định",
+         "form": "B4",
+         "law": [
+          {
+           "doc": "N320",
+           "ref": "Article 10, Clause 8, Point b",
+           "text": "Covers assignment letters, school fees from preschool to upper secondary for expatriates' children, housing in the labour contract, and housing of foreign experts under contract."
+          }
+         ],
+         "links": [
+          "v-vao-2b"
          ]
         },
         {
          "id": "r-b4-4d",
          "sign": "+",
-         "title": "Staff welfare above one month's salary",
-         "title_vi": "Phúc lợi vượt 01 tháng lương",
+         "title": "Staff welfare above one month's average salary",
+         "title_vi": "Phúc lợi vượt 01 tháng lương bình quân",
          "form": "B4",
-         "links": [
-          "f-kt-4d"
-         ],
          "law": [
           {
            "doc": "N320",
            "ref": "Article 10, Clause 4, Point d",
            "text": "The portion above one month's actual average salary for the year."
           }
+         ],
+         "example": "Salary fund 12,000 → cap 1,000. Welfare 1,250 → B4 = 250.",
+         "links": [
+          "f-kt-4d"
          ]
         },
         {
          "id": "r-b4-4dd",
          "sign": "+",
-         "title": "Pension and life insurance above VND 5 million",
-         "title_vi": "Hưu trí, nhân thọ vượt 05 triệu",
+         "title": "Pension and life insurance above VND 5 million a month per person",
+         "title_vi": "Hưu trí, bảo hiểm nhân thọ vượt 5 triệu đồng/tháng/người",
          "form": "B4",
-         "links": [
-          "f-kt-4dd"
-         ],
          "law": [
           {
            "doc": "N320",
            "ref": "Article 10, Clause 4, Point đ",
            "text": "Above VND 5 million/month/person, or compulsory insurance is overdue."
           }
+         ],
+         "links": [
+          "f-kt-4dd"
          ]
         },
         {
          "id": "r-b4-8d",
          "sign": "+",
-         "title": "Owner's salary, non-executive fees, uniforms, golf",
-         "title_vi": "Lương chủ, thù lao không điều hành, trang phục, gôn",
+         "title": "Owner's salary and non-executive remuneration",
+         "title_vi": "Lương chủ doanh nghiệp, thù lao không điều hành",
          "form": "B4",
+         "law": [
+          {
+           "doc": "N320",
+           "ref": "Article 10, Clause 8, Point d",
+           "text": "Owner of a private enterprise or of a single-member LLC owned by an individual; founders and board members not directly managing."
+          }
+         ],
          "links": [
           "f-kt-8d",
           "f-kt-8dd",
           "f-kt-8k"
-         ],
+         ]
+        },
+        {
+         "id": "r-b4-8dd",
+         "sign": "+",
+         "title": "Uniforms in cash above VND 5 million a person a year",
+         "title_vi": "Trang phục bằng tiền vượt 5 triệu đồng/người/năm",
+         "form": "B4",
          "law": [
           {
            "doc": "N320",
-           "ref": "Article 10, Clause 8, Points d, đ, l",
-           "text": "Cash uniform allowance above VND 5 million/person/year; golf cards and fees."
+           "ref": "Article 10, Clause 8, Point đ",
+           "text": "In kind: invoices and documents. In cash: up to VND 5 million per person per year."
+          }
+         ]
+        },
+        {
+         "id": "r-b4-8e",
+         "sign": "+",
+         "title": "Initiative bonuses and leave travel without the file",
+         "title_vi": "Thưởng sáng kiến, tiền tàu xe nghỉ phép thiếu hồ sơ",
+         "form": "B4",
+         "law": [
+          {
+           "doc": "N320",
+           "ref": "Article 10, Clause 8, Points e, g",
+           "text": "Initiative bonuses need a policy and an acceptance council. Leave travel follows the Labour Code."
           }
          ]
         },
         {
          "id": "r-b4-8k",
          "sign": "+",
-         "title": "Business trips and incorrect allowances",
-         "title_vi": "Công tác phí, trợ cấp sai quy định",
+         "title": "Business trips without a full file",
+         "title_vi": "Công tác phí thiếu hồ sơ",
          "form": "B4",
-         "links": [
-          "f-kt-8e",
-          "f-kt-8k"
-         ],
          "law": [
           {
            "doc": "N320",
-           "ref": "Article 10, Clause 8, Points e, g, h, k",
-           "text": "Missing assignment decision, policy or documents, or paid contrary to the Labour Code."
+           "ref": "Article 10, Clause 8, Point h",
+           "text": "Invoices and an assignment decision are needed. From VND 5 million paid on an employee's card, a policy is also needed."
+          }
+         ],
+         "links": [
+          "f-kt-8e",
+          "f-kt-8k"
+         ]
+        },
+        {
+         "id": "r-b4-8tc",
+         "sign": "+",
+         "title": "Severance, job-loss and accident allowances",
+         "title_vi": "Trợ cấp thôi việc, mất việc, tai nạn lao động",
+         "form": "B4",
+         "law": [
+          {
+           "doc": "N320",
+           "ref": "Article 10, Clause 8, Point k",
+           "text": "Allowances not in line with current regulations."
+          }
+         ]
+        },
+        {
+         "id": "r-b4-8i",
+         "sign": "+",
+         "title": "Extra spending on female and ethnic minority staff, wrong scope",
+         "title_vi": "Chi thêm lao động nữ, dân tộc thiểu số sai đối tượng",
+         "form": "B4",
+         "law": [
+          {
+           "doc": "N320",
+           "ref": "Article 10, Clause 8, Point i",
+           "text": "Deductible if paid to the right recipients for the listed purposes."
+          }
+         ],
+         "links": [
+          "f-ud-nu"
+         ]
+        },
+        {
+         "id": "r-b4-8l",
+         "sign": "+",
+         "title": "Golf memberships and golf fees",
+         "title_vi": "Thẻ hội viên và phí chơi gôn",
+         "form": "B4",
+         "law": [
+          {
+           "doc": "N320",
+           "ref": "Article 10, Clause 8, Point l",
+           "text": "Golf membership cards and golf playing costs."
+          }
+         ]
+        },
+        {
+         "id": "r-b4-12p",
+         "sign": "+",
+         "title": "Personal income tax borne by the company",
+         "title_vi": "Thuế TNCN công ty chịu thay",
+         "form": "B4",
+         "law": [
+          {
+           "doc": "N320",
+           "ref": "Article 10, Clause 12",
+           "text": "PIT is not deductible, except under net salary contracts."
           }
          ]
         }
@@ -425,79 +944,307 @@
        "title_vi": "Tài sản và phân bổ",
        "children": [
         {
-         "id": "r-b4-6e1",
+         "id": "r-b4-6a",
          "sign": "+",
-         "title": "Depreciation of cars above VND 1.6 billion",
-         "title_vi": "Khấu hao xe trên 1,6 tỷ đồng",
+         "title": "Assets not used for business",
+         "title_vi": "Tài sản không dùng cho sản xuất, kinh doanh",
          "form": "B4",
-         "note": "Recurs every year until fully depreciated, so keep a schedule for each car. On sale, net book value follows accounting, so amounts already disallowed cannot be deducted later.",
-         "links": [
-          "f-kt-6e1"
-         ],
          "law": [
           {
            "doc": "N320",
-           "ref": "Article 10, Clause 6, Point e1",
-           "text": "Depreciation on historical cost above VND 1.6 billion per car."
+           "ref": "Article 10, Clause 6, Point a",
+           "text": "Not deductible, except listed assets serving employees."
+          }
+         ],
+         "links": [
+          "f-kt-6a"
+         ]
+        },
+        {
+         "id": "r-b4-6b",
+         "sign": "+",
+         "title": "No ownership documents, or not recorded",
+         "title_vi": "Tài sản không có hồ sơ sở hữu, không theo dõi",
+         "form": "B4",
+         "law": [
+          {
+           "doc": "N320",
+           "ref": "Article 10, Clause 6, Points b, c",
+           "text": "No documents proving ownership (except finance leases), or not managed in the books."
           }
          ]
         },
         {
          "id": "r-b4-6",
          "sign": "+",
-         "title": "Incorrect depreciation; assets not used for business",
-         "title_vi": "Khấu hao sai mức, tài sản không dùng kinh doanh",
+         "title": "Depreciation above the permitted level",
+         "title_vi": "Khấu hao vượt mức quy định",
          "form": "B4",
-         "note": "Common where a company follows group useful lives that differ from the Ministry of Finance range.",
-         "links": [
-          "f-kt-6",
-          "f-kh",
-          "f-kh-4a"
-         ],
          "law": [
           {
            "doc": "N320",
-           "ref": "Article 10, Clause 6, Points a to đ, e2, e4",
-           "text": "Not used for business, missing documents, above permitted rates, fully depreciated, or long-term land."
+           "ref": "Article 10, Clause 6, Point d",
+           "text": "Depreciation above Ministry of Finance levels is not deductible."
+          },
+          {
+           "doc": "V12",
+           "ref": "Article 10; Appendix 1",
+           "text": "Useful life ranges."
+          }
+         ],
+         "example": "Cost 1,200, book life 4 years = 300, minimum life 6 years = 200. B4 = 100 for each of the first 4 years.",
+         "links": [
+          "f-kt-6",
+          "f-kh",
+          "r-b12-7",
+          "f-kh-4a"
+         ]
+        },
+        {
+         "id": "r-b4-6n",
+         "sign": "+",
+         "title": "Accelerated depreciation without meeting conditions",
+         "title_vi": "Khấu hao nhanh không đủ điều kiện",
+         "form": "B4",
+         "law": [
+          {
+           "doc": "N320",
+           "ref": "Article 10, Clause 6, Point d",
+           "text": "Accelerated depreciation requires the business to be profitable."
+          },
+          {
+           "doc": "V12",
+           "ref": "Article 13",
+           "text": "At most 2 times the straight-line level, for listed asset types."
           }
          ]
         },
         {
-         "id": "r-b4-15",
+         "id": "r-b4-6dd",
          "sign": "+",
-         "title": "Prepaid leases, tools and rights allocated to the wrong period",
-         "title_vi": "Thuê trả trước, công cụ, quyền phân bổ sai kỳ",
+         "title": "Fully depreciated assets still depreciated",
+         "title_vi": "Tài sản đã khấu hao hết vẫn trích",
          "form": "B4",
-         "note": "Review account 242: tools, repairs to leased assets and trademarks are allocated over at most 3 years.",
-         "links": [
-          "f-kt-15",
-          "f-kt-6d"
-         ],
          "law": [
           {
            "doc": "N320",
-           "ref": "Article 10, Clause 15; Clause 6, Point d2",
-           "text": "Rent is spread over the prepaid years; other items over at most 3 years."
+           "ref": "Article 10, Clause 6, Point đ",
+           "text": "No further depreciation once fully depreciated, unless revaluation is permitted."
+          }
+         ]
+        },
+        {
+         "id": "r-b4-6e1",
+         "sign": "+",
+         "title": "Cars up to 9 seats above VND 1.6 billion",
+         "title_vi": "Ô tô đến 9 chỗ phần vượt 1,6 tỷ đồng",
+         "form": "B4",
+         "law": [
+          {
+           "doc": "N320",
+           "ref": "Article 10, Clause 6, Point e1",
+           "text": "Depreciation on cost above VND 1.6 billion per car, with exceptions for transport, tourism, hotels, demonstration and test-drive cars."
+          }
+         ],
+         "example": "Cost 2.4 billion, 8 years: 300 million a year × 0.8 ÷ 2.4 = B4 of 100 million a year.",
+         "note": "Recurs every year until fully depreciated, so keep a schedule for each car. On sale, net book value follows accounting, so amounts already disallowed cannot be deducted later.",
+         "links": [
+          "f-kt-6e1",
+          "v-vao-2c"
+         ]
+        },
+        {
+         "id": "r-b4-6nd",
+         "sign": "+",
+         "title": "Idle assets beyond the permitted time",
+         "title_vi": "Tài sản tạm dừng quá thời hạn",
+         "form": "B4",
+         "law": [
+          {
+           "doc": "N320",
+           "ref": "Article 10, Clause 6, Point e3",
+           "text": "Under 9 months for seasonal production, under 12 months for repair, relocation or maintenance, then back in use."
+          }
+         ]
+        },
+        {
+         "id": "r-b4-6ld",
+         "sign": "+",
+         "title": "Amortisation of long-term land use rights",
+         "title_vi": "Phân bổ quyền sử dụng đất lâu dài",
+         "form": "B4",
+         "law": [
+          {
+           "doc": "N320",
+           "ref": "Article 10, Clause 6, Point e4",
+           "text": "Long-term rights are not amortised. Definite-term rights are amortised over the term. Land must be separated when buying a building."
+          }
+         ]
+        },
+        {
+         "id": "r-b4-6nha",
+         "sign": "+",
+         "title": "Mixed-use buildings and buildings on leased land",
+         "title_vi": "Nhà hỗn hợp, công trình trên đất thuê",
+         "form": "B4",
+         "law": [
+          {
+           "doc": "N320",
+           "ref": "Article 10, Clause 6, Point e2",
+           "text": "Only the area used for business is deductible. Land documents or a lease and construction invoices are required."
+          }
+         ]
+        },
+        {
+         "id": "r-b4-6sg",
+         "sign": "+",
+         "title": "Impairment of fixed assets",
+         "title_vi": "Suy giảm giá trị tài sản cố định",
+         "form": "B4",
+         "law": [
+          {
+           "doc": "N320",
+           "ref": "Article 10, Clause 6, Point d",
+           "text": "Only depreciation at permitted levels is deductible."
+          },
+          {
+           "doc": "N320",
+           "ref": "Article 10, Clause 5",
+           "text": "Provisions are limited to the listed types."
+          }
+         ],
+         "links": [
+          "r-b12-7"
+         ]
+        },
+        {
+         "id": "r-b4-6tl",
+         "sign": "+",
+         "title": "Asset write-offs without a disposal file",
+         "title_vi": "Xóa sổ tài sản thiếu hồ sơ",
+         "form": "B4",
+         "law": [
+          {
+           "doc": "N320",
+           "ref": "Article 9, Clause 2, Points i7, i8",
+           "text": "Cost of destroying damaged assets no longer needed is deductible."
+          },
+          {
+           "doc": "T20",
+           "ref": "Article 3, Clause 9, Point h",
+           "text": "Decision, inventory minutes, council decision and handling decision."
           }
          ]
         },
         {
          "id": "r-b4-18",
          "sign": "+",
-         "title": "Capital construction costs expensed",
-         "title_vi": "Chi đầu tư xây dựng cơ bản đưa vào chi phí",
+         "title": "Capital items charged to expense",
+         "title_vi": "Chi phí phải vốn hóa đưa thẳng vào chi phí",
          "form": "B4",
-         "note": "Review major repairs and interest during construction.",
-         "links": [
-          "f-kt-18"
-         ],
          "law": [
           {
            "doc": "N320",
            "ref": "Article 10, Clause 18",
            "text": "Must be capitalised in the investment."
           }
+         ],
+         "note": "Review major repairs and interest during construction.",
+         "links": [
+          "f-kt-18",
+          "f-kh-2a"
          ]
+        },
+        {
+         "id": "r-b4-15",
+         "sign": "+",
+         "title": "Prepaid items, tools and rights allocated too fast",
+         "title_vi": "Chi phí trả trước, công cụ, quyền phân bổ sai kỳ",
+         "form": "B4",
+         "law": [
+          {
+           "doc": "N320",
+           "ref": "Article 10, Clause 15; Clause 6, Point d2",
+           "text": "Rent is spread over the prepaid years; other items over at most 3 years."
+          }
+         ],
+         "example": "Tools 3,000 with 3-year tax maximum and a 4-year book life: books 750 a year. Tax may take up to 1,000.",
+         "links": [
+          "f-kt-15",
+          "f-kt-6d"
+         ]
+        },
+        {
+         "id": "r-b4-15g",
+         "sign": "+",
+         "title": "Goodwill and brand value contributed as capital",
+         "title_vi": "Lợi thế kinh doanh, thương hiệu góp vốn",
+         "form": "B4",
+         "law": [
+          {
+           "doc": "N320",
+           "ref": "Article 10, Clause 15, Point c",
+           "text": "Goodwill and brand value contributed as capital are not deductible."
+          }
+         ]
+        },
+        {
+         "id": "r-b4-thue",
+         "sign": "+",
+         "title": "Lease accounting different from the tax basis",
+         "title_vi": "Kế toán thuê tài sản khác cơ sở thuế",
+         "form": "B4",
+         "law": [
+          {
+           "doc": "N320",
+           "ref": "Article 10, Clause 15",
+           "text": "Prepaid rent is spread over the prepaid years."
+          },
+          {
+           "doc": "N320",
+           "ref": "Article 8, Clause 3, Point đ",
+           "text": "Lessor revenue: yearly allocation, or one-off recognition."
+          }
+         ],
+         "example": "Lessor books finance income 100. Rent received 1,180, asset depreciation 614: tax result 566. Adjustment +466.",
+         "note": "Reconciling two approaches is a method seen in practice working files. It is not a legal requirement."
+        },
+        {
+         "id": "r-b4-hn",
+         "sign": "+",
+         "title": "Dismantling and site restoration provision",
+         "title_vi": "Dự phòng tháo dỡ, hoàn trả mặt bằng",
+         "form": "B4",
+         "law": [
+          {
+           "doc": "N320",
+           "ref": "Article 10, Clause 5; Clause 7",
+           "text": "Dismantling is not among the listed provision types. Clause 7 covers accruals by term or cycle."
+          },
+          {
+           "doc": "N320",
+           "ref": "Article 9, Clause 2, Point i5",
+           "text": "Restoration cost under the contract before ceasing operations is deductible when incurred."
+          }
+         ],
+         "links": [
+          "r-b12-11"
+         ]
+        },
+        {
+         "id": "r-b4-6ma",
+         "sign": "+",
+         "title": "Assets received in a business acquisition, stepped up",
+         "title_vi": "Tài sản nhận khi mua doanh nghiệp, ghi theo giá cao hơn",
+         "form": "B4",
+         "law": [
+          {
+           "doc": "N320",
+           "ref": "Article 10, Clause 6, Point e4",
+           "text": "The buyer may depreciate transferred assets only on the net book value in the seller's books."
+          }
+         ],
+         "note": "Assets received as a capital contribution or through a split or merger follow a different rule: revalued amount, Article 3, Clause 3, Point o3."
         }
        ]
       },
@@ -509,58 +1256,312 @@
         {
          "id": "r-b4-5",
          "sign": "+",
-         "title": "Excess provisions",
-         "title_vi": "Dự phòng vượt mức",
+         "title": "Inventory provision above the tax level",
+         "title_vi": "Dự phòng giảm giá hàng tồn kho vượt mức",
          "form": "B4",
+         "law": [
+          {
+           "doc": "T193",
+           "ref": "Article 6, Clauses 1 to 4",
+           "text": "Item by item: quantity × (cost − net realisable value). Needs invoices for cost, evidence of net realisable value, and ownership."
+          },
+          {
+           "doc": "T193",
+           "ref": "Article 6, Clause 2",
+           "text": "No provision if the loss is already covered, if a non-cancellable sale at or above cost exists, or for materials used to build assets that have not lost value."
+          },
+          {
+           "doc": "N320",
+           "ref": "Article 10, Clause 5",
+           "text": "Provisions must follow the regulations."
+          }
+         ],
+         "example": "Closing disallowed 300, opening 450: 300 − 450 = −150, so B12 = 150.",
          "note": "Compare accounting and tax figures for each provision. When reversed the next year, deduct in B12.",
          "links": [
           "f-kt-5",
+          "f-dp-ktk",
           "f-dp-ss",
           "f-dp-no"
+         ]
+        },
+        {
+         "id": "r-b4-5n",
+         "sign": "+",
+         "title": "Doubtful debt provision above the tax level",
+         "title_vi": "Dự phòng nợ phải thu khó đòi vượt mức",
+         "form": "B4",
+         "law": [
+          {
+           "doc": "T193",
+           "ref": "Article 9, Clause 1",
+           "text": "Original documents, reconciliation or a demand sent without reply, a receivables listing, and evidence that the debt is doubtful. Extensions are ignored."
+          },
+          {
+           "doc": "T193",
+           "ref": "Article 9, Clause 2",
+           "text": "30%, 50%, 70%, 100% from 6 months, 1, 2 and 3 years. Individuals in telecom, retail instalments, cybersecurity and bank fees: from 3, 6, 9 and 12 months."
+          },
+          {
+           "doc": "T193",
+           "ref": "Article 9, Clause 3",
+           "text": "Net off payables to the same debtor. No provision for dividends receivable."
+          }
          ],
+         "links": [
+          "f-dp-no"
+         ]
+        },
+        {
+         "id": "r-b4-5c",
+         "sign": "+",
+         "title": "Trading securities provision",
+         "title_vi": "Dự phòng giảm giá chứng khoán kinh doanh",
+         "form": "B4",
+         "law": [
+          {
+           "doc": "T193",
+           "ref": "Article 8, Clause 1",
+           "text": "Listed: closing price of the latest trading day. UPCoM: average reference price of 30 trading days. Listed bonds: latest trade within 30 days, otherwise no provision."
+          },
+          {
+           "doc": "T193",
+           "ref": "Article 8, Clause 3",
+           "text": "Excludes Government, Government-guaranteed and municipal bonds."
+          }
+         ]
+        },
+        {
+         "id": "r-b4-5d",
+         "sign": "+",
+         "title": "Provision for investments in Vietnamese companies",
+         "title_vi": "Dự phòng tổn thất đầu tư vào đơn vị khác",
+         "form": "B4",
+         "law": [
+          {
+           "doc": "T193",
+           "ref": "Article 8, Clause 2, Points a to c",
+           "text": "Based on the investee's separate financial statements at the same date, by actual ownership ratio, capped at the book value of the investment."
+          },
+          {
+           "doc": "T193",
+           "ref": "Article 8, Clause 2, Point c6",
+           "text": "No provision if a domestic investee has no statements at the same date, with two exceptions using the latest quarter."
+          }
+         ]
+        },
+        {
+         "id": "r-b4-5nn",
+         "sign": "+",
+         "title": "Provision for overseas investments",
+         "title_vi": "Dự phòng đầu tư ra nước ngoài",
+         "form": "B4",
+         "law": [
+          {
+           "doc": "T193",
+           "ref": "Article 8, Clause 2, Point đ",
+           "text": "Allowed for investments in foreign enterprises made under investment and foreign exchange law, up to capital actually transferred."
+          },
+          {
+           "doc": "T193",
+           "ref": "Article 8, Clause 2, Point đ2",
+           "text": "Total deductible in the period may not exceed taxable income before these provisions."
+          },
+          {
+           "doc": "T193",
+           "ref": "Article 8, Clause 2, Points đ3 to đ5",
+           "text": "Converted statements reviewed by the auditor, a detailed schedule filed with the finalisation file, and documents on request."
+          }
+         ]
+        },
+        {
+         "id": "r-b4-5bh",
+         "sign": "+",
+         "title": "Warranty provision above 5%",
+         "title_vi": "Dự phòng bảo hành vượt 5%",
+         "form": "B4",
+         "law": [
+          {
+           "doc": "T193",
+           "ref": "Article 10, Clause 2",
+           "text": "Goods and services: up to 5% of revenue with a warranty commitment. Construction: up to 5% of revenue handed over, and not above the contract warranty."
+          },
+          {
+           "doc": "T193",
+           "ref": "Article 10, Clause 4",
+           "text": "The unused part reduces expense when the warranty ends."
+          }
+         ]
+        },
+        {
+         "id": "r-b4-5sh",
+         "sign": "+",
+         "title": "Biological assets provision",
+         "title_vi": "Dự phòng tổn thất tài sản sinh học",
+         "form": "B4",
+         "law": [
+          {
+           "doc": "T193",
+           "ref": "Article 7",
+           "text": "Periodic produce not yet harvested, one-off crops, annual crops, livestock for meat and immature producing livestock. Not mature producing livestock."
+          }
+         ]
+        },
+        {
+         "id": "r-b4-5k",
+         "sign": "+",
+         "title": "Provisions with no tax basis",
+         "title_vi": "Dự phòng không có trong danh mục thuế",
+         "form": "B4",
          "law": [
           {
            "doc": "N320",
            "ref": "Article 10, Clause 5",
-           "text": "Provisions not in line with provisioning regulations."
+           "text": "Covers inventory, investments, doubtful debts, warranty, and professional risk of valuation and audit firms."
+          },
+          {
+           "doc": "T193",
+           "ref": "Article 1",
+           "text": "Adds biological assets. Provisions for financial statements follow accounting law."
+          }
+         ]
+        },
+        {
+         "id": "r-b4-5nk",
+         "sign": "+",
+         "title": "Bad debts written off without a full file",
+         "title_vi": "Xóa nợ không đủ điều kiện, hồ sơ",
+         "form": "B4",
+         "law": [
+          {
+           "doc": "T193",
+           "ref": "Article 9, Clause 5",
+           "text": "Listed cases only, with accounting records, proof for the case, council minutes and a written-off list. Includes debts uncollected 3 years after a 100% provision, or 1 year for listed retail debts."
+          },
+          {
+           "doc": "T193",
+           "ref": "Article 9, Clause 5, Point c3",
+           "text": "Track for at least 10 years. Later recoveries, net of collection cost, are taxable."
+          }
+         ]
+        },
+        {
+         "id": "r-b4-htk",
+         "sign": "+",
+         "title": "Inventory losses and shortages without a file",
+         "title_vi": "Hao hụt, thiếu hụt, hủy hàng không đủ hồ sơ",
+         "form": "B4",
+         "law": [
+          {
+           "doc": "N320",
+           "ref": "Article 9, Clause 2, Point i7",
+           "text": "Destroyed goods and materials: cost less provision plus destruction cost."
+          },
+          {
+           "doc": "T20",
+           "ref": "Article 3, Clause 9, Point g",
+           "text": "Decision, count minutes with reason and value, council decision, handling decision."
+          },
+          {
+           "doc": "T193",
+           "ref": "Article 6, Clause 5",
+           "text": "Handling of inventory already provided for."
+          }
+         ]
+        },
+        {
+         "id": "r-b4-hh",
+         "sign": "+",
+         "title": "Material usage or wastage above the norm",
+         "title_vi": "Hao hụt, tiêu hao vượt định mức",
+         "form": "B4",
+         "law": [
+          {
+           "doc": "L67",
+           "ref": "Article 9, Clause 1, Point a",
+           "text": "Expenses must actually arise and relate to business."
+          },
+          {
+           "doc": "N320",
+           "ref": "Article 10, Clause 23",
+           "text": "Spending above limits in specialised rules."
           }
          ]
         },
         {
          "id": "r-b4-7",
          "sign": "+",
-         "title": "Unsupported accruals",
+         "title": "Accruals without sufficient basis",
          "title_vi": "Trích trước không đủ căn cứ",
          "form": "B4",
-         "note": "Review the year-end balance of account 335: each line needs a contract, progress report or term. When disallowed amounts are invoiced the next year, deduct in B12.",
-         "links": [
-          "f-kt-7"
-         ],
          "law": [
           {
            "doc": "N320",
            "ref": "Article 10, Clause 7",
-           "text": "Unspent, or not fully spent, at the end of the term or cycle."
+           "text": "Accruals by term or cycle not spent at the end; other accruals; matching accruals where revenue is taxed first."
+          },
+          {
+           "doc": "N320",
+           "ref": "Article 9, Clause 1, Point b",
+           "text": "Sufficient invoices and documents."
           }
+         ],
+         "example": "Closing accrual 900; 650 invoiced by 31 March; opening disallowed 180. Closing disallowed 250, adjustment +70.",
+         "links": [
+          "f-kt-7",
+          "r-b12-6"
          ]
         },
         {
          "id": "r-b4-16",
          "sign": "+",
-         "title": "Foreign exchange losses on revaluing cash and receivables",
-         "title_vi": "Lỗ tỷ giá đánh giá lại tiền, phải thu",
+         "title": "Unrealised exchange losses on cash and receivables",
+         "title_vi": "Lỗ tỷ giá chưa thực hiện của tiền, phải thu",
          "form": "B4",
-         "note": "Separate the year-end revaluation of accounts 111, 112 and 131 from account 635. Do not disallow the portion on accounts 331 and 341.",
-         "links": [
-          "f-kt-16",
-          "f-fx"
-         ],
          "law": [
           {
            "doc": "N320",
            "ref": "Article 10, Clause 16",
-           "text": "Only losses on cash and receivables are disallowed; losses on payables remain deductible."
+           "text": "Losses from revaluing cash, deposits, cash in transit and receivables. Losses on payables are deductible."
           }
+         ],
+         "note": "Separate the year-end revaluation of accounts 111, 112 and 131 from account 635. Do not disallow the portion on accounts 331 and 341.",
+         "links": [
+          "f-kt-16",
+          "f-fx",
+          "f-fx-2a"
+         ]
+        },
+        {
+         "id": "r-b4-5rr",
+         "sign": "+",
+         "title": "Professional risk provision of valuation and audit firms",
+         "title_vi": "Dự phòng rủi ro nghề nghiệp",
+         "form": "B4",
+         "law": [
+          {
+           "doc": "N320",
+           "ref": "Article 10, Clause 5",
+           "text": "Includes professional risk provisions of valuation and independent audit firms, under their own rules."
+          }
+         ]
+        },
+        {
+         "id": "r-b4-bds",
+         "sign": "+",
+         "title": "Real estate selling costs before handover",
+         "title_vi": "Chi phí bán hàng bất động sản trước khi bàn giao",
+         "form": "B4",
+         "law": [
+          {
+           "doc": "N320",
+           "ref": "Article 17, Clause 1, Point c4",
+           "text": "Where 1% is paid on progress collections, advertising, marketing, promotion and brokerage costs are deductible in the first year of handover."
+          }
+         ],
+         "example": "Brokerage 900 in 2026, first handover in 2027: B4 = 900 in 2026, B12 = 900 in 2027.",
+         "links": [
+          "r-d-1"
          ]
         }
        ]
@@ -573,25 +1574,30 @@
         {
          "id": "r-b4-30",
          "sign": "+",
-         "title": "Interest above 30% of EBITDA",
-         "title_vi": "Lãi vay vượt 30% EBITDA",
+         "title": "Net interest above 30% of EBITDA",
+         "title_vi": "Lãi vay thuần vượt 30% EBITDA",
          "form": "B4",
-         "note": "Track the excess by year of origin so it can be used in B11 over the next 5 years.",
-         "links": [
-          "f-lk-30",
-          "f-kt-4c"
-         ],
          "law": [
           {
            "doc": "N255",
            "ref": "Article 16, Clause 3, Point a",
-           "text": "Net interest expense above 30%."
+           "text": "Net interest is deductible up to 30% of net operating profit + net interest + depreciation."
           },
           {
-           "doc": "N320",
-           "ref": "Article 10, Clause 4, Point c",
-           "text": "Refers to the rules on related-party transactions."
+           "doc": "N255",
+           "ref": "Article 16, Clause 3, Point b",
+           "text": "The excess carries forward for 5 consecutive years."
+          },
+          {
+           "doc": "N255",
+           "ref": "Article 16, Clause 3, Point c",
+           "text": "Listed lenders, insurers and programmes are excluded."
           }
+         ],
+         "example": "Operating profit 6, interest expense 10, interest income 1, depreciation 1: EBITDA = 6 + 9 + 1 = 16; cap 4.8; excess 9 − 4.8 = 4.2 (VND billion).",
+         "links": [
+          "f-lk-30",
+          "f-kt-4c"
          ]
         },
         {
@@ -600,51 +1606,104 @@
          "title": "Interest on uncontributed charter capital",
          "title_vi": "Lãi vay ứng với vốn điều lệ góp thiếu",
          "form": "B4",
-         "note": "Compare the contribution schedule in the charter with account 4111.",
-         "links": [
-          "f-kt-9"
-         ],
          "law": [
           {
            "doc": "N320",
            "ref": "Article 10, Clause 9",
            "text": "Calculated by ratio or by the period of shortfall."
           }
+         ],
+         "example": "Shortfall 10, loans 40, interest 3.2: B4 = 3.2 × 10 ÷ 40 = 0.8.",
+         "links": [
+          "f-kt-9"
          ]
         },
         {
          "id": "r-b4-10",
          "sign": "+",
-         "title": "Excess interest to individuals and non-bank lenders",
-         "title_vi": "Lãi vay cá nhân, tổ chức ngoài ngân hàng quá mức",
+         "title": "Interest to non-credit institutions above the limit",
+         "title_vi": "Lãi vay ngoài tổ chức tín dụng vượt mức",
          "form": "B4",
-         "note": "Compare each contract's interest rate with the Civil Code limit.",
-         "links": [
-          "f-kt-10"
-         ],
          "law": [
           {
            "doc": "N320",
            "ref": "Article 10, Clause 10",
            "text": "The portion above the level under the Civil Code."
           }
+         ],
+         "note": "Compare each contract's interest rate with the Civil Code limit.",
+         "links": [
+          "f-kt-10"
+         ]
+        },
+        {
+         "id": "r-b4-9v",
+         "sign": "+",
+         "title": "Interest that must be capitalised",
+         "title_vi": "Lãi vay phải vốn hóa vào giá trị đầu tư",
+         "form": "B4",
+         "law": [
+          {
+           "doc": "N320",
+           "ref": "Article 10, Clause 18, Point b",
+           "text": "Interest during the investment phase goes into the investment value, after offset with deposit interest."
+          },
+          {
+           "doc": "L67",
+           "ref": "Article 9, Clause 2, Point i",
+           "text": "Interest already included in the investment value."
+          }
          ]
         },
         {
          "id": "r-b4-lk",
          "sign": "+",
-         "title": "Non-qualifying intra-group service fees",
+         "title": "Intra-group service fees that fail the benefit test",
          "title_vi": "Phí dịch vụ nội bộ không đủ điều kiện",
          "form": "B4",
-         "links": [
-          "f-lk-1",
-          "f-lk-2"
-         ],
          "law": [
           {
            "doc": "N255",
-           "ref": "Article 16, Clauses 1, 2",
-           "text": "Not at arm's length, shareholder activities, duplicated services, or benefits not demonstrated."
+           "ref": "Article 16, Clause 2, Point a",
+           "text": "Commercial value, direct benefit, arm's length price, consistent allocation, documents."
+          },
+          {
+           "doc": "N255",
+           "ref": "Article 16, Clause 2, Point b",
+           "text": "Shareholder activities, duplicated services, incidental benefits and mark-ups without value are not deductible."
+          }
+         ],
+         "links": [
+          "f-lk-1",
+          "f-lk-2",
+          "v-nt"
+         ]
+        },
+        {
+         "id": "r-b4-lk1",
+         "sign": "+",
+         "title": "Payments to related parties without substance",
+         "title_vi": "Chi cho bên liên kết không có thực chất",
+         "form": "B4",
+         "law": [
+          {
+           "doc": "N255",
+           "ref": "Article 16, Clause 1",
+           "text": "No relevant activity, scale not commensurate with the value, or resident where no CIT is imposed and no value is generated."
+          }
+         ]
+        },
+        {
+         "id": "r-b4-4a",
+         "sign": "+",
+         "title": "Head office expense allocated to a PE above the formula",
+         "title_vi": "Chi phí quản lý công ty nước ngoài phân bổ vượt mức",
+         "form": "B4",
+         "law": [
+          {
+           "doc": "N320",
+           "ref": "Article 10, Clause 4, Point a",
+           "text": "Cap = PE revenue ÷ total company revenue × total head office management expense."
           }
          ]
         }
@@ -658,95 +1717,131 @@
         {
          "id": "r-b4-12",
          "sign": "+",
-         "title": "VAT, CIT, PIT and FCT borne on behalf of others",
-         "title_vi": "Thuế GTGT, TNDN, TNCN, nhà thầu gánh thay",
+         "title": "VAT recorded as an expense",
+         "title_vi": "Thuế GTGT ghi vào chi phí",
          "form": "B4",
-         "note": "Look for FCT and PIT in accounts 642 and 811, then re-read the tax clause of each contract.",
-         "links": [
-          "f-kt-12",
-          "f-pp-nt"
-         ],
          "law": [
           {
            "doc": "N320",
            "ref": "Article 10, Clause 12",
-           "text": "With the exceptions for net contracts."
+           "text": "Input VAT credited or refunded, and input VAT of cars up to 9 seats above the cap."
+          },
+          {
+           "doc": "N181",
+           "ref": "Article 23, Clause 16",
+           "text": "Non-creditable VAT goes to CIT cost or asset cost, except where the non-cash payment condition failed."
+          }
+         ],
+         "note": "Look for FCT and PIT in accounts 642 and 811, then re-read the tax clause of each contract.",
+         "links": [
+          "f-kt-12",
+          "f-pp-nt",
+          "v-vao-kd"
+         ]
+        },
+        {
+         "id": "r-b4-12c",
+         "sign": "+",
+         "title": "CIT and foreign contractor tax borne",
+         "title_vi": "Thuế TNDN, thuế nhà thầu gánh thay",
+         "form": "B4",
+         "law": [
+          {
+           "doc": "N320",
+           "ref": "Article 10, Clause 12",
+           "text": "CIT is not deductible, except foreign contractor CIT paid on behalf where the contract price is net of tax."
           }
          ]
         },
         {
          "id": "r-b4-3",
          "sign": "+",
-         "title": "Paid from the S&T Fund or other sources",
-         "title_vi": "Đã chi bằng Quỹ KH&CN, nguồn khác",
+         "title": "Paid from the S&T Fund, provisions or other sources",
+         "title_vi": "Đã có nguồn khác chi trả",
          "form": "B4",
-         "note": "Spending from the fund must not go through expenses again.",
-         "links": [
-          "f-kt-3"
-         ],
          "law": [
           {
            "doc": "N320",
            "ref": "Article 10, Clause 3",
            "text": "Expenses already covered by other funding."
           }
+         ],
+         "note": "Spending from the fund must not go through expenses again.",
+         "links": [
+          "f-kt-3"
          ]
         },
         {
          "id": "r-b4-19",
          "sign": "+",
-         "title": "Share issuance and buyback costs",
-         "title_vi": "Chi phí phát hành, mua lại cổ phiếu",
+         "title": "Cost of issuing or buying back shares, dividends",
+         "title_vi": "Chi phí phát hành, mua lại cổ phiếu, cổ tức",
          "form": "B4",
-         "note": "Usually charged to equity. Adjust only if they went through expenses.",
-         "links": [
-          "f-kt-19"
-         ],
          "law": [
           {
            "doc": "N320",
            "ref": "Article 10, Clause 19",
            "text": "Expenses relating to changes in owners' equity."
           }
+         ],
+         "note": "Usually charged to equity. Adjust only if they went through expenses.",
+         "links": [
+          "f-kt-19"
          ]
         },
         {
-         "id": "r-b4-22",
+         "id": "r-b4-11",
          "sign": "+",
-         "title": "Not matched with revenue",
-         "title_vi": "Không tương ứng doanh thu",
+         "title": "Petroleum cost recovery above the limit",
+         "title_vi": "Chi phí dầu khí thu hồi vượt tỷ lệ",
          "form": "B4",
-         "note": "First check whether one of the nine exceptions in Article 9, Clause 2, Point i applies.",
-         "links": [
-          "f-kt-22",
-          "f-dt2-i"
-         ],
          "law": [
           {
            "doc": "N320",
-           "ref": "Article 10, Clause 22",
-           "text": "Except the items in Article 9, Clause 2, Point i."
+           "ref": "Article 10, Clause 11",
+           "text": "Above the rate in the petroleum contract; 35% if the contract is silent."
           }
          ]
         },
         {
-         "id": "r-b4-ng",
+         "id": "r-b4-4b",
          "sign": "+",
-         "title": "Petroleum, minerals, banking, BOT, casinos, foreign head office",
-         "title_vi": "Dầu khí, khoáng sản, ngân hàng, BOT, casino, chi nhánh nước ngoài",
+         "title": "Management fees of casinos and prize-winning games above 4%",
+         "title_vi": "Phí quản lý casino, trò chơi có thưởng vượt 4%",
          "form": "B4",
-         "links": [
-          "f-kt-4a",
-          "f-kt-4b",
-          "f-kt-11",
-          "f-kt-20",
-          "f-kt-21"
-         ],
          "law": [
           {
            "doc": "N320",
-           "ref": "Article 10, Clause 4, Points a, b; Clauses 11, 20, 21",
-           "text": "Specific caps for each sector."
+           "ref": "Article 10, Clause 4, Point b",
+           "text": "Portion above 4% of revenue of this activity."
+          }
+         ]
+        },
+        {
+         "id": "r-b4-20",
+         "sign": "+",
+         "title": "Mineral mining rights fees above the annual amount",
+         "title_vi": "Tiền cấp quyền khai thác khoáng sản vượt mức",
+         "form": "B4",
+         "law": [
+          {
+           "doc": "N320",
+           "ref": "Article 10, Clause 20",
+           "text": "Above the annual amount payable. Extra payment after settlement is deductible when paid."
+          }
+         ]
+        },
+        {
+         "id": "r-b4-21",
+         "sign": "+",
+         "title": "Banking, insurance, securities, lottery, BT, BOT, BTO",
+         "title_vi": "Ngân hàng, bảo hiểm, chứng khoán, BT, BOT, BTO",
+         "form": "B4",
+         "law": [
+          {
+           "doc": "N320",
+           "ref": "Article 10, Clause 21",
+           "text": "Expenses not in line with or above sector levels. BT, BOT and BTO may allocate interest by revenue; interest above the allocation carries forward."
           }
          ]
         }
@@ -771,6 +1866,28 @@
        "ref": "Article 3, Clause 3, Point q",
        "text": "Foreign income is measured before tax."
       }
+     ],
+     "children": [
+      {
+       "id": "r-b5-1",
+       "sign": "+",
+       "title": "Foreign income recorded net of foreign tax",
+       "title_vi": "Thu nhập nước ngoài ghi theo số thực nhận",
+       "form": "B5",
+       "law": [
+        {
+         "doc": "N320",
+         "ref": "Article 3, Clause 3, Point q",
+         "text": "Foreign-sourced income is measured before foreign corporate income tax."
+        },
+        {
+         "doc": "N320",
+         "ref": "Article 12, Clause 2",
+         "text": "Credit limited to tax under Vietnamese law; no offset of overseas project results with domestic income."
+        }
+       ],
+       "example": "Income 100, foreign tax 10, received 90: B5 = 10, C16 = min(10, 100 × 20%) = 10."
+      }
      ]
     },
     {
@@ -794,6 +1911,47 @@
        "ref": "Article 14, Clause 4; Article 15, Clause 4",
        "text": "The adjusted result is the basis for tax but must not reduce the tax obligation."
       }
+     ],
+     "children": [
+      {
+       "id": "r-b6-1",
+       "sign": "+",
+       "title": "Profit below the arm's length range",
+       "title_vi": "Lợi nhuận dưới khoảng giao dịch độc lập",
+       "form": "B6",
+       "law": [
+        {
+         "doc": "N255",
+         "ref": "Article 3, Clause 1",
+         "text": "Taxpayers must remove the effect of the relationship on tax payable."
+        },
+        {
+         "doc": "N255",
+         "ref": "Article 8, Clause 2",
+         "text": "Outside the standard range, 35th to 75th percentile: adjust to a value in that range without reducing tax. If the tax authority adjusts, it uses the median."
+        },
+        {
+         "doc": "N255",
+         "ref": "Article 14, Clause 4; Article 15, Clause 4",
+         "text": "Adjustment to a value in the arm's length range."
+        }
+       ],
+       "example": "Total cost 221,000, operating profit −1,000, margin −0.45%. Median 0.53%: target 1,171.3, adjustment 2,171.3 (million)."
+      },
+      {
+       "id": "r-b6-2",
+       "sign": "+",
+       "title": "Interest-free or non-market loans within a group",
+       "title_vi": "Cho vay, mượn tiền bên liên kết không lãi",
+       "form": "B6",
+       "law": [
+        {
+         "doc": "N255",
+         "ref": "Article 3, Clause 1",
+         "text": "Transactions with related parties must follow the arm's length principle."
+        }
+       ]
+      }
      ]
     },
     {
@@ -813,105 +1971,262 @@
       {
        "id": "r-b7-1",
        "sign": "+",
-       "title": "Revaluation of contributed assets",
-       "title_vi": "Đánh giá lại tài sản góp vốn",
+       "title": "Revaluation gain on contributed or restructured assets",
+       "title_vi": "Đánh giá lại tài sản để góp vốn, tái cơ cấu",
        "form": "B7",
-       "links": [
-        "f-tnk-o"
-       ],
        "law": [
         {
          "doc": "N320",
          "ref": "Article 3, Clause 3, Point o",
          "text": "Recognised at once, or over up to 10 years for eligible land use rights."
         }
+       ],
+       "links": [
+        "f-tnk-o"
        ]
       },
       {
        "id": "r-b7-2",
        "sign": "+",
-       "title": "Unidentified payables, expired accruals, omitted income",
-       "title_vi": "Nợ vô chủ, trích trước quá hạn, thu nhập bỏ sót",
+       "title": "Payables with no creditor, omitted income, recovered debts",
+       "title_vi": "Nợ không xác định chủ, thu nhập bỏ sót, nợ đòi được",
        "form": "B7",
-       "links": [
-        "f-tnk-i"
-       ],
        "law": [
         {
          "doc": "N320",
-         "ref": "Article 3, Clause 3, Points i, k",
-         "text": "Must be included in other income."
+         "ref": "Article 3, Clause 3, Point k",
+         "text": "Recovered bad debts; payables whose creditor cannot be identified; prior-year income omitted."
+        }
+       ],
+       "links": [
+        "f-tnk-i"
+       ]
+      },
+      {
+       "id": "r-b7-tt",
+       "sign": "+",
+       "title": "Accruals expired but still on the balance sheet",
+       "title_vi": "Trích trước hết hạn chưa hoàn nhập",
+       "form": "B7",
+       "law": [
+        {
+         "doc": "N320",
+         "ref": "Article 3, Clause 3, Point i",
+         "text": "Accruals not used or not fully used where the enterprise did not reduce expenses."
+        },
+        {
+         "doc": "N320",
+         "ref": "Article 10, Clause 7",
+         "text": "Accruals unspent at the end of the term or cycle."
         }
        ]
       },
       {
        "id": "r-b7-3",
        "sign": "+",
-       "title": "Prior-year excluded foreign exchange gains now realised",
+       "title": "Excluded exchange gains of prior year now realised",
        "title_vi": "Lãi tỷ giá năm trước đã loại nay thực hiện",
        "form": "B7",
-       "note": "The counterpart of last year's B12. Without tracking, this gain is missed.",
-       "links": [
-        "f-tnk-h",
-        "f-fx"
-       ],
        "law": [
         {
          "doc": "N320",
          "ref": "Article 3, Clause 3, Point h2",
          "text": "The taxable difference is the rate at the transaction date against the rate on initial recognition."
         }
+       ],
+       "note": "The counterpart of last year's B12. Without tracking, this gain is missed.",
+       "links": [
+        "f-tnk-h",
+        "f-fx",
+        "f-fx-3"
        ]
       },
       {
        "id": "r-b7-4",
        "sign": "+",
-       "title": "Prior-year salary reserve not fully used",
-       "title_vi": "Dự phòng lương năm trước chưa dùng hết",
+       "title": "Prior-year salary reserve not used in 6 months",
+       "title_vi": "Dự phòng lương năm trước chưa dùng hết sau 6 tháng",
        "form": "B7",
-       "links": [
-        "f-kt-8c"
-       ],
        "law": [
         {
          "doc": "N320",
          "ref": "Article 10, Clause 8, Point c",
-         "text": "If not fully used within 6 months after the period ends, reduce the following year's expenses."
+         "text": "If not fully used within 6 months after the period ends, reduce expense."
         }
+       ],
+       "links": [
+        "f-kt-8c"
        ]
       },
       {
        "id": "r-b7-5",
        "sign": "+",
-       "title": "Cash payment of prior-period expenses",
-       "title_vi": "Trả bằng tiền mặt cho chi phí kỳ trước",
+       "title": "Prior-period purchases now paid in cash",
+       "title_vi": "Chi phí kỳ trước nay trả bằng tiền mặt",
        "form": "B7",
-       "links": [
-        "f-dk-c3"
-       ],
        "law": [
         {
          "doc": "N320",
          "ref": "Article 9, Clause 1, Point c3",
-         "text": "Reduce expenses in the period of the cash payment."
+         "text": "Reduce deductible expense in the period of the cash payment."
         }
+       ],
+       "links": [
+        "f-dk-c3"
        ]
       },
       {
        "id": "r-b7-6",
        "sign": "+",
-       "title": "S&T Fund fixed assets transferred to business use",
-       "title_vi": "TSCĐ hình thành từ Quỹ KH&CN chuyển sang kinh doanh",
+       "title": "S&T Fund assets moved to business use",
+       "title_vi": "TSCĐ từ Quỹ KH&CN chuyển sang kinh doanh",
        "form": "B7",
-       "links": [
-        "f-tnk-ts"
-       ],
        "law": [
         {
          "doc": "T20",
          "ref": "Article 9, Clause 1",
          "text": "The net book value is included in other income."
         }
+       ],
+       "links": [
+        "f-tnk-ts"
+       ]
+      },
+      {
+       "id": "r-b7-qt",
+       "sign": "+",
+       "title": "Gifts, support and discounts received, not in income",
+       "title_vi": "Quà tặng, hỗ trợ, chiết khấu nhận được chưa ghi thu nhập",
+       "form": "B7",
+       "law": [
+        {
+         "doc": "N320",
+         "ref": "Article 3, Clause 3, Point m",
+         "text": "Cash, goods and free services received; marketing support, payment discounts and promotional rewards."
+        }
+       ]
+      },
+      {
+       "id": "r-b7-thue",
+       "sign": "+",
+       "title": "Import and export duty refunds of prior years",
+       "title_vi": "Hoàn thuế xuất nhập khẩu của năm trước",
+       "form": "B7",
+       "law": [
+        {
+         "doc": "N320",
+         "ref": "Article 3, Clause 3, Point s",
+         "text": "For the same year reduce expense; for prior years, other income."
+        }
+       ],
+       "note": "Working files sometimes adjust a book receivable for duty refunds until the refund is confirmed, then reverse it. Keep the customs decision as the trigger."
+      },
+      {
+       "id": "r-b7-bt",
+       "sign": "+",
+       "title": "Compensation received after the loss was deducted",
+       "title_vi": "Bồi thường nhận ở kỳ sau",
+       "form": "B7",
+       "law": [
+        {
+         "doc": "N320",
+         "ref": "Article 9, Clause 2, Point g",
+         "text": "Compensation received in a different period and not yet offset is other income of the period of receipt."
+        }
+       ]
+      },
+      {
+       "id": "r-b7-von",
+       "sign": "+",
+       "title": "Capital premium paid out to existing members",
+       "title_vi": "Thặng dư góp vốn chia cho thành viên cũ",
+       "form": "B7",
+       "law": [
+        {
+         "doc": "N320",
+         "ref": "Article 3, Clause 3, Point u",
+         "text": "Not taxable if kept as business capital. Income of the existing members if distributed."
+        }
+       ]
+      },
+      {
+       "id": "r-b7-cn",
+       "sign": "+",
+       "title": "Transfers of capital, securities, projects not fully recorded",
+       "title_vi": "Chuyển nhượng vốn, chứng khoán, dự án ghi thiếu",
+       "form": "B7",
+       "law": [
+        {
+         "doc": "N320",
+         "ref": "Article 3, Clause 3, Points a, b, c",
+         "text": "Transfers of capital, securities, real estate, projects and participation rights are other income."
+        }
+       ],
+       "links": [
+        "f-von",
+        "f-ck"
+       ]
+      },
+      {
+       "id": "r-b7-dd",
+       "sign": "+",
+       "title": "Relocation support",
+       "title_vi": "Hỗ trợ di dời cơ sở sản xuất",
+       "form": "B7",
+       "law": [
+        {
+         "doc": "N320",
+         "ref": "Article 3, Clause 3, Point n",
+         "text": "Money and benefits for handing over the former site, less relocation cost and net book value."
+        }
+       ]
+      },
+      {
+       "id": "r-b7-pl",
+       "sign": "+",
+       "title": "Scrap and by-product sales not recorded",
+       "title_vi": "Bán phế liệu, phế phẩm chưa ghi nhận",
+       "form": "B7",
+       "law": [
+        {
+         "doc": "N320",
+         "ref": "Article 3, Clause 3, Point r",
+         "text": "Scrap of incentivised products keeps the incentive; otherwise it is other income."
+        }
+       ]
+      },
+      {
+       "id": "r-b7-xd",
+       "sign": "+",
+       "title": "Cost of revenue removed in B12",
+       "title_vi": "Chi phí của doanh thu đã loại ở B12",
+       "form": "B7",
+       "law": [
+        {
+         "doc": "N320",
+         "ref": "Article 10, Clause 22",
+         "text": "Expenses must match taxable revenue."
+        }
+       ],
+       "links": [
+        "r-b12-8"
+       ]
+      },
+      {
+       "id": "r-b7-ln",
+       "sign": "+",
+       "title": "Profit shared before CIT",
+       "title_vi": "Lợi nhuận được chia trước thuế TNDN",
+       "form": "B7",
+       "law": [
+        {
+         "doc": "N320",
+         "ref": "Article 3, Clause 3, Point t",
+         "text": "Income distributed from capital contribution before CIT is taxable."
+        }
+       ],
+       "links": [
+        "r-c2-1"
        ]
       }
      ]
@@ -943,6 +2258,43 @@
        "ref": "Article 8, Clauses 2, 3",
        "text": "Revenue taxed in an earlier period under tax timing rules and now recognised by accounting."
       }
+     ],
+     "children": [
+      {
+       "id": "r-b9-1",
+       "sign": "−",
+       "title": "Revenue taxed last year, booked this year",
+       "title_vi": "Doanh thu đã tính thuế năm trước, năm nay mới ghi sổ",
+       "form": "B9",
+       "law": [
+        {
+         "doc": "N320",
+         "ref": "Article 8, Clause 2",
+         "text": "Taxable revenue belongs to the period of transfer or completion."
+        }
+       ],
+       "links": [
+        "r-b3-1"
+       ]
+      },
+      {
+       "id": "r-b9-2",
+       "sign": "−",
+       "title": "Discounts and returns taxed in a different year",
+       "title_vi": "Chiết khấu, hàng trả lại lệch năm",
+       "form": "B9",
+       "law": [
+        {
+         "doc": "N320",
+         "ref": "Article 8, Clause 1",
+         "text": "Revenue is what the enterprise is entitled to."
+        }
+       ],
+       "links": [
+        "r-b2-gg",
+        "r-b3-2"
+       ]
+      }
      ]
     },
     {
@@ -966,6 +2318,37 @@
        "ref": "Article 10, Clause 7, Point b",
        "text": "Expenses matching recognised revenue may be accrued."
       }
+     ],
+     "children": [
+      {
+       "id": "r-b10-1",
+       "sign": "−",
+       "title": "Cost of revenue increased in B2",
+       "title_vi": "Giá vốn của doanh thu điều chỉnh tăng",
+       "form": "B10",
+       "law": [
+        {
+         "doc": "L67",
+         "ref": "Article 9",
+         "text": "Expenses must match taxable revenue."
+        }
+       ],
+       "example": "B2 = 500, cost still in 157 = 350: B10 = 350, net effect +150."
+      },
+      {
+       "id": "r-b10-2",
+       "sign": "−",
+       "title": "Accrued cost for revenue taxed in advance",
+       "title_vi": "Trích trước chi phí của doanh thu tính thuế trước",
+       "form": "B10",
+       "law": [
+        {
+         "doc": "N320",
+         "ref": "Article 10, Clause 7, Point b",
+         "text": "Matching costs may be accrued, then trued up when the contract ends."
+        }
+       ]
+      }
      ]
     },
     {
@@ -984,6 +2367,23 @@
        "ref": "Article 16, Clause 3, Point b",
        "text": "Usable when the current period has unused 30% cap, within 5 consecutive years."
       }
+     ],
+     "children": [
+      {
+       "id": "r-b11-1",
+       "sign": "−",
+       "title": "Interest above the cap brought forward",
+       "title_vi": "Lãi vay vượt trần kỳ trước chuyển sang",
+       "form": "B11",
+       "law": [
+        {
+         "doc": "N255",
+         "ref": "Article 16, Clause 3, Point b",
+         "text": "Up to 5 consecutive years, when interest of the later year is below the cap."
+        }
+       ],
+       "example": "Cap 6, net interest 4.5, brought forward 2: B11 = 1.5, carry 0.5."
+      }
      ]
     },
     {
@@ -996,90 +2396,205 @@
       {
        "id": "r-b12a",
        "sign": "−",
-       "title": "B12a. Additional R&D deduction",
-       "title_vi": "B12a. Chi R&D được trừ bổ sung",
-       "form": "B12a, included in B12",
-       "links": [
-        "f-dk-rd"
-       ],
+       "title": "Additional R&D deduction",
+       "title_vi": "Chi R&D được trừ bổ sung",
+       "form": "B12",
        "law": [
         {
          "doc": "N320",
          "ref": "Article 9, Clause 1, Points a1, a2",
          "text": "Total capped at 200% of actual expenses, and it must not put the enterprise in a loss position."
         }
+       ],
+       "example": "R&D 100, additional 100: B12a = 100, tax saving 20.",
+       "links": [
+        "f-dk-rd"
        ]
       },
       {
        "id": "r-b12-1",
        "sign": "−",
-       "title": "Foreign exchange gains on revaluing cash and receivables",
-       "title_vi": "Lãi tỷ giá đánh giá lại tiền, phải thu",
+       "title": "Unrealised exchange gains on cash and receivables",
+       "title_vi": "Lãi tỷ giá chưa thực hiện của tiền, phải thu",
        "form": "B12",
-       "links": [
-        "f-tnk-h",
-        "f-fx"
-       ],
        "law": [
         {
          "doc": "N320",
          "ref": "Article 3, Clause 3, Point h3",
          "text": "Not included in taxable income."
         }
+       ],
+       "links": [
+        "f-tnk-h",
+        "f-fx",
+        "f-fx-2a"
        ]
       },
       {
        "id": "r-b12-2",
        "sign": "−",
-       "title": "Reversal of disallowed provisions and accruals",
-       "title_vi": "Hoàn nhập dự phòng, trích trước đã bị loại",
+       "title": "Release of provisions disallowed before",
+       "title_vi": "Hoàn nhập dự phòng đã loại",
        "form": "B12",
-       "note": "This treatment follows from avoiding double taxation; the Decree has no express wording on it. Keep last year's return to prove the amount was disallowed.",
-       "links": [
-        "f-kt-5",
-        "f-kt-7",
-        "f-dp-ss"
-       ],
        "law": [
         {
          "doc": "N320",
          "ref": "Article 10, Clauses 5, 7",
          "text": "Not deducted last year, so this year's reversal is not taxed again; expenses that are now fully documented are deductible."
         }
+       ],
+       "links": [
+        "f-kt-5",
+        "f-kt-7",
+        "f-dp-ss"
+       ]
+      },
+      {
+       "id": "r-b12-6",
+       "sign": "−",
+       "title": "Accruals disallowed last year, invoiced or paid this year",
+       "title_vi": "Trích trước đã loại, năm nay có hóa đơn",
+       "form": "B12",
+       "law": [
+        {
+         "doc": "N320",
+         "ref": "Article 9, Clause 1",
+         "text": "The general conditions are now met."
+        },
+        {
+         "doc": "N320",
+         "ref": "Article 10, Clause 7",
+         "text": "Accruals."
+        }
+       ],
+       "note": "The Decree has no explicit wording on the reversal. It follows from avoiding a double add-back."
+      },
+      {
+       "id": "r-b12-5",
+       "sign": "−",
+       "title": "Salaries disallowed last year, paid this year",
+       "title_vi": "Lương năm trước đã loại, năm nay đã chi",
+       "form": "B12",
+       "law": [
+        {
+         "doc": "N320",
+         "ref": "Article 10, Clause 8, Points a, c",
+         "text": "The bar is non-payment; it ends when the salary is paid."
+        }
+       ],
+       "links": [
+        "r-b4-8a"
        ]
       },
       {
        "id": "r-b12-3",
        "sign": "−",
-       "title": "Prior-year disallowed foreign exchange losses now realised",
+       "title": "Excluded exchange losses of prior year now realised",
        "title_vi": "Lỗ tỷ giá năm trước đã loại nay thực hiện",
        "form": "B12",
-       "links": [
-        "f-kt-16",
-        "f-fx"
-       ],
        "law": [
         {
          "doc": "N320",
          "ref": "Article 10, Clause 16, Point b",
          "text": "The deductible difference is the rate at the transaction date against the rate on initial recognition."
         }
+       ],
+       "links": [
+        "f-kt-16",
+        "f-fx",
+        "f-fx-3"
+       ]
+      },
+      {
+       "id": "r-b12-7",
+       "sign": "−",
+       "title": "Depreciation: tax charge above the book charge",
+       "title_vi": "Khấu hao thuế lớn hơn khấu hao kế toán",
+       "form": "B12",
+       "law": [
+        {
+         "doc": "N320",
+         "ref": "Article 10, Clause 6",
+         "text": "Depreciation follows Ministry of Finance rules."
+        },
+        {
+         "doc": "V12",
+         "ref": "Article 9, Clause 1",
+         "text": "Fully depreciated assets still in use are not depreciated further."
+        }
+       ],
+       "links": [
+        "r-b4-6"
+       ]
+      },
+      {
+       "id": "r-b12-8",
+       "sign": "−",
+       "title": "Revenue booked before it is taxable",
+       "title_vi": "Doanh thu kế toán ghi trước thời điểm tính thuế",
+       "form": "B12",
+       "law": [
+        {
+         "doc": "T20",
+         "ref": "Article 5, Clause 1",
+         "text": "Construction: on acceptance. Utilities and other cases have their own dates."
+        }
+       ],
+       "example": "Accrued progress revenue 800, cost 600: B12 = 800, B7 = 600, net −200.",
+       "links": [
+        "r-b7-xd"
+       ]
+      },
+      {
+       "id": "r-b12-11",
+       "sign": "−",
+       "title": "Restoration cost incurred, provision disallowed earlier",
+       "title_vi": "Chi phí hoàn trả mặt bằng thực tế phát sinh",
+       "form": "B12",
+       "law": [
+        {
+         "doc": "N320",
+         "ref": "Article 9, Clause 2, Point i5",
+         "text": "Deductible under the contract before ceasing operations of the enterprise, branch or place."
+        },
+        {
+         "doc": "T20",
+         "ref": "Article 3, Clause 9",
+         "text": "Handover minutes of the site before and after are added to the file."
+        }
+       ],
+       "links": [
+        "r-b4-hn"
        ]
       },
       {
        "id": "r-b12-4",
        "sign": "−",
-       "title": "Expenses deductible for tax but not recorded in accounting",
-       "title_vi": "Chi phí thuế cho trừ mà kế toán chưa ghi",
+       "title": "Deductible for tax but not recorded in accounting",
+       "title_vi": "Thuế cho trừ mà kế toán chưa ghi",
        "form": "B12",
-       "links": [
-        "f-tnk-o"
-       ],
        "law": [
         {
          "doc": "N320",
          "ref": "Article 3, Clause 3, Point o3",
          "text": "For example, the recipient of contributed or transferred assets may depreciate them at the revalued amount."
+        }
+       ],
+       "links": [
+        "f-tnk-o"
+       ]
+      },
+      {
+       "id": "r-b12-bt",
+       "sign": "−",
+       "title": "Income in the books that was taxed earlier",
+       "title_vi": "Thu nhập đã tính thuế ở kỳ trước",
+       "form": "B12",
+       "law": [
+        {
+         "doc": "N320",
+         "ref": "Article 3, Clause 3, Points i, k",
+         "text": "Defines when these amounts are income."
         }
        ]
       }
@@ -1130,6 +2645,49 @@
        "ref": "Article 4; Article 7, Clause 1",
        "text": "Deducted in arriving at assessable income."
       }
+     ],
+     "children": [
+      {
+       "id": "r-c2-1",
+       "sign": "−",
+       "title": "Dividends and profit received after CIT",
+       "title_vi": "Cổ tức, lợi nhuận được chia sau thuế",
+       "form": "C2",
+       "law": [
+        {
+         "doc": "L67",
+         "ref": "Article 4, Clause 7",
+         "text": "Income distributed from capital contribution, shares, joint ventures and associations with domestic enterprises after CIT."
+        },
+        {
+         "doc": "N320",
+         "ref": "Article 23, Clause 1",
+         "text": "Exempt income is accounted for separately."
+        }
+       ]
+      },
+      {
+       "id": "r-c2-2",
+       "sign": "−",
+       "title": "Other exempt income",
+       "title_vi": "Thu nhập miễn thuế khác",
+       "form": "C2",
+       "law": [
+        {
+         "doc": "L67",
+         "ref": "Article 4",
+         "text": "Groups of exempt income."
+        },
+        {
+         "doc": "N320",
+         "ref": "Article 23, Clause 1",
+         "text": "If not accounted for separately, allocate by revenue or deductible expenses."
+        }
+       ],
+       "links": [
+        "f-mt"
+       ]
+      }
      ]
     },
     {
@@ -1156,6 +2714,47 @@
        "doc": "N320",
        "ref": "Article 6, Clause 3",
        "text": "C3b: real estate losses cannot be offset against incentivised income."
+      }
+     ],
+     "children": [
+      {
+       "id": "r-c3a",
+       "sign": "−",
+       "title": "Losses brought forward",
+       "title_vi": "Lỗ các năm trước chuyển sang",
+       "form": "C3a",
+       "law": [
+        {
+         "doc": "N320",
+         "ref": "Article 7, Clause 2",
+         "text": "In full and consecutively, up to 5 years from the year after the loss."
+        }
+       ],
+       "links": [
+        "f-lo-b"
+       ]
+      },
+      {
+       "id": "r-c3b",
+       "sign": "−",
+       "title": "Real estate and project transfer losses",
+       "title_vi": "Lỗ chuyển nhượng bất động sản, dự án",
+       "form": "C3b, D2",
+       "law": [
+        {
+         "doc": "N320",
+         "ref": "Article 6, Clause 3",
+         "text": "No offset against income enjoying incentives."
+        },
+        {
+         "doc": "N320",
+         "ref": "Article 7, Clause 3",
+         "text": "Mineral transfer losses stay with the same activity."
+        }
+       ],
+       "links": [
+        "f-lo-a"
+       ]
       }
      ]
     },
@@ -1193,6 +2792,27 @@
        "ref": "Article 17, Clause 1",
        "text": "Up to 20% of assessable income."
       }
+     ],
+     "children": [
+      {
+       "id": "r-c5-1",
+       "sign": "−",
+       "title": "S&T Fund appropriation",
+       "title_vi": "Trích Quỹ phát triển KH&CN",
+       "form": "C5, D4",
+       "law": [
+        {
+         "doc": "L67",
+         "ref": "Article 17, Clause 1",
+         "text": "Up to 20% of annual assessable income."
+        },
+        {
+         "doc": "L67",
+         "ref": "Article 17, Clause 2",
+         "text": "Less than 70% used within the time limit, or misused: repay CIT and interest."
+        }
+       ]
+      }
      ]
     },
     {
@@ -1211,6 +2831,27 @@
        "doc": "L67",
        "ref": "Article 10",
        "text": "20%, 15%, 17% or the specific rates for petroleum and rare resources."
+      }
+     ],
+     "children": [
+      {
+       "id": "r-c9-1",
+       "sign": "×",
+       "title": "Which tax rate: 20%, 17% or 15%",
+       "title_vi": "Chọn thuế suất 20%, 17% hay 15%",
+       "form": "C7, C8",
+       "law": [
+        {
+         "doc": "L67",
+         "ref": "Article 10",
+         "text": "20%; 15% if total annual revenue is up to VND 3 billion; 17% above 3 up to 50 billion."
+        },
+        {
+         "doc": "L67",
+         "ref": "Article 18, Clauses 3, 4",
+         "text": "Not for listed income types, nor for subsidiaries and related companies where the related enterprise does not qualify."
+        }
+       ]
       }
      ]
     },
@@ -1232,6 +2873,30 @@
        "doc": "L67",
        "ref": "Articles 13, 14, 15",
        "text": "Difference from preferential rates, tax exempted and tax reduced."
+      }
+     ],
+     "children": [
+      {
+       "id": "r-c10-1",
+       "sign": "−",
+       "title": "Incentives: rate, exemption, reduction",
+       "title_vi": "Ưu đãi thuế suất, miễn, giảm",
+       "form": "C10 to C13",
+       "law": [
+        {
+         "doc": "L67",
+         "ref": "Articles 13, 14, 15",
+         "text": "Preferential rates, exemption and reduction."
+        },
+        {
+         "doc": "N320",
+         "ref": "Article 23, Clause 1",
+         "text": "Incentivised income is accounted for separately."
+        }
+       ],
+       "links": [
+        "f-ud"
+       ]
       }
      ]
     },
@@ -1265,6 +2930,25 @@
        "ref": "Article 3",
        "text": "30% reduction of CIT payable for 2026 and 2027 when annual revenue is up to VND 10 billion, calculated after incentives."
       }
+     ],
+     "children": [
+      {
+       "id": "r-c15-1",
+       "sign": "−",
+       "title": "30% reduction for 2026 and 2027",
+       "title_vi": "Giảm 30% thuế năm 2026, 2027",
+       "form": "C15",
+       "law": [
+        {
+         "doc": "N398",
+         "ref": "Article 3, Clauses 1 to 4",
+         "text": "Annual revenue up to VND 10 billion, including financial and other income. Calculated after incentives. Pay the shortfall if revenue goes above the limit."
+        }
+       ],
+       "links": [
+        "f-g30"
+       ]
+      }
      ]
     },
     {
@@ -1281,6 +2965,30 @@
        "doc": "N320",
        "ref": "Article 12, Clause 2",
        "text": "Must not exceed the tax calculated under Vietnamese law."
+      }
+     ],
+     "children": [
+      {
+       "id": "r-c16-1",
+       "sign": "−",
+       "title": "Foreign tax credit and tax treaties",
+       "title_vi": "Thuế nước ngoài, Hiệp định",
+       "form": "C14, C16",
+       "law": [
+        {
+         "doc": "N320",
+         "ref": "Article 12, Clause 2",
+         "text": "Not above the tax calculated under Vietnamese law."
+        },
+        {
+         "doc": "N320",
+         "ref": "Article 12, Clause 2, Point c",
+         "text": "Top-up tax allocated to a Vietnamese parent under the global minimum tax rules is also creditable, within the same limit."
+        }
+       ],
+       "links": [
+        "r-b5-1"
+       ]
       }
      ]
     },
@@ -1323,6 +3031,29 @@
      "ref": "Article 19, Clause 2, Point b",
      "text": "D7: social housing is taxed at 10%."
     }
+   ],
+   "children": [
+    {
+     "id": "r-d-1",
+     "title": "Real estate transfers declared separately",
+     "title_vi": "Chuyển nhượng bất động sản kê khai riêng",
+     "form": "D1 to D8",
+     "law": [
+      {
+       "doc": "N320",
+       "ref": "Article 16",
+       "text": "Rules on income from real estate transfers."
+      },
+      {
+       "doc": "N320",
+       "ref": "Article 17, Clause 1, Point c",
+       "text": "Provisional 1% on progress payments collected."
+      }
+     ],
+     "links": [
+      "f-bds"
+     ]
+    }
    ]
   },
   {
@@ -1347,6 +3078,32 @@
        "ref": "Article 17, Clause 2",
        "text": "Less than 70% used, or misused: repay CIT and interest."
       }
+     ],
+     "children": [
+      {
+       "id": "r-e5-1",
+       "sign": "+",
+       "title": "S&T Fund not used or misused",
+       "title_vi": "Quỹ KH&CN không dùng hết, sai mục đích",
+       "form": "E5, E6",
+       "law": [
+        {
+         "doc": "L67",
+         "ref": "Article 17, Clause 1",
+         "text": "Up to 20% of annual assessable income."
+        },
+        {
+         "doc": "L67",
+         "ref": "Article 17, Clause 2",
+         "text": "Less than 70% used within the time limit, or misused: repay CIT and interest."
+        },
+        {
+         "doc": "N320",
+         "ref": "Article 22, Clause 2",
+         "text": "Unused part: interest at the 5-year or 10-year treasury bond rate, for 2 years."
+        }
+       ]
+      }
      ]
     },
     {
@@ -1369,6 +3126,26 @@
        "doc": "N320",
        "ref": "Article 17, Clause 1, Point c",
        "text": "G5: provisional 1% on real estate progress payments collected."
+      }
+     ],
+     "children": [
+      {
+       "id": "r-g-1",
+       "sign": "−",
+       "title": "Provisional CIT and the 80% test",
+       "title_vi": "Tạm nộp và kiểm tra 80%",
+       "form": "G1 to G5",
+       "law": [
+        {
+         "doc": "X252",
+         "ref": "Article 24",
+         "text": "Provisional payments of 4 quarters must reach at least 80% of CIT per finalisation. Late payment interest applies to the shortfall."
+        }
+       ],
+       "example": "Annual CIT 1,000, paid 700: shortfall 100. At 0.03% a day for 60 days: 1.8.",
+       "links": [
+        "f-nop-1"
+       ]
       }
      ]
     },

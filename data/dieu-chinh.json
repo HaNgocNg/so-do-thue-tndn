@@ -1,0 +1,2272 @@
+{
+ "r-b2-1": {
+  "m": "B2.1",
+  "box": "B2",
+  "rev": "B9",
+  "nat": "T",
+  "g": "r-b2",
+  "why": "Accounting waits for the invoice or for all revenue criteria. Tax looks at transfer of ownership or completion of the service.",
+  "calc": "Revenue of goods delivered or services completed by year end − revenue recorded. Put the related cost in B10.",
+  "gl": "511, 131, 157, 337, 3387",
+  "scan": "Take delivery notes and acceptance minutes from 15 days before to 15 days after year end. Match each to the 511 posting date and the e-invoice date. Review 157 (goods on consignment) at year end.",
+  "docs": "Contract, delivery note, acceptance minutes, e-invoice",
+  "as": [
+   "C",
+   "CO"
+  ],
+  "risk": "H",
+  "trap": "Raising revenue in B2 without the cost in B10 overstates tax. Reverse both next year in B9 and B3."
+ },
+ "r-b2-xk": {
+  "m": "B2.2",
+  "box": "B2",
+  "rev": "B9",
+  "nat": "T",
+  "g": "r-b2",
+  "why": "Accounting, VAT and CIT can use three different dates for one shipment.",
+  "calc": "Compare the Incoterms transfer date, customs clearance date and posting date for shipments in the last and first two weeks.",
+  "gl": "5111, 131",
+  "scan": "Filter 511 by export customers and foreign currency. Sort by bill of lading date, not by document date.",
+  "docs": "Sales contract with Incoterms, customs declaration, bill of lading",
+  "as": [
+   "CO"
+  ],
+  "risk": "H"
+ },
+ "r-b2-xd": {
+  "m": "B2.3",
+  "box": "B2",
+  "rev": "B9",
+  "nat": "T",
+  "g": "r-b2",
+  "why": "Contractors often invoice only when the owner pays.",
+  "calc": "Accepted volume to date − revenue taxed to date.",
+  "gl": "337, 511, 154, 131",
+  "scan": "Build one line per project: contract value, accepted volume, invoiced, recorded, 154 balance. A large 154 with accepted volume is the warning sign.",
+  "docs": "Acceptance minutes, payment certificates, contract",
+  "as": [
+   "C",
+   "CO"
+  ],
+  "risk": "H"
+ },
+ "r-b2-3": {
+  "m": "B2.4",
+  "box": "B2",
+  "rev": "B9",
+  "nat": "T",
+  "g": "r-b2",
+  "why": "Accounting spreads the prepayment over the lease term. For tax the lessor may choose to recognise it all in the year of receipt.",
+  "calc": "Prepayment received − rent recorded this year. Matching future costs go to B10.",
+  "gl": "3387, 511",
+  "scan": "List 3387 by contract: amount received, term, released this year.",
+  "docs": "Lease contract, receipt, memo on the option chosen",
+  "as": [
+   "CO",
+   "A"
+  ],
+  "risk": "M",
+  "trap": "Once taxed in full, remember B9 and B3 every following year of the term."
+ },
+ "r-b2-hl": {
+  "m": "B2.5",
+  "box": "B2",
+  "rev": "B9",
+  "nat": "T",
+  "g": "r-b2",
+  "why": "Accounting defers part of the price to 3387. The CIT rule taxes the sale when goods are delivered.",
+  "calc": "Closing deferred revenue on delivered sales − amount already taxed. Accrue the expected cost in B10 if supported.",
+  "gl": "3387, 511",
+  "scan": "Filter credits to 3387 that come from 511 or 131 rather than from cash received in advance.",
+  "docs": "Programme terms, points schedule, cost estimate",
+  "as": [
+   "CO",
+   "V"
+  ],
+  "risk": "M"
+ },
+ "r-b2-tl": {
+  "m": "B2.6",
+  "box": "B2",
+  "rev": "B9",
+  "nat": "T",
+  "g": "r-b2",
+  "why": "Accounting holds revenue until the return right ends.",
+  "calc": "Delivered sales with an open return right at year end. Cost in B10.",
+  "gl": "3387, 511, 157",
+  "scan": "Ask sales for contracts with return, trial or buy-back clauses. Compare with credit notes issued after year end.",
+  "docs": "Contract, return policy, credit notes",
+  "as": [
+   "CO"
+  ],
+  "risk": "M"
+ },
+ "r-b2-gg": {
+  "m": "B2.7",
+  "box": "B2",
+  "rev": "B9",
+  "nat": "T",
+  "g": "r-b2",
+  "why": "Accounting adjusts the reporting year if the event happens before the financial statements are issued. Tax offices often follow the date of the adjusting invoice.",
+  "calc": "Discounts and returns recorded in 521 without an adjusting invoice dated this year.",
+  "gl": "521, 5111, 335",
+  "scan": "List 521 and year-end debit entries on 511. Match each to an adjusting e-invoice and its date.",
+  "docs": "Discount policy, contract, adjusting invoice, list of original invoices",
+  "as": [
+   "CO",
+   "O"
+  ],
+  "risk": "M",
+  "trap": "There is no express rule, so agree one method, document it and apply it every year. The next-year entry is B9, with cost of returned goods in B3."
+ },
+ "r-b2-2": {
+  "m": "B2.8",
+  "box": "B2",
+  "nat": "P",
+  "g": "r-b2",
+  "why": "Books usually record cost. Tax uses the market price of similar goods. Goods used to continue production are excluded.",
+  "calc": "Market price − value recorded as revenue.",
+  "gl": "155, 156, 641, 642, 511",
+  "scan": "Filter credits to 155 and 156 whose offset account is 641, 642, 211 or 331 instead of 632.",
+  "docs": "Issue slip, invoice, price list",
+  "as": [
+   "C",
+   "A"
+  ],
+  "risk": "M"
+ },
+ "r-b2-4": {
+  "m": "B2.9",
+  "box": "B2",
+  "nat": "P",
+  "g": "r-b2",
+  "why": "A discount reduces taxable revenue only if policy, contract and invoice support it.",
+  "calc": "Unsupported part of 521.",
+  "gl": "521, 511 (debit)",
+  "scan": "Sort 521 by customer and by month. Look at December, related parties and customers with discounts above the published policy.",
+  "docs": "Sales policy, contract, adjusting invoice",
+  "as": [
+   "O",
+   "A"
+  ],
+  "risk": "M"
+ },
+ "r-b2-dl": {
+  "m": "B2.10",
+  "box": "B2",
+  "nat": "P",
+  "g": "r-b2",
+  "why": "Often no effect on profit, but it changes total revenue.",
+  "calc": "Gross up both revenue and cost if the enterprise is the principal.",
+  "gl": "511, 632, 331, 3388",
+  "scan": "Look for revenue with 0% or constant margin and for collections on behalf in 3388.",
+  "docs": "Agency contract",
+  "as": [
+   "CL",
+   "P"
+  ],
+  "risk": "L",
+  "trap": "Total revenue decides the 15% and 17% rates and the 30% reduction, so classification still matters."
+ },
+ "r-b2-bcc": {
+  "m": "B2.11",
+  "box": "B2",
+  "nat": "E",
+  "g": "r-b2",
+  "why": "The accounting party may record only its share, while tax requires it to declare the whole BCC in the after-tax sharing model.",
+  "calc": "Follow the sharing model in the contract, then adjust revenue and cost to the taxable amounts.",
+  "gl": "138, 338, 511, 515",
+  "scan": "Search contracts and ledgers for BCC, cooperation, profit sharing.",
+  "docs": "BCC contract, settlement minutes",
+  "as": [
+   "C",
+   "CL"
+  ],
+  "risk": "M"
+ },
+ "r-b2-dat": {
+  "m": "B2.12",
+  "box": "B2",
+  "nat": "P",
+  "g": "r-b2",
+  "why": "Books follow the contract price.",
+  "calc": "Table price × area − contract price of the land use right.",
+  "gl": "5117, 711",
+  "scan": "List land and project transfers. Compare the price per m² with the table of the province at the signing date.",
+  "docs": "Contract, provincial price table, land certificate",
+  "as": [
+   "V"
+  ],
+  "risk": "M"
+ },
+ "r-b3-1": {
+  "m": "B3.1",
+  "box": "B3",
+  "nat": "T",
+  "g": "r-b3",
+  "why": "When B9 removes revenue taxed last year, the cost deducted last year must also leave this year.",
+  "calc": "Cost recorded this year for the revenue in B9 that was already deducted in last year's B10.",
+  "gl": "632, 641",
+  "scan": "Start from last year's B2 and B10 schedule, not from this year's ledger.",
+  "docs": "Prior-year return and timing schedule",
+  "as": [
+   "CO",
+   "A"
+  ],
+  "risk": "M"
+ },
+ "r-b3-2": {
+  "m": "B3.2",
+  "box": "B3",
+  "nat": "T",
+  "g": "r-b3",
+  "why": "Goes with returns whose tax adjustment falls in a different year from the books.",
+  "calc": "Cost of the returned goods already dealt with in last year's B10.",
+  "gl": "632, 155, 156",
+  "scan": "Match warehouse receipts for returned goods with credit notes.",
+  "docs": "Return minutes, warehouse receipt, adjusting invoice",
+  "as": [
+   "CO"
+  ],
+  "risk": "L"
+ },
+ "r-b4-0": {
+  "m": "B4.1",
+  "box": "B4",
+  "nat": "P",
+  "g": "r-g1",
+  "why": "Private spending of owners and managers, or costs of another entity.",
+  "calc": "Full amount, including input VAT recorded in the expense.",
+  "gl": "641, 642, 811",
+  "scan": "Keywords: family, school, supermarket, resort, spa, wine, jewellery, renovation. Filter weekend and holiday dates, and delivery addresses that are not business premises.",
+  "docs": "Purpose memo, contract, list of users",
+  "as": [
+   "O",
+   "CL"
+  ],
+  "risk": "H"
+ },
+ "r-b4-1": {
+  "m": "B4.2",
+  "box": "B4",
+  "nat": "E",
+  "g": "r-g1",
+  "why": "Accounting records the cost when incurred. Tax also needs the document.",
+  "calc": "Expense lines without valid documents by the filing deadline.",
+  "gl": "641, 642, 627, 632, 811",
+  "scan": "Compare the expense ledger with the e-invoice portal by tax code and invoice number. Isolate lines with no invoice number, duplicates, and internal vouchers.",
+  "docs": "E-invoice, contract, delivery or acceptance minutes, payment proof",
+  "as": [
+   "O",
+   "A"
+  ],
+  "risk": "H",
+  "trap": "If the invoice arrives after filing, treat it as timing and track it. If it never arrives, it is permanent."
+ },
+ "r-b4-1b": {
+  "m": "B4.3",
+  "box": "B4",
+  "nat": "P",
+  "g": "r-g1",
+  "why": "The expense is real, but the payment method fails the condition.",
+  "calc": "Full amount of each purchase paid in cash.",
+  "gl": "111 against 331, 6xx, 15x, 211",
+  "scan": "Filter 111 credits. Group by payee and day and flag totals from 5 million. Also check cash deposits into the seller's account.",
+  "docs": "Bank transfer, offset minutes, three-party agreement",
+  "as": [
+   "O"
+  ],
+  "risk": "H",
+  "trap": "The same failure also loses the input VAT credit, and that VAT cannot go into CIT cost."
+ },
+ "r-b4-1c": {
+  "m": "B4.4",
+  "box": "B4",
+  "nat": "P",
+  "g": "r-g1",
+  "why": "The supplier has left its registered address or the transaction cannot be proven.",
+  "calc": "Invoice value not supported by proof of a real transaction.",
+  "gl": "331, 152, 156, 627, 642",
+  "scan": "Run all supplier tax codes through the tax authority status lookup. Look for new suppliers, round numbers, invoices issued late at night or in sequence, and services with no output.",
+  "docs": "Contract, delivery, transport, warehouse and bank records; reports or other work product",
+  "as": [
+   "O"
+  ],
+  "risk": "H"
+ },
+ "r-b4-1d": {
+  "m": "B4.5",
+  "box": "B4",
+  "nat": "P",
+  "g": "r-g1",
+  "why": "A listing replaces the invoice only for the seller types named in the Decree.",
+  "calc": "Listed purchases outside the permitted types, or incomplete listings.",
+  "gl": "152, 156, 111",
+  "scan": "Extract purchases from individuals. Check identity details, daily total per seller and the non-cash rule.",
+  "docs": "Form 02/TNDN, payment vouchers",
+  "as": [
+   "O",
+   "A"
+  ],
+  "risk": "M"
+ },
+ "r-b4-1e": {
+  "m": "B4.6",
+  "box": "B4",
+  "nat": "P",
+  "g": "r-g1",
+  "why": "Two payments must both be non-cash from VND 5 million.",
+  "calc": "Reimbursed items missing either leg or the policy.",
+  "gl": "141, 334, 3388, 642",
+  "scan": "Filter 141 and employee vendor accounts. Match the card slip with the bank reimbursement.",
+  "docs": "Financial policy, card slip, bank transfer to the employee, invoice in the company's name",
+  "as": [
+   "O"
+  ],
+  "risk": "M"
+ },
+ "r-b4-1f": {
+  "m": "B4.7",
+  "box": "B4",
+  "nat": "P",
+  "g": "r-g1",
+  "why": "The tax clause decides whether tax paid for the landlord is deductible.",
+  "calc": "Tax borne for the landlord without a net-of-tax clause; rent without payment proof.",
+  "gl": "642, 627, 242, 3335",
+  "scan": "List landlords who are individuals. Compare rent, months covered and tax receipts.",
+  "docs": "Lease contract, bank transfer, tax receipt",
+  "as": [
+   "O",
+   "A"
+  ],
+  "risk": "M"
+ },
+ "r-b4-1g": {
+  "m": "B4.8",
+  "box": "B4",
+  "rev": "B12",
+  "nat": "T",
+  "g": "r-g1",
+  "why": "The expense is allowed before payment only with this file.",
+  "calc": "Unpaid purchases from VND 5 million without the file.",
+  "gl": "331, 335",
+  "scan": "Take open 331 items at filing date. Test the contract and handover for each large item.",
+  "docs": "Contract, handover minutes, later bank payment",
+  "as": [
+   "O",
+   "CO"
+  ],
+  "risk": "M"
+ },
+ "r-b4-2": {
+  "m": "B4.9",
+  "box": "B4",
+  "nat": "P",
+  "g": "r-g1",
+  "why": "Penalties to the State never reduce taxable income. Contract penalties are different: see the contractual penalty case.",
+  "calc": "Full amount.",
+  "gl": "811, 3339, 642",
+  "scan": "Keywords: fine, penalty, late payment, decision no. Reconcile with the tax payment slips by sub-item code.",
+  "docs": "Penalty decision, payment slip",
+  "as": [
+   "CL",
+   "C"
+  ],
+  "risk": "H"
+ },
+ "r-b4-pv": {
+  "m": "B4.10",
+  "box": "B4",
+  "nat": "E",
+  "g": "r-g1",
+  "why": "Normally deductible. It fails only when the file is weak or it is really an administrative fine.",
+  "calc": "Unsupported part only.",
+  "gl": "811, 711",
+  "scan": "Split 811 into administrative, contractual and other.",
+  "docs": "Contract clause, minutes, calculation, bank transfer",
+  "as": [
+   "CL",
+   "O"
+  ],
+  "risk": "M"
+ },
+ "r-b4-14": {
+  "m": "B4.11",
+  "box": "B4",
+  "nat": "P",
+  "g": "r-g1",
+  "why": "The utility invoice is not in the company's name.",
+  "calc": "Amounts without the lease, invoices and payment proof matching consumption.",
+  "gl": "627, 642",
+  "scan": "Filter utility suppliers and compare the name and address on the invoice.",
+  "docs": "Lease contract, utility invoice, meter readings, payment",
+  "as": [
+   "O"
+  ],
+  "risk": "L"
+ },
+ "r-b4-17": {
+  "m": "B4.12",
+  "box": "B4",
+  "nat": "P",
+  "g": "r-g1",
+  "why": "Only listed purposes with the right confirmation are deductible.",
+  "calc": "Donations outside the list, or without Form 01/TNDN.",
+  "gl": "811, 642, 641",
+  "scan": "Keywords: donation, support, sponsor, fund, charity. Include goods given in kind from 155 and 156.",
+  "docs": "Form 01/TNDN, recipient confirmation, invoice for goods in kind",
+  "as": [
+   "O",
+   "CL"
+  ],
+  "risk": "M",
+  "trap": "Sponsorship that buys advertising is marketing, not a donation. Read the benefits in the contract."
+ },
+ "r-b4-13": {
+  "m": "B4.13",
+  "box": "B4",
+  "nat": "P",
+  "g": "r-g1",
+  "why": "Funding a parent's management is not an expense of the subsidiary.",
+  "calc": "Whole contribution, or fee above the association's level.",
+  "gl": "642, 336, 3388",
+  "scan": "Keywords: membership, club, chamber, annual fund.",
+  "docs": "Association charter, fee notice",
+  "as": [
+   "CL"
+  ],
+  "risk": "L"
+ },
+ "r-b4-23": {
+  "m": "B4.14",
+  "box": "B4",
+  "nat": "P",
+  "g": "r-g1",
+  "why": "Specialised law sets the limit; the excess is not deductible.",
+  "calc": "Pay for hours above the limit, including the premium.",
+  "gl": "622, 627, 641, 642, 334",
+  "scan": "Export overtime hours per person per month and per year. Flag those above the limit in labour law.",
+  "docs": "Timesheets, overtime consent, registration",
+  "as": [
+   "O",
+   "A"
+  ],
+  "risk": "M"
+ },
+ "r-b4-km": {
+  "m": "B4.15",
+  "box": "B4",
+  "nat": "P",
+  "g": "r-g1",
+  "why": "Trade law conditions become tax conditions.",
+  "calc": "Programmes without notification or registration, and value above the cap.",
+  "gl": "641, 632, 521",
+  "scan": "List every programme with dates, notification number and value. Reconcile with 641.",
+  "docs": "Programme rules, notification or registration, list of recipients",
+  "as": [
+   "O"
+  ],
+  "risk": "M"
+ },
+ "r-b4-22": {
+  "m": "B4.16",
+  "box": "B4",
+  "nat": "E",
+  "g": "r-g1",
+  "why": "Tax follows matching. Nine listed types are exceptions.",
+  "calc": "Expense with no related taxable revenue and no exception.",
+  "gl": "627, 632, 641, 642",
+  "scan": "Look for costs of idle lines, cancelled products, customers with no sales, and expense of other years.",
+  "docs": "Link between cost and revenue; exception file",
+  "as": [
+   "CO",
+   "O"
+  ],
+  "risk": "M"
+ },
+ "r-b4-da": {
+  "m": "B4.17",
+  "box": "B4",
+  "nat": "P",
+  "g": "r-g1",
+  "why": "The cost was meant to form an asset and never served revenue.",
+  "calc": "Balance written off from 241, less recoveries.",
+  "gl": "241, 811",
+  "scan": "Review credits of 241 that do not go to 211 or 213.",
+  "docs": "Decision to stop, cost list, contracts",
+  "as": [
+   "CL"
+  ],
+  "risk": "H"
+ },
+ "r-b4-ky": {
+  "m": "B4.18",
+  "box": "B4",
+  "nat": "E",
+  "g": "r-g1",
+  "why": "Accounting may absorb small prior-year errors in the current year. Tax belongs to the year the cost relates to.",
+  "calc": "Prior-year cost recorded this year. Consider amending the prior return.",
+  "gl": "6xx, 811, 421",
+  "scan": "Filter by service period in the text (month, year) and by invoice date before 1 January.",
+  "docs": "Invoice, contract period, prior-year return",
+  "as": [
+   "CO"
+  ],
+  "risk": "M",
+  "trap": "Before amending a prior year, check the effect on losses, incentives and late payment interest."
+ },
+ "r-b4-8a": {
+  "m": "B4.19",
+  "box": "B4",
+  "rev": "B12",
+  "nat": "T",
+  "g": "r-g2",
+  "why": "Books accrue in the year of service. Tax requires payment by the deadline.",
+  "calc": "Closing payable − amounts paid up to the filing deadline. Compare with the same balance last year.",
+  "gl": "334, 335, 3382, 3383",
+  "scan": "Take the 334 and staff accrual balance at 31 December. Tick every item to bank payments up to 31 March.",
+  "docs": "Payroll, bank list, bonus decision",
+  "as": [
+   "O",
+   "V",
+   "CO"
+  ],
+  "risk": "H",
+  "trap": "Last year's disallowed amount paid this year goes to B12. Missing it means paying tax twice."
+ },
+ "r-b4-8c": {
+  "m": "B4.20",
+  "box": "B4",
+  "rev": "B12",
+  "nat": "T",
+  "g": "r-g2",
+  "why": "The reserve is an exception to the payment rule, with a ceiling.",
+  "calc": "Reserve − 17% × salary fund paid. Also cap it so that no loss arises.",
+  "gl": "334, 335, 352",
+  "scan": "Find reserve entries dated 31 December with no employee detail.",
+  "docs": "Reserve decision, salary fund table, use within 6 months",
+  "as": [
+   "A",
+   "V"
+  ],
+  "risk": "M"
+ },
+ "r-b4-8b": {
+  "m": "B4.21",
+  "box": "B4",
+  "nat": "P",
+  "g": "r-g2",
+  "why": "Payment alone is not enough.",
+  "calc": "Amounts not traceable to a written policy.",
+  "gl": "334, 642",
+  "scan": "Pivot payroll by pay code. For each code ask which document sets the condition and the amount.",
+  "docs": "Labour contract, collective agreement, financial or bonus policy",
+  "as": [
+   "O",
+   "A"
+  ],
+  "risk": "H"
+ },
+ "r-b4-8nn": {
+  "m": "B4.22",
+  "box": "B4",
+  "nat": "P",
+  "g": "r-g2",
+  "why": "Housing, tuition, home leave and relocation need the contract or assignment letter.",
+  "calc": "Benefits not in the documents, or tuition outside the permitted levels.",
+  "gl": "642, 334, 331",
+  "scan": "Filter by expatriate names, schools, serviced apartments, airlines.",
+  "docs": "Labour contract or assignment letter, invoices, passports, school notices",
+  "as": [
+   "O",
+   "CL"
+  ],
+  "risk": "M"
+ },
+ "r-b4-4d": {
+  "m": "B4.23",
+  "box": "B4",
+  "nat": "P",
+  "g": "r-g2",
+  "why": "Many small items are spread over several accounts, so the total is what matters.",
+  "calc": "Total welfare − (actual annual salary fund ÷ 12, or ÷ months of operation).",
+  "gl": "642, 641, 627, 353",
+  "scan": "Search: gift, trip, wedding, funeral, birthday, party, holiday, health insurance, team. Reclassify each to the welfare table.",
+  "docs": "Welfare policy, invoices, signed lists, bank transfers",
+  "as": [
+   "C",
+   "CL",
+   "A"
+  ],
+  "risk": "H",
+  "trap": "Compulsory items and items with their own cap do not belong in this total. Spending from the welfare fund 353 is not an expense at all."
+ },
+ "r-b4-4dd": {
+  "m": "B4.24",
+  "box": "B4",
+  "nat": "P",
+  "g": "r-g2",
+  "why": "A separate cap, per person and per month.",
+  "calc": "For each person and month: premium − 5 million, if positive. The whole amount fails if compulsory insurance is not paid in full.",
+  "gl": "642, 641, 622",
+  "scan": "Filter insurers. Rebuild the premium by person and month.",
+  "docs": "Insurance contract, list of insured, policy with conditions, proof of compulsory insurance",
+  "as": [
+   "A"
+  ],
+  "risk": "M"
+ },
+ "r-b4-8d": {
+  "m": "B4.25",
+  "box": "B4",
+  "nat": "P",
+  "g": "r-g2",
+  "why": "Treated as a return on capital, not a cost.",
+  "calc": "Full amount.",
+  "gl": "334, 642",
+  "scan": "Compare payroll names with the enterprise registration certificate and board list.",
+  "docs": "Registration certificate, appointment decisions, minutes",
+  "as": [
+   "CL"
+  ],
+  "risk": "M"
+ },
+ "r-b4-8dd": {
+  "m": "B4.26",
+  "box": "B4",
+  "nat": "P",
+  "g": "r-g2",
+  "why": "Cash is capped; in-kind needs invoices.",
+  "calc": "Per person: cash paid − 5 million.",
+  "gl": "642, 627, 641",
+  "scan": "Filter uniform and clothing. Divide by headcount.",
+  "docs": "Policy, signed list, invoices",
+  "as": [
+   "A"
+  ],
+  "risk": "L"
+ },
+ "r-b4-8e": {
+  "m": "B4.27",
+  "box": "B4",
+  "nat": "P",
+  "g": "r-g2",
+  "why": "Each has its own formal condition.",
+  "calc": "Amounts without the file.",
+  "gl": "642, 627",
+  "scan": "Filter pay codes for innovation, improvement and leave.",
+  "docs": "Policy, council minutes, tickets",
+  "as": [
+   "O"
+  ],
+  "risk": "L"
+ },
+ "r-b4-8k": {
+  "m": "B4.28",
+  "box": "B4",
+  "nat": "P",
+  "g": "r-g2",
+  "why": "Proof of travel and purpose is as important as the invoice.",
+  "calc": "Trips missing the decision, ticket or payment proof.",
+  "gl": "641, 642, 141",
+  "scan": "Sample airline, hotel and taxi vendors. Match dates with timesheets and assignment decisions.",
+  "docs": "Assignment decision, e-ticket, boarding pass if available, invoice, card slip, policy",
+  "as": [
+   "O"
+  ],
+  "risk": "M"
+ },
+ "r-b4-8tc": {
+  "m": "B4.29",
+  "box": "B4",
+  "rev": "B12",
+  "nat": "E",
+  "g": "r-g2",
+  "why": "Accounting may provide for the obligation. Tax deducts the amount paid under labour law.",
+  "calc": "Provision movement not paid + payments above the statutory amount without a policy.",
+  "gl": "352, 3524, 642",
+  "scan": "Compare the opening and closing provision with actual payments.",
+  "docs": "Termination decision, calculation, bank transfer",
+  "as": [
+   "V",
+   "O"
+  ],
+  "risk": "M",
+  "trap": "An actuarial gain or loss recorded in equity never touched profit, so do not adjust it."
+ },
+ "r-b4-8i": {
+  "m": "B4.30",
+  "box": "B4",
+  "nat": "P",
+  "g": "r-g2",
+  "why": "The same list also feeds a tax reduction for some enterprises.",
+  "calc": "Amounts outside the lists.",
+  "gl": "642, 627",
+  "scan": "Filter by programme and check recipients.",
+  "docs": "Staff list, policy, payment lists",
+  "as": [
+   "O"
+  ],
+  "risk": "L"
+ },
+ "r-b4-8l": {
+  "m": "B4.31",
+  "box": "B4",
+  "nat": "P",
+  "g": "r-g2",
+  "why": "Never deductible, whatever the business purpose.",
+  "calc": "Full amount.",
+  "gl": "641, 642, 242",
+  "scan": "Keywords: golf, sân gôn, resort. Include amortisation in 242.",
+  "docs": "None can cure it",
+  "as": [
+   "CL"
+  ],
+  "risk": "M"
+ },
+ "r-b4-12p": {
+  "m": "B4.32",
+  "box": "B4",
+  "nat": "P",
+  "g": "r-g2",
+  "why": "It depends on the wording of the labour contract.",
+  "calc": "PIT recorded as expense for gross contracts.",
+  "gl": "3335, 642, 334",
+  "scan": "Filter 3335 debits with an expense offset.",
+  "docs": "Labour contract stating net pay",
+  "as": [
+   "CL"
+  ],
+  "risk": "M"
+ },
+ "r-b4-6a": {
+  "m": "B4.33",
+  "box": "B4",
+  "nat": "P",
+  "g": "r-g3",
+  "why": "Accounting depreciates everything on the register.",
+  "calc": "Annual depreciation of the asset.",
+  "gl": "214, 627, 641, 642",
+  "scan": "Walk the register: sports, housing, leisure, assets lent to others, assets at unknown locations.",
+  "docs": "Asset register, location list, photos, handover",
+  "as": [
+   "O",
+   "R"
+  ],
+  "risk": "M"
+ },
+ "r-b4-6b": {
+  "m": "B4.34",
+  "box": "B4",
+  "nat": "P",
+  "g": "r-g3",
+  "why": "Title is a tax condition of its own.",
+  "calc": "Annual depreciation of assets without a file.",
+  "gl": "211, 213, 214",
+  "scan": "Sample additions first, then the oldest high-value items. Check buildings on leased or borrowed land.",
+  "docs": "Invoice, contract, handover, registration, land or lease contract",
+  "as": [
+   "R",
+   "E"
+  ],
+  "risk": "M"
+ },
+ "r-b4-6": {
+  "m": "B4.35",
+  "box": "B4",
+  "rev": "B12",
+  "nat": "T",
+  "g": "r-g3",
+  "why": "Group useful lives are often shorter than the statutory range.",
+  "calc": "Book depreciation − cost ÷ minimum statutory life, asset by asset.",
+  "gl": "214, 627, 641, 642",
+  "scan": "Add two columns to the register: statutory minimum life and book life. Filter book life below the minimum.",
+  "docs": "Register with asset class, useful-life decision",
+  "as": [
+   "A",
+   "V"
+  ],
+  "risk": "H",
+  "trap": "Teams treat the reversal differently. Claim B12 in later years only if the position that tax depreciation may continue is documented. Otherwise treat it as permanent."
+ },
+ "r-b4-6n": {
+  "m": "B4.36",
+  "box": "B4",
+  "nat": "E",
+  "g": "r-g3",
+  "why": "Conditions: asset type, twice the straight-line level, and a profitable business.",
+  "calc": "Accelerated charge − normal charge; or − twice the normal charge if only the ceiling is exceeded.",
+  "gl": "214, 627",
+  "scan": "Find assets whose remaining life was shortened in the year, or with a jump in monthly depreciation.",
+  "docs": "Decision, notice of depreciation method, profit calculation",
+  "as": [
+   "A"
+  ],
+  "risk": "M"
+ },
+ "r-b4-6dd": {
+  "m": "B4.37",
+  "box": "B4",
+  "nat": "P",
+  "g": "r-g3",
+  "why": "Usually a system or cost-base error.",
+  "calc": "Charge after net book value reached zero.",
+  "gl": "214",
+  "scan": "Filter accumulated depreciation above cost, or start date + life before this year with a charge.",
+  "docs": "Register, revaluation file",
+  "as": [
+   "A"
+  ],
+  "risk": "L"
+ },
+ "r-b4-6e1": {
+  "m": "B4.38",
+  "box": "B4",
+  "nat": "P",
+  "g": "r-g3",
+  "why": "Accounting depreciates full cost.",
+  "calc": "Annual depreciation × (cost − 1.6 billion) ÷ cost.",
+  "gl": "2113, 214, 642",
+  "scan": "Filter vehicles by number of seats and cost. Check yachts and aircraft too.",
+  "docs": "Registration, invoice, schedule per car",
+  "as": [
+   "A"
+  ],
+  "risk": "H"
+ },
+ "r-b4-6nd": {
+  "m": "B4.39",
+  "box": "B4",
+  "nat": "P",
+  "g": "r-g3",
+  "why": "Books keep depreciating during a stop.",
+  "calc": "Depreciation during a stop that exceeds the limits or has no file.",
+  "gl": "214, 627",
+  "scan": "Compare the machine list with production volume by line. Ask the plant about stopped lines.",
+  "docs": "Decision to stop, reason, restart minutes",
+  "as": [
+   "O"
+  ],
+  "risk": "M"
+ },
+ "r-b4-6ld": {
+  "m": "B4.40",
+  "box": "B4",
+  "nat": "P",
+  "g": "r-g3",
+  "why": "Buildings are often bought in one price with the land.",
+  "calc": "Amortisation of indefinite land, or the land part inside building depreciation.",
+  "gl": "213, 2141, 2143, 242",
+  "scan": "Review additions of buildings and land. Compare the split with the official land price table.",
+  "docs": "Land certificate with term, sale contract, land price table",
+  "as": [
+   "CL",
+   "V"
+  ],
+  "risk": "M"
+ },
+ "r-b4-6nha": {
+  "m": "B4.41",
+  "box": "B4",
+  "nat": "P",
+  "g": "r-g3",
+  "why": "Depreciation must follow the area in business use.",
+  "calc": "Depreciation × area not used for business ÷ total area.",
+  "gl": "2111, 214",
+  "scan": "Match floor plans with use and lease contracts.",
+  "docs": "Land certificate or lease, construction contract, invoices, area table",
+  "as": [
+   "R",
+   "A"
+  ],
+  "risk": "L"
+ },
+ "r-b4-6sg": {
+  "m": "B4.42",
+  "box": "B4",
+  "rev": "B12",
+  "nat": "T",
+  "g": "r-g3",
+  "why": "Unscheduled depreciation or impairment follows group standards, not the tax depreciation rules.",
+  "calc": "Impairment charged this year. Reverse it as statutory depreciation continues or on disposal.",
+  "gl": "214, 811, 352",
+  "scan": "Search: impairment, unscheduled, write-down. Compare group and local books.",
+  "docs": "Impairment memo, register",
+  "as": [
+   "V"
+  ],
+  "risk": "M"
+ },
+ "r-b4-6tl": {
+  "m": "B4.43",
+  "box": "B4",
+  "nat": "E",
+  "g": "r-g3",
+  "why": "A loss on the books needs proof that the asset was destroyed or sold.",
+  "calc": "Net book value written off without the file.",
+  "gl": "811, 211, 214",
+  "scan": "Take all disposals. Separate sale, scrap, destruction, donation and loss.",
+  "docs": "Council minutes, destruction or sale record, scrap invoice",
+  "as": [
+   "O",
+   "E"
+  ],
+  "risk": "H"
+ },
+ "r-b4-18": {
+  "m": "B4.44",
+  "box": "B4",
+  "rev": "B12",
+  "nat": "T",
+  "g": "r-g3",
+  "why": "Expensing brings the deduction forward.",
+  "calc": "Amount that should be capitalised − depreciation allowed for the year.",
+  "gl": "627, 642, 811, 241, 242",
+  "scan": "Filter repair and purchase accounts from VND 30 million. Look for installation, upgrade, renovation, software and interest during construction.",
+  "docs": "Technical memo on the nature of the work, contract, acceptance",
+  "as": [
+   "CL",
+   "CO"
+  ],
+  "risk": "H"
+ },
+ "r-b4-15": {
+  "m": "B4.45",
+  "box": "B4",
+  "rev": "B12",
+  "nat": "T",
+  "g": "r-g3",
+  "why": "Accounting uses expected benefit. Tax spreads prepaid rent over the prepaid years and caps tools, leasehold repairs, patents and trademarks that are not fixed assets at 3 years.",
+  "calc": "Book allocation − allocation accepted for tax.",
+  "gl": "242, 627, 641, 642",
+  "scan": "Rebuild 242: start date, end date, months this year, book against tax charge.",
+  "docs": "Contract with prepaid term, allocation policy",
+  "as": [
+   "CO",
+   "A"
+  ],
+  "risk": "M",
+  "trap": "When the book period is longer than the tax maximum, the seminar material adjusts B7 and B12 in different years. Confirm the method before copying it."
+ },
+ "r-b4-15g": {
+  "m": "B4.46",
+  "box": "B4",
+  "nat": "P",
+  "g": "r-g3",
+  "why": "The books may amortise it.",
+  "calc": "Full amortisation.",
+  "gl": "242, 213, 411",
+  "scan": "Review intangible assets that came through capital contributions.",
+  "docs": "Contribution minutes, valuation",
+  "as": [
+   "V",
+   "CL"
+  ],
+  "risk": "L"
+ },
+ "r-b4-thue": {
+  "m": "B4.47",
+  "box": "B4",
+  "rev": "B12",
+  "nat": "T",
+  "g": "r-g3",
+  "why": "Group reporting may show a right-of-use asset, lease liability or finance lease. Tax follows the lease contract and Vietnamese asset rules.",
+  "calc": "Lessee: (depreciation + interest in the books) − rent for the year. Lessor: tax result (rent − asset depreciation) − book result (finance income).",
+  "gl": "212, 214, 635, 515, 341",
+  "scan": "Search IFRS 15, IFRS 16, right-of-use and finance lease accounts. Prepare both a profit approach and a balance approach; they must agree.",
+  "docs": "Lease contracts, amortisation table, group-to-local bridge",
+  "as": [
+   "CL",
+   "A"
+  ],
+  "risk": "M"
+ },
+ "r-b4-hn": {
+  "m": "B4.48",
+  "box": "B4",
+  "rev": "B12",
+  "nat": "T",
+  "g": "r-g3",
+  "why": "The obligation exists today for accounting. The deductible event is the actual restoration.",
+  "calc": "Closing provision and related amortisation − opening amounts disallowed.",
+  "gl": "352, 242, 211, 635",
+  "scan": "Search dismantling, restoration, reinstatement and unwinding of discount.",
+  "docs": "Lease clause, handover minutes before and after, contractor invoice",
+  "as": [
+   "V",
+   "O"
+  ],
+  "risk": "M"
+ },
+ "r-b4-6ma": {
+  "m": "B4.49",
+  "box": "B4",
+  "nat": "P",
+  "g": "r-g3",
+  "why": "Purchase accounting records fair value.",
+  "calc": "Depreciation on fair value − depreciation on the seller's net book value.",
+  "gl": "211, 213, 214",
+  "scan": "Assets added through a share or business purchase, not through a purchase invoice.",
+  "docs": "Transfer contract, seller's asset register, valuation",
+  "as": [
+   "V",
+   "A"
+  ],
+  "risk": "M"
+ },
+ "r-b4-5": {
+  "m": "B4.50",
+  "box": "B4",
+  "rev": "B12",
+  "nat": "T",
+  "g": "r-g4",
+  "why": "Group policy often uses ageing percentages. Tax wants evidence item by item.",
+  "calc": "Closing book provision − closing tax provision = closing disallowed. Adjustment = closing disallowed − opening disallowed.",
+  "gl": "2294, 632",
+  "scan": "Pivot the provision by item: cost, latest selling price after year end, cost to sell. Flag items with ageing only, or sold after year end above cost.",
+  "docs": "Count sheet, item schedule, latest sales or quotations, valuation",
+  "as": [
+   "V",
+   "E",
+   "R"
+  ],
+  "risk": "H"
+ },
+ "r-b4-5n": {
+  "m": "B4.51",
+  "box": "B4",
+  "rev": "B12",
+  "nat": "T",
+  "g": "r-g4",
+  "why": "Expected credit loss models start earlier than 6 months and do not need documents.",
+  "calc": "Tax provision = Σ overdue debt × rate × (net receivable ÷ gross). Compare with the books.",
+  "gl": "2293, 131, 642",
+  "scan": "Rebuild ageing from original due dates. Join with 331 by tax code. Remove related items collected after year end.",
+  "docs": "Contract, invoice, reconciliation or demand letter with proof of sending, ageing list",
+  "as": [
+   "V",
+   "R",
+   "E"
+  ],
+  "risk": "H"
+ },
+ "r-b4-5c": {
+  "m": "B4.52",
+  "box": "B4",
+  "rev": "B12",
+  "nat": "T",
+  "g": "r-g4",
+  "why": "Only trading securities on the domestic market follow market price.",
+  "calc": "Book value − quantity × market price, security by security.",
+  "gl": "121, 2291, 635",
+  "scan": "Get the broker statement at year end. Check no-trade periods and suspended securities.",
+  "docs": "Broker statement, price evidence, schedule",
+  "as": [
+   "V",
+   "E"
+  ],
+  "risk": "M"
+ },
+ "r-b4-5d": {
+  "m": "B4.53",
+  "box": "B4",
+  "rev": "B12",
+  "nat": "T",
+  "g": "r-g4",
+  "why": "Accounting may use fair value or consolidated figures.",
+  "calc": "Ownership % × (owners' capital − owners' equity of the investee), up to book value.",
+  "gl": "221, 222, 228, 2292, 635",
+  "scan": "Request the separate statements of every investee. Recompute the ratio from actual paid-in capital.",
+  "docs": "Investee statements, investment certificate, schedule",
+  "as": [
+   "V",
+   "R"
+  ],
+  "risk": "M"
+ },
+ "r-b4-5nn": {
+  "m": "B4.54",
+  "box": "B4",
+  "rev": "B12",
+  "nat": "T",
+  "g": "r-g4",
+  "why": "New in Circular 193. Circular 48 allowed none.",
+  "calc": "Lower of the computed loss, capital transferred, and taxable income before the provision.",
+  "gl": "221, 228, 2292, 635",
+  "scan": "Check foreign securities and contract-only investments: they are excluded by the definition in Article 3.",
+  "docs": "Outward investment certificate, transfer records, audited foreign statements, converted statements, schedule",
+  "as": [
+   "V",
+   "R",
+   "P"
+  ],
+  "risk": "H"
+ },
+ "r-b4-5bh": {
+  "m": "B4.55",
+  "box": "B4",
+  "rev": "B12",
+  "nat": "T",
+  "g": "r-g4",
+  "why": "Accounting uses expected cost; tax adds a ceiling and evidence.",
+  "calc": "Book provision − min(expected cost, 5% × warranted revenue).",
+  "gl": "3521, 3522, 641, 627",
+  "scan": "Compare the provision with real claims in the last 3 years, by product.",
+  "docs": "Warranty terms, claims history, acceptance and handover, schedule",
+  "as": [
+   "V"
+  ],
+  "risk": "M"
+ },
+ "r-b4-5sh": {
+  "m": "B4.56",
+  "box": "B4",
+  "rev": "B12",
+  "nat": "T",
+  "g": "r-g4",
+  "why": "A new provision type that follows new accounting rules.",
+  "calc": "Quantity × (cost − net realisable value), by group.",
+  "gl": "215, 2295, 632",
+  "scan": "Separate mature producing animals, which are excluded.",
+  "docs": "Count, age and stage records, selling prices",
+  "as": [
+   "V",
+   "E"
+  ],
+  "risk": "L"
+ },
+ "r-b4-5k": {
+  "m": "B4.57",
+  "box": "B4",
+  "rev": "B12",
+  "nat": "T",
+  "g": "r-g4",
+  "why": "Restructuring, onerous contracts, legal claims, retirement benefits and general provisions exist only for accounting.",
+  "calc": "Closing balance − opening balance that was disallowed.",
+  "gl": "3523, 3524, 352, 335",
+  "scan": "List every 352 sub-account. For each ask: which tax rule allows it? None means disallowed.",
+  "docs": "Provision memo, movement table",
+  "as": [
+   "V",
+   "O"
+  ],
+  "risk": "H",
+  "trap": "Movements booked in equity do not touch profit, so remove them from the calculation."
+ },
+ "r-b4-5nk": {
+  "m": "B4.58",
+  "box": "B4",
+  "nat": "P",
+  "g": "r-g4",
+  "why": "A management decision is not proof of uncollectibility.",
+  "calc": "Loss after provision used, for debts outside the cases or without the file.",
+  "gl": "642, 131, 2293, 811",
+  "scan": "Take 2293 debits and 131 credits with no cash.",
+  "docs": "Court or dissolution documents, council minutes, demand letters, list",
+  "as": [
+   "O",
+   "V"
+  ],
+  "risk": "H"
+ },
+ "r-b4-htk": {
+  "m": "B4.59",
+  "box": "B4",
+  "nat": "P",
+  "g": "r-g4",
+  "why": "A count difference on its own does not explain where goods went.",
+  "calc": "Shortage or destruction value without the file, less compensation.",
+  "gl": "1381, 632, 811, 152, 155, 156",
+  "scan": "Filter inventory credits with offsets other than 621, 627, 632 and 641. Compare physical count, stock card and ledger.",
+  "docs": "Count sheet, council minutes, destruction record, photos, waste contractor invoice",
+  "as": [
+   "E",
+   "O",
+   "V"
+  ],
+  "risk": "H",
+  "trap": "An unexplained shortage is often read as an unrecorded sale, which brings VAT and revenue into play."
+ },
+ "r-b4-hh": {
+  "m": "B4.60",
+  "box": "B4",
+  "nat": "P",
+  "g": "r-g4",
+  "why": "If a specialised law sets a norm, the excess fails. Otherwise the question is proof of actual use.",
+  "calc": "Actual − norm, valued at average cost, where a statutory norm applies or no reason is documented.",
+  "gl": "621, 154, 152",
+  "scan": "Bill of materials × output against actual issue, by product. Rank by value.",
+  "docs": "Internal norms, production reports, scrap records",
+  "as": [
+   "O",
+   "A"
+  ],
+  "risk": "M"
+ },
+ "r-b4-7": {
+  "m": "B4.61",
+  "box": "B4",
+  "rev": "B12",
+  "nat": "T",
+  "g": "r-g4",
+  "why": "Books accrue on estimates. Tax wants the obligation, a contract and, in practice, an invoice before filing.",
+  "calc": "Closing accrual − invoiced or paid by the filing deadline = closing disallowed. Adjustment = closing − opening disallowed.",
+  "gl": "335, 338, 641, 642",
+  "scan": "Download 335 by line. Match each line to post year-end invoices up to 31 March. Sort old lines that never move.",
+  "docs": "Contract, progress report, invoice after year end, calculation",
+  "as": [
+   "V",
+   "O",
+   "CO"
+  ],
+  "risk": "H",
+  "trap": "Do not start from this year's expense. Start from two balances, otherwise the reversal of last year is lost."
+ },
+ "r-b4-16": {
+  "m": "B4.62",
+  "box": "B4",
+  "rev": "B12",
+  "nat": "T",
+  "g": "r-g4",
+  "why": "The balance has not been settled.",
+  "calc": "Revaluation loss on 111, 112, 113, 131, 138, 128 at year end.",
+  "gl": "635, 111, 112, 131",
+  "scan": "Filter the revaluation batch on 31 December by balance account. Do not work from the net figure on 635.",
+  "docs": "Balance list by currency and rate, revaluation run",
+  "as": [
+   "A",
+   "CL"
+  ],
+  "risk": "H"
+ },
+ "r-b4-5rr": {
+  "m": "B4.63",
+  "box": "B4",
+  "rev": "B12",
+  "nat": "T",
+  "g": "r-g4",
+  "why": "Only these two professions, at the level in their own regulations.",
+  "calc": "Provision above the level in the specialised rules.",
+  "gl": "3524, 642",
+  "scan": "Applies only to valuation and audit firms.",
+  "docs": "Specialised regulation, revenue table",
+  "as": [
+   "V"
+  ],
+  "risk": "L"
+ },
+ "r-b4-bds": {
+  "m": "B4.64",
+  "box": "B4",
+  "rev": "B12",
+  "nat": "T",
+  "g": "r-g4",
+  "why": "Books expense them when incurred, while the revenue is taxed on handover.",
+  "calc": "Selling costs of projects not yet handed over. Reverse in the first handover year.",
+  "gl": "641, 242, 131 (advances)",
+  "scan": "Split 641 by project and match with the handover date.",
+  "docs": "Brokerage contracts, sales launch date, handover minutes",
+  "as": [
+   "CO"
+  ],
+  "risk": "H"
+ },
+ "r-b4-30": {
+  "m": "B4.65",
+  "box": "B4",
+  "rev": "B11",
+  "nat": "T",
+  "g": "r-g5",
+  "why": "The cap applies to enterprises with related-party transactions, to all their loans.",
+  "calc": "EBITDA = operating profit + net interest + depreciation. Excess = net interest − 30% × EBITDA. If EBITDA is zero or negative, all net interest is disallowed.",
+  "gl": "635, 515, 214",
+  "scan": "Split 635 into interest, exchange loss, fees and other. Split 515 into deposit and loan interest, exchange gain and other.",
+  "docs": "Appendix on related parties, loan contracts, interest table",
+  "as": [
+   "A",
+   "C",
+   "P"
+  ],
+  "risk": "H",
+  "trap": "The cap also applies to companies exempt from the transfer pricing file (Decree 255, Article 20, Clause 3). Take out interest disallowed for unpaid capital first."
+ },
+ "r-b4-9": {
+  "m": "B4.66",
+  "box": "B4",
+  "nat": "P",
+  "g": "r-g5",
+  "why": "The owner should have funded this amount.",
+  "calc": "Loan ≤ shortfall: all interest. Several loans above the shortfall: interest × shortfall ÷ total loans. One loan: shortfall × rate × days short.",
+  "gl": "4111, 1388, 341, 635",
+  "scan": "Contribution schedule in the charter against bank credits to 4111, by date.",
+  "docs": "Charter, registration certificate, bank statement, loan contracts",
+  "as": [
+   "A",
+   "C"
+  ],
+  "risk": "H",
+  "trap": "Remove this amount from net interest before the 30% EBITDA test, so that it is not disallowed twice."
+ },
+ "r-b4-10": {
+  "m": "B4.67",
+  "box": "B4",
+  "nat": "P",
+  "g": "r-g5",
+  "why": "The Civil Code limit applies to lenders that are not credit institutions.",
+  "calc": "Principal × (contract rate − permitted rate) × time.",
+  "gl": "635, 3388, 341",
+  "scan": "List lenders that are individuals or companies. Compare rates.",
+  "docs": "Loan contract, bank transfer, PIT withheld on interest to individuals",
+  "as": [
+   "A"
+  ],
+  "risk": "M"
+ },
+ "r-b4-9v": {
+  "m": "B4.68",
+  "box": "B4",
+  "rev": "B12",
+  "nat": "T",
+  "g": "r-g5",
+  "why": "Interest during construction is part of the asset.",
+  "calc": "Interest of loans used for construction up to completion, less deposit interest.",
+  "gl": "635, 241",
+  "scan": "Match loan purpose with 241 projects and completion dates.",
+  "docs": "Loan contract with purpose, completion minutes",
+  "as": [
+   "CL",
+   "CO"
+  ],
+  "risk": "M"
+ },
+ "r-b4-lk": {
+  "m": "B4.69",
+  "box": "B4",
+  "nat": "P",
+  "g": "r-g5",
+  "why": "A group invoice does not prove a benefit.",
+  "calc": "Fees without benefit evidence, plus the unsupported mark-up.",
+  "gl": "642, 641, 627, 336",
+  "scan": "Filter related parties and words such as management fee, IT charge, regional support, recharge.",
+  "docs": "Service agreement, reports and emails showing the work, allocation key, group cost pool, FCT returns",
+  "as": [
+   "O",
+   "V"
+  ],
+  "risk": "H"
+ },
+ "r-b4-lk1": {
+  "m": "B4.70",
+  "box": "B4",
+  "nat": "P",
+  "g": "r-g5",
+  "why": "Substance comes before price.",
+  "calc": "Full payment.",
+  "gl": "331, 336, 627, 642",
+  "scan": "Check the country, staff and functions of each related vendor.",
+  "docs": "Company profile, headcount, financial statements of the vendor",
+  "as": [
+   "O"
+  ],
+  "risk": "H"
+ },
+ "r-b4-4a": {
+  "m": "B4.71",
+  "box": "B4",
+  "nat": "P",
+  "g": "r-g5",
+  "why": "Applies to permanent establishments in Vietnam.",
+  "calc": "Allocated − cap.",
+  "gl": "642, 336",
+  "scan": "Recompute the ratio from audited global accounts.",
+  "docs": "Audited head office statements, allocation table",
+  "as": [
+   "A"
+  ],
+  "risk": "L"
+ },
+ "r-b4-12": {
+  "m": "B4.72",
+  "box": "B4",
+  "nat": "P",
+  "g": "r-g6",
+  "why": "Whether VAT is deductible depends on why it was not credited.",
+  "calc": "VAT in expense that was credited, relates to cars above the cap, or failed the payment rule.",
+  "gl": "133, 642, 811",
+  "scan": "Take 133 credits with an expense offset. Tag each by reason.",
+  "docs": "VAT return, reason list",
+  "as": [
+   "CL"
+  ],
+  "risk": "M"
+ },
+ "r-b4-12c": {
+  "m": "B4.73",
+  "box": "B4",
+  "nat": "P",
+  "g": "r-g6",
+  "why": "The net-of-tax clause decides it.",
+  "calc": "CIT expense inside profit before tax, and contractor CIT without a net clause.",
+  "gl": "3334, 3338, 642, 811",
+  "scan": "Filter foreign vendors and tax receipts. Read the tax clause in each contract.",
+  "docs": "Contract, FCT return, tax receipt",
+  "as": [
+   "CL"
+  ],
+  "risk": "M"
+ },
+ "r-b4-3": {
+  "m": "B4.74",
+  "box": "B4",
+  "nat": "P",
+  "g": "r-g6",
+  "why": "The cost was already deducted once, or someone else paid.",
+  "calc": "Amount funded elsewhere.",
+  "gl": "356, 352, 353, 711",
+  "scan": "Compare expenses with insurance recoveries, grants, fund usage and warranty claims.",
+  "docs": "Fund report, insurance settlement",
+  "as": [
+   "O",
+   "CL"
+  ],
+  "risk": "M"
+ },
+ "r-b4-19": {
+  "m": "B4.75",
+  "box": "B4",
+  "nat": "P",
+  "g": "r-g6",
+  "why": "Equity transactions stay out of profit.",
+  "calc": "Amounts recorded in expense.",
+  "gl": "635, 642, 4112, 419",
+  "scan": "Search IPO, issuance, treasury, dividend, listing.",
+  "docs": "Resolution, contracts",
+  "as": [
+   "CL"
+  ],
+  "risk": "L"
+ },
+ "r-b4-11": {
+  "m": "B4.76",
+  "box": "B4",
+  "nat": "P",
+  "g": "r-g6",
+  "why": "Sector rule.",
+  "calc": "Recovered cost − limit.",
+  "gl": "632",
+  "scan": "Petroleum contracts only.",
+  "docs": "Petroleum contract",
+  "as": [
+   "A"
+  ],
+  "risk": "L"
+ },
+ "r-b4-4b": {
+  "m": "B4.77",
+  "box": "B4",
+  "nat": "P",
+  "g": "r-g6",
+  "why": "Sector rule.",
+  "calc": "Fee − 4% × revenue.",
+  "gl": "642",
+  "scan": "Casinos and prize-winning games only.",
+  "docs": "Management contract",
+  "as": [
+   "A"
+  ],
+  "risk": "L"
+ },
+ "r-b4-20": {
+  "m": "B4.78",
+  "box": "B4",
+  "rev": "B12",
+  "nat": "E",
+  "g": "r-g6",
+  "why": "Sector rule with a true-up.",
+  "calc": "Charged − payable for the year.",
+  "gl": "627, 242",
+  "scan": "Mining companies only.",
+  "docs": "Licence, fee decision, settlement",
+  "as": [
+   "A",
+   "CO"
+  ],
+  "risk": "L"
+ },
+ "r-b4-21": {
+  "m": "B4.79",
+  "box": "B4",
+  "rev": "B12",
+  "nat": "E",
+  "g": "r-g6",
+  "why": "Sector financial regimes set their own limits.",
+  "calc": "By sector rule.",
+  "gl": "635, 6xx",
+  "scan": "Sector companies only. For BOT, keep an interest allocation table over the contract life.",
+  "docs": "Sector rules, project financial model",
+  "as": [
+   "A",
+   "CO"
+  ],
+  "risk": "L"
+ },
+ "r-b5-1": {
+  "m": "B5.1",
+  "box": "B5",
+  "rev": "C16",
+  "nat": "P",
+  "g": "r-b5",
+  "why": "Books may show only the cash received.",
+  "calc": "Add back the foreign tax. Then claim the lower of foreign tax and Vietnamese tax on that income in C16.",
+  "gl": "515, 711, 8211",
+  "scan": "List receipts from abroad: dividends, interest, service fees with tax withheld.",
+  "docs": "Foreign tax certificate, statements, contract",
+  "as": [
+   "C",
+   "A"
+  ],
+  "risk": "M"
+ },
+ "r-b6-1": {
+  "m": "B6.1",
+  "box": "B6",
+  "nat": "P",
+  "g": "r-b6",
+  "why": "The tested margin is compared with independent companies.",
+  "calc": "(Selected point in the range − actual margin) × base, such as total cost or revenue.",
+  "gl": "511, 632, 641, 642 with related parties",
+  "scan": "Reconcile related-party revenue and cost with the disclosure appendix. Compute the segment margin.",
+  "docs": "Local file, benchmarking study, appendix to the return",
+  "as": [
+   "A",
+   "P",
+   "C"
+  ],
+  "risk": "H",
+  "trap": "Exemption from preparing the file does not remove the duty to price at arm's length. A downward adjustment of tax payable is not available."
+ },
+ "r-b6-2": {
+  "m": "B6.2",
+  "box": "B6",
+  "nat": "P",
+  "g": "r-b6",
+  "why": "The lender loses taxable interest income.",
+  "calc": "Loan balance × market rate × time − interest recorded.",
+  "gl": "128, 1283, 1388, 515",
+  "scan": "Open 1388 and 3388 by related party and look for balances without interest.",
+  "docs": "Loan contract, bank rates",
+  "as": [
+   "C",
+   "A"
+  ],
+  "risk": "H"
+ },
+ "r-b7-1": {
+  "m": "B7.1",
+  "box": "B7",
+  "nat": "E",
+  "g": "r-b7",
+  "why": "Books may record the difference in equity, or defer it. Tax recognises it in other income.",
+  "calc": "Revalued amount − net book value. For land use rights the recipient cannot amortise, the gain may be spread over up to 10 years.",
+  "gl": "412, 711, 811, 221",
+  "scan": "Review 412 and all investments paid with assets.",
+  "docs": "Valuation, contribution minutes, notice of the spreading period",
+  "as": [
+   "V",
+   "C"
+  ],
+  "risk": "M"
+ },
+ "r-b7-2": {
+  "m": "B7.2",
+  "box": "B7",
+  "nat": "P",
+  "g": "r-b7",
+  "why": "Old liabilities stay on the balance sheet and never reach profit.",
+  "calc": "Balances with no creditor or claim; recoveries not in 711.",
+  "gl": "331, 338, 131 (credit), 344",
+  "scan": "Age payables. Flag items with no movement for 2 years, small credit balances and unapplied cash.",
+  "docs": "Confirmations, supplier status, internal decision",
+  "as": [
+   "C",
+   "R"
+  ],
+  "risk": "H"
+ },
+ "r-b7-tt": {
+  "m": "B7.3",
+  "box": "B7",
+  "nat": "P",
+  "g": "r-b7",
+  "why": "The expense was deducted earlier but never paid.",
+  "calc": "Expired accrual previously deducted.",
+  "gl": "335, 352",
+  "scan": "Sort 335 by creation date. Ask for every line older than 12 months.",
+  "docs": "Contract end date, supplier confirmation",
+  "as": [
+   "O",
+   "C"
+  ],
+  "risk": "H",
+  "trap": "If the accrual was already disallowed last year, releasing it goes the other way, in B12."
+ },
+ "r-b7-3": {
+  "m": "B7.4",
+  "box": "B7",
+  "nat": "T",
+  "g": "r-b7",
+  "why": "Mirror of last year's B12.",
+  "calc": "Opening excluded gain that was settled this year.",
+  "gl": "515, 635, 112, 131",
+  "scan": "Start from last year's schedule. Mark balances collected or spent this year.",
+  "docs": "Prior-year FX schedule",
+  "as": [
+   "C",
+   "CO"
+  ],
+  "risk": "H"
+ },
+ "r-b7-4": {
+  "m": "B7.5",
+  "box": "B7",
+  "nat": "T",
+  "g": "r-b7",
+  "why": "The reserve was deducted last year on condition that it would be paid.",
+  "calc": "Reserve deducted − paid by 30 June.",
+  "gl": "334, 335, 352",
+  "scan": "Payments from the reserve between 1 January and 30 June.",
+  "docs": "Reserve decision, bank list",
+  "as": [
+   "O"
+  ],
+  "risk": "M"
+ },
+ "r-b7-5": {
+  "m": "B7.6",
+  "box": "B7",
+  "nat": "P",
+  "g": "r-b7",
+  "why": "The deduction last year was conditional on non-cash payment.",
+  "calc": "Amounts from VND 5 million paid in cash.",
+  "gl": "331, 111",
+  "scan": "331 debits with 111 credits relating to last year's invoices.",
+  "docs": "Cash voucher, invoice",
+  "as": [
+   "O"
+  ],
+  "risk": "M"
+ },
+ "r-b7-6": {
+  "m": "B7.7",
+  "box": "B7",
+  "nat": "P",
+  "g": "r-b7",
+  "why": "Net book value becomes other income, then is depreciated again as an expense.",
+  "calc": "Net book value at transfer.",
+  "gl": "356, 211, 711",
+  "scan": "Assets with source 356.",
+  "docs": "Transfer decision, register",
+  "as": [
+   "CL"
+  ],
+  "risk": "L"
+ },
+ "r-b7-qt": {
+  "m": "B7.8",
+  "box": "B7",
+  "nat": "P",
+  "g": "r-b7",
+  "why": "Goods received free are often only tracked off the ledger.",
+  "calc": "Equivalent value on receipt.",
+  "gl": "711, 515, 152, 156, 211",
+  "scan": "Ask purchasing for free goods and supplier support. Look at zero-price receipts in the stock system.",
+  "docs": "Supplier letters, credit notes, delivery notes",
+  "as": [
+   "C",
+   "V"
+  ],
+  "risk": "M"
+ },
+ "r-b7-thue": {
+  "m": "B7.9",
+  "box": "B7",
+  "nat": "P",
+  "g": "r-b7",
+  "why": "A refund receivable may sit in the balance sheet.",
+  "calc": "Refund for prior-year goods not in income.",
+  "gl": "3333, 138, 711, 632",
+  "scan": "Customs refund decisions by date and by year of the import.",
+  "docs": "Refund decision, customs declarations",
+  "as": [
+   "C",
+   "CO"
+  ],
+  "risk": "M"
+ },
+ "r-b7-bt": {
+  "m": "B7.10",
+  "box": "B7",
+  "nat": "E",
+  "g": "r-b7",
+  "why": "Loss and compensation fall in two years.",
+  "calc": "Compensation not yet in income.",
+  "gl": "138, 711, 811",
+  "scan": "Insurance claims open at year end.",
+  "docs": "Claim file, settlement letter",
+  "as": [
+   "C",
+   "CO"
+  ],
+  "risk": "M"
+ },
+ "r-b7-von": {
+  "m": "B7.11",
+  "box": "B7",
+  "nat": "P",
+  "g": "r-b7",
+  "why": "Depends on where the premium goes.",
+  "calc": "Premium distributed to the enterprise as a member.",
+  "gl": "411, 515, 711",
+  "scan": "Changes in members and capital during the year.",
+  "docs": "Members' resolution, registration change",
+  "as": [
+   "CL",
+   "C"
+  ],
+  "risk": "L"
+ },
+ "r-b7-cn": {
+  "m": "B7.12",
+  "box": "B7",
+  "nat": "P",
+  "g": "r-b7",
+  "why": "Price may be recorded net, late, or below market.",
+  "calc": "Transfer price − cost − transfer expense, less income recorded.",
+  "gl": "221, 222, 228, 515, 711",
+  "scan": "Movements of investments against contracts and registration dates.",
+  "docs": "Transfer contract, payment, valuation",
+  "as": [
+   "C",
+   "V",
+   "CO"
+  ],
+  "risk": "H"
+ },
+ "r-b7-dd": {
+  "m": "B7.13",
+  "box": "B7",
+  "nat": "P",
+  "g": "r-b7",
+  "why": "Support may be credited to equity or netted against assets.",
+  "calc": "Support − relocation cost − net book value − income recorded.",
+  "gl": "711, 811, 211, 338",
+  "scan": "Decisions on land recovery and support.",
+  "docs": "Decision, cost file",
+  "as": [
+   "C",
+   "CL"
+  ],
+  "risk": "L"
+ },
+ "r-b7-pl": {
+  "m": "B7.14",
+  "box": "B7",
+  "nat": "P",
+  "g": "r-b7",
+  "why": "Small cash sales outside the sales system.",
+  "calc": "Quantity of scrap × selling price − income recorded.",
+  "gl": "711, 111, 154, 152",
+  "scan": "Compare production scrap rate with quantities sold and waste contractor records.",
+  "docs": "Weighing slips, contracts, invoices",
+  "as": [
+   "C"
+  ],
+  "risk": "M"
+ },
+ "r-b7-xd": {
+  "m": "B7.15",
+  "box": "B7",
+  "nat": "T",
+  "g": "r-b7",
+  "why": "Pair of the percentage-of-completion and meter-reading cases.",
+  "calc": "Cost recorded for the revenue excluded in B12.",
+  "gl": "632, 154",
+  "scan": "Use the same project list as for B12.",
+  "docs": "Project cost sheet",
+  "as": [
+   "CO"
+  ],
+  "risk": "M"
+ },
+ "r-b7-ln": {
+  "m": "B7.16",
+  "box": "B7",
+  "nat": "P",
+  "g": "r-b7",
+  "why": "Only after-tax distributions are exempt.",
+  "calc": "Pre-tax share received but not in income.",
+  "gl": "515, 138",
+  "scan": "Read the distribution notice: before or after CIT?",
+  "docs": "Notice, investee's CIT return",
+  "as": [
+   "CL",
+   "C"
+  ],
+  "risk": "M"
+ },
+ "r-b9-1": {
+  "m": "B9.1",
+  "box": "B9",
+  "nat": "T",
+  "g": "r-b9",
+  "why": "Reversal of last year's B2.",
+  "calc": "Part of last year's B2 recorded in this year's 511.",
+  "gl": "511, 3387",
+  "scan": "Roll forward last year's B2 schedule line by line.",
+  "docs": "Prior-year return, schedule",
+  "as": [
+   "O",
+   "CO"
+  ],
+  "risk": "H"
+ },
+ "r-b9-2": {
+  "m": "B9.2",
+  "box": "B9",
+  "nat": "T",
+  "g": "r-b9",
+  "why": "The books recorded the deduction last year, tax accepts it this year with the adjusting invoice.",
+  "calc": "Discounts added back in last year's B2 and invoiced this year.",
+  "gl": "521, 3387",
+  "scan": "Adjusting invoices dated this year that refer to last year's sales.",
+  "docs": "Adjusting invoice, list",
+  "as": [
+   "CO"
+  ],
+  "risk": "M"
+ },
+ "r-b10-1": {
+  "m": "B10.1",
+  "box": "B10",
+  "nat": "T",
+  "g": "r-b10",
+  "why": "Matching.",
+  "calc": "Cost of goods or services in B2 not yet in the books.",
+  "gl": "157, 154, 155",
+  "scan": "For every B2 line ask: where is the cost now, in stock, in progress or in expense?",
+  "docs": "Cost sheet",
+  "as": [
+   "C",
+   "CO"
+  ],
+  "risk": "H"
+ },
+ "r-b10-2": {
+  "m": "B10.2",
+  "box": "B10",
+  "nat": "T",
+  "g": "r-b10",
+  "why": "Used with one-off rent, prepaid services and real estate.",
+  "calc": "Expected cost × revenue taxed ÷ total contract revenue.",
+  "gl": "335, 632",
+  "scan": "Compare estimate with actual cost each year.",
+  "docs": "Budget, contracts, actual cost at the end",
+  "as": [
+   "V"
+  ],
+  "risk": "M"
+ },
+ "r-b11-1": {
+  "m": "B11.1",
+  "box": "B11",
+  "nat": "T",
+  "g": "r-b11",
+  "why": "Unused room this year absorbs old excess.",
+  "calc": "min(cap − net interest this year, excess brought forward still within 5 years). Use the oldest first.",
+  "gl": "Off-ledger schedule",
+  "scan": "Tie to prior returns and appendices, by year.",
+  "docs": "Prior-year returns, appendix, schedule",
+  "as": [
+   "E",
+   "A"
+  ],
+  "risk": "M"
+ },
+ "r-b12a": {
+  "m": "B12a",
+  "box": "B12",
+  "nat": "P",
+  "g": "r-b12",
+  "why": "Tax allows more than the books.",
+  "calc": "Actual R&D cost × additional rate, up to 200% in total. The enterprise must not make a loss after this deduction. Exclude amounts from the S&T Fund or other sources.",
+  "gl": "642, 627, 154",
+  "scan": "Tag R&D projects in cost centres and keep them apart from routine quality work.",
+  "docs": "Project file, budget, results, cost ledger by project",
+  "as": [
+   "O",
+   "CL"
+  ],
+  "risk": "H"
+ },
+ "r-b12-1": {
+  "m": "B12.1",
+  "box": "B12",
+  "rev": "B7",
+  "nat": "T",
+  "g": "r-b12",
+  "why": "Gain not yet earned for tax. Gains on payables stay taxable.",
+  "calc": "Revaluation gain on 111, 112, 113, 131, 138, 128.",
+  "gl": "515, 111, 112, 131",
+  "scan": "Same file as the loss case, by balance account.",
+  "docs": "Balance list by currency and rate",
+  "as": [
+   "A",
+   "CL"
+  ],
+  "risk": "H"
+ },
+ "r-b12-2": {
+  "m": "B12.2",
+  "box": "B12",
+  "nat": "T",
+  "g": "r-b12",
+  "why": "The books show income or lower expense for an amount taxed earlier.",
+  "calc": "Fall in the disallowed balance: opening − closing.",
+  "gl": "229, 352, 632, 642, 635",
+  "scan": "Provision movement table: opening, charge, use, release, closing, with the disallowed column beside it.",
+  "docs": "Prior-year returns showing the add-back",
+  "as": [
+   "O",
+   "A"
+  ],
+  "risk": "H",
+  "trap": "Only the part disallowed earlier may be deducted. A provision that was allowed must be taxed on release."
+ },
+ "r-b12-6": {
+  "m": "B12.3",
+  "box": "B12",
+  "nat": "T",
+  "g": "r-b12",
+  "why": "The cost becomes deductible when the file is complete.",
+  "calc": "Opening disallowed accrual with valid invoices this year.",
+  "gl": "335, 331",
+  "scan": "Match debits of 335 this year with invoices, by line of last year's schedule.",
+  "docs": "Prior-year schedule, invoices, payment",
+  "as": [
+   "O",
+   "C"
+  ],
+  "risk": "H"
+ },
+ "r-b12-5": {
+  "m": "B12.4",
+  "box": "B12",
+  "nat": "T",
+  "g": "r-b12",
+  "why": "Payment cures the condition.",
+  "calc": "Opening disallowed salaries paid this year.",
+  "gl": "334, 335, 112",
+  "scan": "Bank lists after last year's filing date.",
+  "docs": "Prior-year return, bank list",
+  "as": [
+   "O",
+   "C"
+  ],
+  "risk": "H"
+ },
+ "r-b12-3": {
+  "m": "B12.5",
+  "box": "B12",
+  "nat": "T",
+  "g": "r-b12",
+  "why": "Mirror of last year's B4.",
+  "calc": "Opening excluded loss settled this year.",
+  "gl": "635, 515",
+  "scan": "Prior-year FX schedule.",
+  "docs": "Prior-year schedule, bank advice",
+  "as": [
+   "C",
+   "CO"
+  ],
+  "risk": "M"
+ },
+ "r-b12-7": {
+  "m": "B12.6",
+  "box": "B12",
+  "rev": "B7",
+  "nat": "T",
+  "g": "r-b12",
+  "why": "Either a reversal of earlier disallowed depreciation, or a longer book life.",
+  "calc": "Tax schedule charge − book charge, asset by asset.",
+  "gl": "214",
+  "scan": "Keep a second register for tax: cost, life, start, charge, accumulated, disallowed to date.",
+  "docs": "Tax register, method notice, prior returns",
+  "as": [
+   "A",
+   "V"
+  ],
+  "risk": "H",
+  "trap": "Claiming depreciation not recorded in the books is often challenged. Agree the position and keep written support before using this line."
+ },
+ "r-b12-8": {
+  "m": "B12.7",
+  "box": "B12",
+  "rev": "B2",
+  "nat": "T",
+  "g": "r-b12",
+  "why": "Percentage of completion, unbilled electricity and water, estimated revenue at year end.",
+  "calc": "Accrued revenue not yet accepted or metered. Put the cost in B7.",
+  "gl": "337, 511, 131, 138",
+  "scan": "Filter 511 entries on 31 December without an invoice number.",
+  "docs": "Progress report, acceptance minutes next year, meter reading",
+  "as": [
+   "CO",
+   "O"
+  ],
+  "risk": "H"
+ },
+ "r-b12-11": {
+  "m": "B12.8",
+  "box": "B12",
+  "nat": "T",
+  "g": "r-b12",
+  "why": "The books charge the cost to the provision, so expense shows nothing this year.",
+  "calc": "Actual cost charged to 352, up to the amount disallowed earlier.",
+  "gl": "352, 331",
+  "scan": "352 debits with contractors.",
+  "docs": "Lease clause, minutes, invoice, bank transfer",
+  "as": [
+   "O"
+  ],
+  "risk": "M"
+ },
+ "r-b12-4": {
+  "m": "B12.9",
+  "box": "B12",
+  "nat": "E",
+  "g": "r-b12",
+  "why": "Some items reduce taxable income by rule even without a book entry.",
+  "calc": "Amount allowed by the specific rule.",
+  "gl": "Off-ledger schedule",
+  "scan": "Contributed land amortisation, spreading of gains, BOT interest allocation.",
+  "docs": "Rule, calculation",
+  "as": [
+   "C",
+   "A"
+  ],
+  "risk": "M"
+ },
+ "r-b12-bt": {
+  "m": "B12.10",
+  "box": "B12",
+  "nat": "E",
+  "g": "r-b12",
+  "why": "For example, an expired accrual or an unidentified payable already added in B7 and released to 711 this year.",
+  "calc": "Book income matching a prior B7.",
+  "gl": "711, 335, 338",
+  "scan": "Match 711 with prior B7 schedules.",
+  "docs": "Prior-year returns",
+  "as": [
+   "O"
+  ],
+  "risk": "M"
+ },
+ "r-c2-1": {
+  "m": "C2",
+  "box": "C2",
+  "nat": "P",
+  "g": "r-c2",
+  "why": "Already taxed at the investee.",
+  "calc": "Amount in 515, less directly related cost.",
+  "gl": "515, 138",
+  "scan": "Filter dividends. Split domestic and foreign.",
+  "docs": "Distribution notice, investee registration",
+  "as": [
+   "CL",
+   "O"
+  ],
+  "risk": "M",
+  "trap": "Declare it once: C2, not B12. Foreign dividends are not in this group."
+ },
+ "r-c2-2": {
+  "m": "C2",
+  "box": "C2",
+  "nat": "P",
+  "g": "r-c2",
+  "why": "Sector, project or technology based.",
+  "calc": "Exempt revenue − related expenses.",
+  "gl": "511, 711 by segment",
+  "scan": "Check conditions and time limits by group.",
+  "docs": "Condition file, segment accounts",
+  "as": [
+   "CL",
+   "A"
+  ],
+  "risk": "M"
+ },
+ "r-c3a": {
+  "m": "C3a",
+  "box": "C3a",
+  "nat": "T",
+  "g": "r-c3",
+  "why": "Not a difference between books and tax. It uses tax losses of earlier returns.",
+  "calc": "min(taxable income after exempt income, unexpired losses), oldest first.",
+  "gl": "Off-ledger schedule",
+  "scan": "Tie each year to the filed return and to audit minutes.",
+  "docs": "Returns, audit decisions, loss schedule",
+  "as": [
+   "E",
+   "A",
+   "V"
+  ],
+  "risk": "H",
+  "trap": "The loss of 421 in the balance sheet is not the tax loss."
+ },
+ "r-c3b": {
+  "m": "C3b, D2",
+  "box": "C3b, D2",
+  "nat": "E",
+  "g": "r-c3",
+  "why": "Offset has limits by type of income.",
+  "calc": "Loss that may be offset against non-incentivised income.",
+  "gl": "Segment result",
+  "scan": "Segment profit: ordinary, incentivised, real estate, mineral, overseas.",
+  "docs": "Segment table",
+  "as": [
+   "CL",
+   "A"
+  ],
+  "risk": "M"
+ },
+ "r-c5-1": {
+  "m": "C5, D4",
+  "box": "C5, D4",
+  "nat": "P",
+  "g": "r-c5",
+  "why": "Deducted from assessable income, not recorded again as an expense.",
+  "calc": "Up to 20% of assessable income.",
+  "gl": "356, 418",
+  "scan": "Check use of earlier appropriations within the time limit.",
+  "docs": "Fund rules, decision, usage report",
+  "as": [
+   "A",
+   "CL"
+  ],
+  "risk": "M",
+  "trap": "Appropriations not used, or used for the wrong purpose, lead to E5 and E6."
+ },
+ "r-c9-1": {
+  "m": "C7, C8",
+  "box": "C7, C8",
+  "nat": "P",
+  "g": "r-c9",
+  "why": "Based on revenue of the preceding period and on group links.",
+  "calc": "Total revenue of the preceding tax period; then exclude income that must take 20%.",
+  "gl": "511, 515, 711",
+  "scan": "Check group ownership before using 15% or 17%.",
+  "docs": "Prior-year return, ownership chart",
+  "as": [
+   "A",
+   "CL"
+  ],
+  "risk": "H"
+ },
+ "r-c10-1": {
+  "m": "C10 to C13",
+  "box": "C10 to C13",
+  "nat": "P",
+  "g": "r-c10",
+  "why": "Only income meeting the conditions, accounted for separately.",
+  "calc": "C11 = incentivised income × (standard rate − preferential rate). C12, C13 on the tax at the preferential rate.",
+  "gl": "Segment result",
+  "scan": "Remove other income, disposals, exchange and interest that do not belong to the project.",
+  "docs": "Investment certificate, conditions checklist, first revenue and first profit years",
+  "as": [
+   "CL",
+   "A",
+   "O"
+  ],
+  "risk": "H",
+  "trap": "An adjustment in B4 may belong to incentivised or ordinary income. Allocate it, do not put all of it in one segment."
+ },
+ "r-c15-1": {
+  "m": "C15",
+  "box": "C15",
+  "nat": "P",
+  "g": "r-c15",
+  "why": "Temporary measure.",
+  "calc": "30% × tax payable after incentives.",
+  "gl": "511, 515, 711",
+  "scan": "Total revenue of all branches; check divisions and separations.",
+  "docs": "Revenue table",
+  "as": [
+   "A"
+  ],
+  "risk": "M"
+ },
+ "r-c16-1": {
+  "m": "C14, C16",
+  "box": "C14, C16",
+  "nat": "P",
+  "g": "r-c16",
+  "why": "Avoids double taxation.",
+  "calc": "min(foreign tax, Vietnamese tax on the same income).",
+  "gl": "8211, 3334",
+  "scan": "Tie to B5.",
+  "docs": "Foreign tax certificate, treaty notice",
+  "as": [
+   "O",
+   "A"
+  ],
+  "risk": "M"
+ },
+ "r-d-1": {
+  "m": "D1 to D8",
+  "box": "D1 to D8",
+  "nat": "P",
+  "g": "r-d",
+  "why": "Own section, own losses, no 15% or 17% rates.",
+  "calc": "Taxable income of real estate (B15) − losses (D2) − fund (D4), × 20%.",
+  "gl": "5117, 632, 217, 1557",
+  "scan": "Sales by project: contract, handover date, revenue, land cost, construction cost.",
+  "docs": "Contracts, handover minutes, land documents, cost allocation by floor area",
+  "as": [
+   "CO",
+   "CL",
+   "V"
+  ],
+  "risk": "H"
+ },
+ "r-e5-1": {
+  "m": "E5, E6",
+  "box": "E5, E6",
+  "nat": "P",
+  "g": "r-e5",
+  "why": "The deduction is taken back, with interest.",
+  "calc": "Tax on the amount recovered, plus interest under the rules.",
+  "gl": "356, 3334",
+  "scan": "Fund movement by year of appropriation.",
+  "docs": "Fund report",
+  "as": [
+   "C",
+   "A"
+  ],
+  "risk": "M"
+ },
+ "r-g-1": {
+  "m": "G1 to G5",
+  "box": "G1 to G5",
+  "nat": "P",
+  "g": "r-g",
+  "why": "Payment, not calculation, but part of every review.",
+  "calc": "Shortfall = 80% × annual CIT − provisional CIT paid by the fourth quarter deadline.",
+  "gl": "3334, 112",
+  "scan": "Tie payment slips to the tax authority's ledger by period and sub-item.",
+  "docs": "Payment slips, tax account statement",
+  "as": [
+   "E",
+   "C"
+  ],
+  "risk": "H"
+ }
+}

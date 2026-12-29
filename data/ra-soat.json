@@ -1,0 +1,1816 @@
+{
+ "buoc": [
+  {
+   "ten": "Understand the business and the tax profile",
+   "vi": "Hiểu doanh nghiệp và hồ sơ thuế",
+   "muc": "Know which rules can apply before opening the ledger.",
+   "lam": [
+    "Registration, charter capital schedule, ownership, related parties, branches.",
+    "Investment certificates, incentives, first revenue year and first profit year.",
+    "Prior returns, audit decisions, loss and timing schedules.",
+    "Contracts with unusual clauses: BCC, leases, loyalty, bill-and-hold, overseas."
+   ],
+   "kq": "A one-page tax profile and a list of cases that cannot apply",
+   "ca": [
+    "r-c10-1",
+    "r-c9-1",
+    "r-b6-1",
+    "r-b2-bcc"
+   ]
+  },
+  {
+   "ten": "Tie the ledger together",
+   "vi": "Đối chiếu số liệu gốc",
+   "muc": "Tax work on a trial balance that does not tie is wasted.",
+   "lam": [
+    "Trial balance = general ledger = sub-ledgers = financial statements.",
+    "A1 = profit before tax in the audited statements. List late audit entries.",
+    "Opening balances = last year's closing balances.",
+    "Group reporting to local books: a bridge for each difference."
+   ],
+   "kq": "Signed-off A1 and a reconciliation file",
+   "ca": []
+  },
+  {
+   "ten": "Roll forward last year",
+   "vi": "Cuộn số chênh lệch năm trước",
+   "muc": "Half of the timing items are found here, not in this year's ledger.",
+   "lam": [
+    "For each timing item: opening disallowed, reversed, new, closing disallowed.",
+    "Mark items that must reverse this year: accruals, provisions, unpaid salary, exchange, B2 revenue.",
+    "Interest and losses by year, with expiry dates."
+   ],
+   "kq": "Timing table with four columns for every item",
+   "ca": [
+    "r-b12-2",
+    "r-b12-6",
+    "r-b12-5",
+    "r-b12-3",
+    "r-b7-3",
+    "r-b9-1",
+    "r-b3-1",
+    "r-b11-1",
+    "r-c3a"
+   ]
+  },
+  {
+   "ten": "Analyse before sampling",
+   "vi": "Phân tích trước khi chọn mẫu",
+   "muc": "Let the numbers show where to look.",
+   "lam": [
+    "Compare by month, by year and with revenue: margin, 641, 642, 627, 635, 811.",
+    "Unit economics: revenue per employee, power per tonne, fuel per km.",
+    "Set a threshold. Read everything above it and sample below it."
+   ],
+   "kq": "List of unusual accounts and months",
+   "ca": []
+  },
+  {
+   "ten": "Screen the ledger account by account",
+   "vi": "Lọc sổ theo từng tài khoản",
+   "muc": "Find every candidate for adjustment.",
+   "lam": [
+    "Use the Ledger tab: filters, keywords and red flags per account.",
+    "Always look at the offset account, the text and the posting date.",
+    "Pivot first, then read."
+   ],
+   "kq": "Candidate list with amount, account and case",
+   "ca": []
+  },
+  {
+   "ten": "Test documents",
+   "vi": "Kiểm tra chứng từ",
+   "muc": "Turn a candidate into a conclusion.",
+   "lam": [
+    "Expense: contract, delivery or acceptance, invoice, payment, purpose.",
+    "Read the substance of the contract, not only the invoice.",
+    "For each failure decide: can it be cured before filing?"
+   ],
+   "kq": "Deductible, not deductible, or curable by a date",
+   "ca": [
+    "r-b4-1",
+    "r-b4-1b",
+    "r-b4-1c",
+    "r-b4-0"
+   ]
+  },
+  {
+   "ten": "Test completeness of income",
+   "vi": "Kiểm tra tính đầy đủ của thu nhập",
+   "muc": "Missing income leaves no trace in the income ledger, so start outside it.",
+   "lam": [
+    "From delivery notes, contracts, customs, bank credits and scrap records to the ledger.",
+    "Reconcile CIT revenue with VAT revenue and e-invoices.",
+    "Old payables, deposits, credit balances of customers."
+   ],
+   "kq": "B2 and B7 list with matching costs",
+   "ca": [
+    "r-b2-1",
+    "r-b2-xk",
+    "r-b2-xd",
+    "r-b7-2",
+    "r-b7-qt",
+    "r-b7-pl"
+   ]
+  },
+  {
+   "ten": "Compute caps and formula items",
+   "vi": "Tính các khoản có mức khống chế",
+   "muc": "These items need a calculation, not a judgement.",
+   "lam": [
+    "Welfare, pension, uniforms, salary reserve.",
+    "Depreciation and cars.",
+    "Provisions by type.",
+    "Interest: capital shortfall first, then rate limit, then 30% EBITDA."
+   ],
+   "kq": "One schedule per cap",
+   "ca": [
+    "r-b4-4d",
+    "r-b4-4dd",
+    "r-b4-8dd",
+    "r-b4-8c",
+    "r-b4-6e1",
+    "r-b4-5n",
+    "r-b4-9",
+    "r-b4-10",
+    "r-b4-30"
+   ]
+  },
+  {
+   "ten": "Classify: permanent or timing, and which box",
+   "vi": "Phân loại vĩnh viễn hay tạm thời, và chỉ tiêu",
+   "muc": "The box and next year's work depend on this.",
+   "lam": [
+    "Ask: will it reverse in a later year? If yes, it goes into the timing table.",
+    "Pair the entries: B2 with B10, B9 with B3, B12 with B7.",
+    "Allocate each item to ordinary, incentivised or real estate income."
+   ],
+   "kq": "Adjustment list ready for the return",
+   "ca": [
+    "r-c10-1",
+    "r-b10-1",
+    "r-b7-xd"
+   ]
+  },
+  {
+   "ten": "Complete the return",
+   "vi": "Lập tờ khai",
+   "muc": "Move from taxable income to tax payable.",
+   "lam": [
+    "Exempt income, losses, S&T Fund, rate, incentives, 30% reduction, foreign tax.",
+    "Appendices: results, incentives, losses, related parties.",
+    "Check formula links between form and appendices."
+   ],
+   "kq": "Draft Form 03/TNDN",
+   "ca": [
+    "r-c2-1",
+    "r-c3a",
+    "r-c5-1",
+    "r-c9-1",
+    "r-c15-1",
+    "r-c16-1"
+   ]
+  },
+  {
+   "ten": "Challenge the result",
+   "vi": "Phản biện kết quả",
+   "muc": "Review as a tax auditor would.",
+   "lam": [
+    "Explain the effective tax rate: 20% ± permanent items = actual rate.",
+    "Deferred tax = closing timing differences × rate.",
+    "For each case in the library: adjusted, no issue, or not applicable. No blanks.",
+    "What would a tax officer ask first?"
+   ],
+   "kq": "Effective tax rate reconciliation and a completed case checklist",
+   "ca": []
+  },
+  {
+   "ten": "Pay, document and carry forward",
+   "vi": "Nộp thuế, lưu hồ sơ, chuyển năm sau",
+   "muc": "Protect the position.",
+   "lam": [
+    "80% provisional test, payment, late interest.",
+    "File by adjustment: rule, calculation, evidence, reviewer.",
+    "Risk log for positions not adjusted: amount, tax, interest, possible fine.",
+    "Save the closing timing table as next year's opening."
+   ],
+   "kq": "Permanent file and opening schedule for next year",
+   "ca": [
+    "r-g-1"
+   ]
+  }
+ ],
+ "soCai": [
+  {
+   "tk": "111, 112",
+   "ten": "Cash and bank",
+   "vi": "Tiền",
+   "nhom": "Assets",
+   "loc": [
+    "Group 111 credits by payee and day; flag totals from VND 5 million.",
+    "Compare the year-end cash balance with interest-bearing loans at the same date.",
+    "Foreign currency accounts: separate revaluation from settlement differences."
+   ],
+   "co": [
+    "Large cash balance on paper while the company borrows",
+    "Cash paid to companies",
+    "Negative daily balance"
+   ],
+   "ca": [
+    "r-b4-1b",
+    "r-b7-5",
+    "r-b4-9",
+    "r-b4-16",
+    "r-b12-1",
+    "r-b7-pl"
+   ]
+  },
+  {
+   "tk": "121, 128, 221, 222, 228",
+   "ten": "Investments and loans granted",
+   "vi": "Đầu tư, cho vay",
+   "nhom": "Assets",
+   "loc": [
+    "Movement table: opening, additions, disposals, closing, against contracts.",
+    "Loans to related parties without interest.",
+    "Provision by investment."
+   ],
+   "co": [
+    "Disposal at cost",
+    "Investment paid with assets"
+   ],
+   "ca": [
+    "r-b7-cn",
+    "r-b6-2",
+    "r-b7-1",
+    "r-b4-5c",
+    "r-b4-5d",
+    "r-b4-5nn",
+    "r-c2-1"
+   ]
+  },
+  {
+   "tk": "131",
+   "ten": "Trade receivables",
+   "vi": "Phải thu khách hàng",
+   "nhom": "Assets",
+   "loc": [
+    "Age by original due date, ignoring extensions.",
+    "Credit balances: goods delivered but revenue not recorded?",
+    "Credits without cash: offsets, write-offs, discounts."
+   ],
+   "co": [
+    "Old credit balance",
+    "Debit and credit with the same customer"
+   ],
+   "ca": [
+    "r-b4-5n",
+    "r-b4-5nk",
+    "r-b2-1",
+    "r-b2-gg",
+    "r-b7-2",
+    "r-b4-16"
+   ]
+  },
+  {
+   "tk": "133",
+   "ten": "Input VAT",
+   "vi": "Thuế GTGT đầu vào",
+   "nhom": "Assets",
+   "loc": [
+    "Tie to the VAT return.",
+    "List credits with an expense offset and tag the reason."
+   ],
+   "co": [
+    "VAT moved to 642 or 811 at year end"
+   ],
+   "ca": [
+    "r-b4-12",
+    "r-b4-1b",
+    "r-b4-6e1"
+   ]
+  },
+  {
+   "tk": "136, 138, 141",
+   "ten": "Other receivables and advances",
+   "vi": "Phải thu khác, tạm ứng",
+   "nhom": "Assets",
+   "loc": [
+    "Related-party balances without interest.",
+    "Shortages awaiting settlement in 1381.",
+    "Advances open for more than 3 months.",
+    "Dividends, refunds and claims receivable."
+   ],
+   "co": [
+    "Advances to directors",
+    "1388 with owners matching unpaid capital"
+   ],
+   "ca": [
+    "r-b6-2",
+    "r-b4-htk",
+    "r-b4-1e",
+    "r-b7-bt",
+    "r-b7-thue",
+    "r-b4-9"
+   ]
+  },
+  {
+   "tk": "151 to 158",
+   "ten": "Inventory",
+   "vi": "Hàng tồn kho",
+   "nhom": "Assets",
+   "loc": [
+    "Roll forward quantity: opening + in − out = closing, by item.",
+    "Credits with unusual offsets: 211, 334, 641, 642, 811, 1381.",
+    "157 at year end: is it already sold?",
+    "Items sold after year end below cost."
+   ],
+   "co": [
+    "Negative stock during the year",
+    "Standard cost variance left in stock",
+    "Slow items with no provision, or a flat percentage"
+   ],
+   "ca": [
+    "r-b2-1",
+    "r-b2-2",
+    "r-b4-5",
+    "r-b4-htk",
+    "r-b4-hh",
+    "r-b10-1"
+   ]
+  },
+  {
+   "tk": "154, 621, 622, 627",
+   "ten": "Production cost",
+   "vi": "Chi phí sản xuất",
+   "nhom": "Assets",
+   "loc": [
+    "Cost per unit by month; explain peaks.",
+    "Actual usage against the bill of materials.",
+    "Construction: 154 per project against accepted volume.",
+    "Fixed overhead when output is below normal capacity."
+   ],
+   "co": [
+    "154 growing with no revenue",
+    "December cost entries without documents"
+   ],
+   "ca": [
+    "r-b4-hh",
+    "r-b2-xd",
+    "r-b4-23",
+    "r-b4-22",
+    "r-b7-xd"
+   ]
+  },
+  {
+   "tk": "211, 213, 214, 217",
+   "ten": "Fixed assets and depreciation",
+   "vi": "Tài sản cố định, khấu hao",
+   "nhom": "Assets",
+   "loc": [
+    "Register ties to the ledger: cost, accumulated depreciation, charge.",
+    "Recompute the charge; add columns for tax life and tax cost.",
+    "Filter: life below the statutory minimum, zero book value, cars, land, idle, no file.",
+    "Disposals: price, net book value, file."
+   ],
+   "co": [
+    "Shortened life during the year",
+    "Impairment line",
+    "Assets located at third parties"
+   ],
+   "ca": [
+    "r-b4-6",
+    "r-b4-6a",
+    "r-b4-6b",
+    "r-b4-6n",
+    "r-b4-6dd",
+    "r-b4-6e1",
+    "r-b4-6nd",
+    "r-b4-6ld",
+    "r-b4-6nha",
+    "r-b4-6sg",
+    "r-b4-6tl",
+    "r-b4-6ma",
+    "r-b12-7",
+    "r-b7-6"
+   ]
+  },
+  {
+   "tk": "229",
+   "ten": "Provisions for assets",
+   "vi": "Dự phòng tổn thất tài sản",
+   "nhom": "Assets",
+   "loc": [
+    "Movement table for each type with the disallowed column beside it.",
+    "Tie the use of the provision to write-off files."
+   ],
+   "co": [
+    "Provision unchanged for years",
+    "Ageing-only method"
+   ],
+   "ca": [
+    "r-b4-5",
+    "r-b4-5n",
+    "r-b4-5c",
+    "r-b4-5d",
+    "r-b4-5nn",
+    "r-b4-5sh",
+    "r-b12-2"
+   ]
+  },
+  {
+   "tk": "241, 242",
+   "ten": "Construction and prepaid cost",
+   "vi": "Xây dựng cơ bản, chi phí chờ phân bổ",
+   "nhom": "Assets",
+   "loc": [
+    "241 projects complete but not transferred.",
+    "241 credits to expense: abandoned projects.",
+    "242: start, end, months charged, 3-year limit."
+   ],
+   "co": [
+    "Interest not capitalised",
+    "Golf cards, brand rights in 242"
+   ],
+   "ca": [
+    "r-b4-18",
+    "r-b4-9v",
+    "r-b4-da",
+    "r-b4-15",
+    "r-b4-15g",
+    "r-b4-8l",
+    "r-b4-thue"
+   ]
+  },
+  {
+   "tk": "331",
+   "ten": "Trade payables",
+   "vi": "Phải trả người bán",
+   "nhom": "Liabilities",
+   "loc": [
+    "Debit balances: advances with no goods, or paid without invoices.",
+    "Items unpaid for more than a year; supplier status.",
+    "New suppliers in December."
+   ],
+   "co": [
+    "No movement for 2 years",
+    "Supplier closed"
+   ],
+   "ca": [
+    "r-b4-1",
+    "r-b4-1c",
+    "r-b4-1g",
+    "r-b7-2",
+    "r-b7-5"
+   ]
+  },
+  {
+   "tk": "333, 3334",
+   "ten": "Taxes payable",
+   "vi": "Thuế phải nộp",
+   "nhom": "Liabilities",
+   "loc": [
+    "Tie to the tax authority's ledger by sub-item.",
+    "Separate fines and late interest.",
+    "Prior-year tax found by audit must not sit in this year's expense."
+   ],
+   "co": [
+    "PIT or FCT expensed"
+   ],
+   "ca": [
+    "r-b4-2",
+    "r-b4-12p",
+    "r-b4-12c",
+    "r-g-1",
+    "r-b7-thue"
+   ]
+  },
+  {
+   "tk": "334, 338",
+   "ten": "Payroll and other payables",
+   "vi": "Phải trả người lao động, phải trả khác",
+   "nhom": "Liabilities",
+   "loc": [
+    "Closing balance against bank payments up to the filing deadline.",
+    "Payroll by pay code against the policy.",
+    "338 old balances, deposits, collections on behalf."
+   ],
+   "co": [
+    "Round-sum accrual without names",
+    "Employees in two companies"
+   ],
+   "ca": [
+    "r-b4-8a",
+    "r-b4-8c",
+    "r-b4-8b",
+    "r-b4-8nn",
+    "r-b4-8d",
+    "r-b7-4",
+    "r-b12-5",
+    "r-b7-2"
+   ]
+  },
+  {
+   "tk": "3387",
+   "ten": "Deferred revenue",
+   "vi": "Doanh thu chờ phân bổ",
+   "nhom": "Liabilities",
+   "loc": [
+    "By contract: cash received, term, released, taxed.",
+    "Is the service already delivered?"
+   ],
+   "co": [
+    "Balance with no contract"
+   ],
+   "ca": [
+    "r-b2-3",
+    "r-b2-hl",
+    "r-b2-tl",
+    "r-b9-1"
+   ]
+  },
+  {
+   "tk": "335, 352",
+   "ten": "Accruals and provisions for liabilities",
+   "vi": "Chi phí phải trả, dự phòng phải trả",
+   "nhom": "Liabilities",
+   "loc": [
+    "Line by line: basis, invoice by filing date, prior-year status.",
+    "Four columns: book opening, disallowed opening, book closing, disallowed closing.",
+    "Lines older than 12 months."
+   ],
+   "co": [
+    "Plug figures",
+    "Reversal netted with a new accrual"
+   ],
+   "ca": [
+    "r-b4-7",
+    "r-b12-6",
+    "r-b7-tt",
+    "r-b4-5bh",
+    "r-b4-5k",
+    "r-b4-hn",
+    "r-b4-8tc",
+    "r-b12-11",
+    "r-b10-2"
+   ]
+  },
+  {
+   "tk": "341, 635 interest",
+   "ten": "Loans and interest",
+   "vi": "Vay, chi phí lãi vay",
+   "nhom": "Liabilities",
+   "loc": [
+    "Lender list: bank, company, individual, related party.",
+    "Interest = average balance × rate; investigate gaps.",
+    "Purpose of the loan against its use."
+   ],
+   "co": [
+    "Borrowing to lend without interest",
+    "Interest to individuals without PIT"
+   ],
+   "ca": [
+    "r-b4-30",
+    "r-b4-9",
+    "r-b4-10",
+    "r-b4-9v",
+    "r-b11-1",
+    "r-b6-2"
+   ]
+  },
+  {
+   "tk": "356, 353",
+   "ten": "S&T Fund and welfare fund",
+   "vi": "Quỹ KH&CN, quỹ phúc lợi",
+   "nhom": "Liabilities",
+   "loc": [
+    "Appropriation by year and usage.",
+    "Is fund spending also in expense?"
+   ],
+   "co": [
+    "Unused appropriation near the time limit"
+   ],
+   "ca": [
+    "r-c5-1",
+    "r-e5-1",
+    "r-b4-3",
+    "r-b7-6",
+    "r-b4-4d"
+   ]
+  },
+  {
+   "tk": "411, 412, 413, 421",
+   "ten": "Equity",
+   "vi": "Vốn chủ sở hữu",
+   "nhom": "Liabilities",
+   "loc": [
+    "Capital paid in against the charter schedule, by date.",
+    "Direct entries to 421: prior-year income or cost outside this year's profit.",
+    "412 and 413 closing balances."
+   ],
+   "co": [
+    "Prior-year items booked in 421",
+    "Premium distributed"
+   ],
+   "ca": [
+    "r-b4-9",
+    "r-b7-von",
+    "r-b7-1",
+    "r-b4-ky",
+    "r-c3a",
+    "r-b4-19"
+   ]
+  },
+  {
+   "tk": "511, 521",
+   "ten": "Revenue and deductions",
+   "vi": "Doanh thu, giảm trừ doanh thu",
+   "nhom": "Income and expense",
+   "loc": [
+    "Monthly revenue against the VAT return, explain each gap.",
+    "Invoice sequence and dates 15 days around year end.",
+    "Sales below cost, sales with no cost, customers with zero price.",
+    "521 by customer against policy."
+   ],
+   "co": [
+    "Entries on 31 December without invoice number",
+    "Debits on 511"
+   ],
+   "ca": [
+    "r-b2-1",
+    "r-b2-xk",
+    "r-b2-dat",
+    "r-b2-4",
+    "r-b2-gg",
+    "r-b2-dl",
+    "r-b2-bcc",
+    "r-b9-1",
+    "r-b9-2",
+    "r-b12-8"
+   ]
+  },
+  {
+   "tk": "515",
+   "ten": "Financial income",
+   "vi": "Doanh thu tài chính",
+   "nhom": "Income and expense",
+   "loc": [
+    "Split: deposit interest, loan interest, dividends, exchange realised, exchange unrealised, discounts, disposals.",
+    "Bank interest against bank confirmations."
+   ],
+   "co": [
+    "Net exchange figure only"
+   ],
+   "ca": [
+    "r-c2-1",
+    "r-b12-1",
+    "r-b7-3",
+    "r-b5-1",
+    "r-b7-ln",
+    "r-b4-30",
+    "r-b7-cn"
+   ]
+  },
+  {
+   "tk": "632",
+   "ten": "Cost of sales",
+   "vi": "Giá vốn hàng bán",
+   "nhom": "Income and expense",
+   "loc": [
+    "Cost ratio by product and month.",
+    "Offsets other than 155, 156, 154, 157.",
+    "Provision movement and stock differences inside 632."
+   ],
+   "co": [
+    "Cost without revenue",
+    "Year-end variance entries"
+   ],
+   "ca": [
+    "r-b3-1",
+    "r-b3-2",
+    "r-b4-22",
+    "r-b4-5",
+    "r-b4-htk",
+    "r-b10-1"
+   ]
+  },
+  {
+   "tk": "635",
+   "ten": "Financial expense",
+   "vi": "Chi phí tài chính",
+   "nhom": "Income and expense",
+   "loc": [
+    "Split: interest, exchange realised, exchange unrealised by balance account, provisions, payment discounts, issue costs."
+   ],
+   "co": [
+    "Exchange loss on capital contributions"
+   ],
+   "ca": [
+    "r-b4-30",
+    "r-b4-16",
+    "r-b12-3",
+    "r-b4-5c",
+    "r-b4-19",
+    "r-b4-thue"
+   ]
+  },
+  {
+   "tk": "641, 642",
+   "ten": "Selling and administrative expense",
+   "vi": "Chi phí bán hàng, quản lý",
+   "nhom": "Income and expense",
+   "loc": [
+    "Pivot by account, vendor and month. Read the top 20 vendors and every line from a set threshold.",
+    "Keyword search: golf, gift, fine, tuition, donation, club, party, travel, consulting, management fee.",
+    "Cash offsets, employee vendors, related parties, foreign vendors.",
+    "Expense types that rise faster than revenue."
+   ],
+   "co": [
+    "Vague text such as \"other expense\"",
+    "Consulting with no report",
+    "Costs just before year end"
+   ],
+   "ca": [
+    "r-b4-0",
+    "r-b4-1",
+    "r-b4-km",
+    "r-b4-bds",
+    "r-b4-4d",
+    "r-b4-8k",
+    "r-b4-lk",
+    "r-b4-lk1",
+    "r-b4-17",
+    "r-b4-13",
+    "r-b4-14",
+    "r-b4-1f",
+    "r-b12a"
+   ]
+  },
+  {
+   "tk": "711, 811",
+   "ten": "Other income and expense",
+   "vi": "Thu nhập khác, chi phí khác",
+   "nhom": "Income and expense",
+   "loc": [
+    "Read every line: these accounts are small and full of adjustments.",
+    "Split 811: administrative fines, contract penalties, write-offs, net book value of disposals.",
+    "711: match with prior-year B7 and with exempt income."
+   ],
+   "co": [
+    "Net presentation of disposals",
+    "Support recorded in equity"
+   ],
+   "ca": [
+    "r-b4-2",
+    "r-b4-pv",
+    "r-b4-6tl",
+    "r-b4-17",
+    "r-b7-qt",
+    "r-b7-bt",
+    "r-b7-dd",
+    "r-b12-bt",
+    "r-b7-pl"
+   ]
+  },
+  {
+   "tk": "821",
+   "ten": "CIT expense",
+   "vi": "Chi phí thuế TNDN",
+   "nhom": "Income and expense",
+   "loc": [
+    "Current CIT ties to the return. Deferred CIT ties to closing timing differences × rate.",
+    "A1 is before 821."
+   ],
+   "co": [
+    "Prior-year CIT booked in 642"
+   ],
+   "ca": [
+    "r-b4-12c",
+    "r-c9-1",
+    "r-c10-1"
+   ]
+  }
+ ],
+ "coSo": [
+  {
+   "ma": "O",
+   "ten": "Occurrence",
+   "vi": "Tính phát sinh",
+   "nghia": "The recorded transaction really happened and belongs to the entity.",
+   "thue": "Main risk for expenses: fictitious invoices, no benefit, private spending.",
+   "cach": "Vouch from the ledger to documents."
+  },
+  {
+   "ma": "C",
+   "ten": "Completeness",
+   "vi": "Tính đầy đủ",
+   "nghia": "Everything that should be recorded is recorded.",
+   "thue": "Main risk for income: unrecorded sales, scrap, free goods, old payables. Also missed reversals in B12, which overpay tax.",
+   "cach": "Trace from source documents to the ledger. Start outside the accounts."
+  },
+  {
+   "ma": "A",
+   "ten": "Accuracy",
+   "vi": "Tính chính xác",
+   "nghia": "Amounts and calculations are right.",
+   "thue": "Caps, rates, depreciation, exchange, allocation keys.",
+   "cach": "Recalculate from original data."
+  },
+  {
+   "ma": "CO",
+   "ten": "Cut-off",
+   "vi": "Tính đúng kỳ",
+   "nghia": "Recorded in the correct period.",
+   "thue": "Revenue at transfer or acceptance; expenses of other years; adjusting invoices.",
+   "cach": "Test 15 days before and after year end."
+  },
+  {
+   "ma": "CL",
+   "ten": "Classification",
+   "vi": "Phân loại",
+   "nghia": "Recorded in the right account and segment.",
+   "thue": "Fines hidden in 642, capital items in repairs, incentivised against ordinary income.",
+   "cach": "Read descriptions; pivot by offset account."
+  },
+  {
+   "ma": "E",
+   "ten": "Existence",
+   "vi": "Tính hiện hữu",
+   "nghia": "Assets and liabilities exist at the date.",
+   "thue": "Stock, fixed assets, receivables, tax losses brought forward.",
+   "cach": "Count, confirm, inspect."
+  },
+  {
+   "ma": "R",
+   "ten": "Rights and obligations",
+   "vi": "Quyền và nghĩa vụ",
+   "nghia": "The entity owns the asset or owes the liability.",
+   "thue": "Ownership is a tax condition for depreciation and provisions. Stale payables.",
+   "cach": "Title documents, confirmations."
+  },
+  {
+   "ma": "V",
+   "ten": "Valuation",
+   "vi": "Đánh giá",
+   "nghia": "Carried at the right value.",
+   "thue": "Provisions, revaluation, accruals: the main source of timing differences.",
+   "cach": "Compare the accounting method with the tax method, by item."
+  },
+  {
+   "ma": "P",
+   "ten": "Presentation",
+   "vi": "Trình bày",
+   "nghia": "Disclosed properly.",
+   "thue": "Form boxes, appendices, related-party disclosure.",
+   "cach": "Tie each box to a schedule."
+  }
+ ],
+ "doiChieu": [
+  {
+   "ten": "Revenue: CIT and VAT",
+   "x": "511 + 515 + 711 for the year",
+   "y": "Items [34] of all VAT returns + adjustments",
+   "giai": "Exports, rent in advance, internal use, financial income, disposals, foreign branches",
+   "ca": [
+    "r-b2-1",
+    "r-b2-3",
+    "r-b9-1"
+   ]
+  },
+  {
+   "ten": "Revenue and e-invoices",
+   "x": "Revenue ledger",
+   "y": "E-invoice portal export",
+   "giai": "Invoices issued late, cancelled, adjusted, or not posted",
+   "ca": [
+    "r-b2-1",
+    "r-b2-gg"
+   ]
+  },
+  {
+   "ten": "Purchases and e-invoices",
+   "x": "Expense and stock ledger",
+   "y": "Input invoice export",
+   "giai": "Expenses with no invoice; invoices never posted",
+   "ca": [
+    "r-b4-1",
+    "r-b4-1c"
+   ]
+  },
+  {
+   "ten": "Salary: CIT, PIT and social insurance",
+   "x": "Salary expense",
+   "y": "PIT finalisation income; insurance salary base",
+   "giai": "Accruals, benefits, net pay, casual staff",
+   "ca": [
+    "r-b4-8a",
+    "r-b4-8b",
+    "r-b4-12p"
+   ]
+  },
+  {
+   "ten": "Depreciation",
+   "x": "Charge in the ledger",
+   "y": "Tax register charge",
+   "giai": "Life, cars, idle, impairment, leases",
+   "ca": [
+    "r-b4-6",
+    "r-b4-6e1",
+    "r-b12-7"
+   ]
+  },
+  {
+   "ten": "Interest",
+   "x": "635 interest",
+   "y": "Average loan balance × rate",
+   "giai": "Capitalised interest, related-party loans, unpaid capital",
+   "ca": [
+    "r-b4-9",
+    "r-b4-30",
+    "r-b4-9v"
+   ]
+  },
+  {
+   "ten": "Provisions",
+   "x": "Balance sheet 229 and 352",
+   "y": "Tax provision schedule",
+   "giai": "Disallowed part, opening and closing",
+   "ca": [
+    "r-b4-5",
+    "r-b4-5n",
+    "r-b12-2"
+   ]
+  },
+  {
+   "ten": "Exchange differences",
+   "x": "515 and 635 exchange",
+   "y": "Settlement differences + revaluation by balance account",
+   "giai": "Cash and receivables against payables",
+   "ca": [
+    "r-b4-16",
+    "r-b12-1",
+    "r-b7-3"
+   ]
+  },
+  {
+   "ten": "Import value",
+   "x": "Customs declarations",
+   "y": "Stock and asset additions from imports",
+   "giai": "Free goods, goods in transit, cut-off",
+   "ca": [
+    "r-b7-qt",
+    "r-b7-thue"
+   ]
+  },
+  {
+   "ten": "Foreign payments",
+   "x": "Bank transfers abroad",
+   "y": "FCT returns",
+   "giai": "Services without FCT; net contracts",
+   "ca": [
+    "r-b4-12c",
+    "r-b4-lk"
+   ]
+  },
+  {
+   "ten": "Stock quantity",
+   "x": "Opening + purchases + production − sales",
+   "y": "Closing count",
+   "giai": "Shortage, unrecorded sales, wastage",
+   "ca": [
+    "r-b4-htk",
+    "r-b4-hh"
+   ]
+  },
+  {
+   "ten": "Effective tax rate",
+   "x": "Current CIT ÷ profit before tax",
+   "y": "20% ± permanent items ± incentives ± losses",
+   "giai": "Any unexplained part is an error or a missed item",
+   "ca": []
+  },
+  {
+   "ten": "Deferred tax",
+   "x": "Deferred tax balance",
+   "y": "Closing timing differences × expected rate",
+   "giai": "A gap means the timing table is incomplete",
+   "ca": []
+  }
+ ],
+ "phuLuat": [
+  {
+   "nhom": "Decree 320, Article 8: revenue",
+   "muc": [
+    {
+     "ref": "8.1",
+     "ten": "Revenue definition and VAT",
+     "ca": [
+      "r-b2-4",
+      "r-b2-gg",
+      "r-b9-2"
+     ]
+    },
+    {
+     "ref": "8.2",
+     "ten": "Timing",
+     "ca": [
+      "r-b2-1",
+      "r-b2-xk",
+      "r-b2-hl",
+      "r-b2-tl",
+      "r-b3-2",
+      "r-b9-1",
+      "r-b10-1",
+      "r-b12-8"
+     ]
+    },
+    {
+     "ref": "8.3.a",
+     "ten": "Processing",
+     "ca": [
+      "r-b2-1"
+     ]
+    },
+    {
+     "ref": "8.3.b",
+     "ten": "Instalment sales",
+     "ca": [
+      "r-b2-1"
+     ]
+    },
+    {
+     "ref": "8.3.c",
+     "ten": "Agency",
+     "ca": [
+      "r-b2-dl"
+     ]
+    },
+    {
+     "ref": "8.3.d",
+     "ten": "Barter, internal use",
+     "ca": [
+      "r-b2-2"
+     ]
+    },
+    {
+     "ref": "8.3.đ",
+     "ten": "Prepaid leases",
+     "ca": [
+      "r-b2-3",
+      "r-b10-2"
+     ]
+    },
+    {
+     "ref": "8.3.e, g",
+     "ten": "Golf courses, prepaid services",
+     "ca": [
+      "r-b2-3"
+     ]
+    },
+    {
+     "ref": "8.3.h",
+     "ten": "Banking, securities, insurance",
+     "ca": [
+      "r-b4-21"
+     ]
+    },
+    {
+     "ref": "8.3.i, k",
+     "ten": "Transport, construction",
+     "ca": [
+      "r-b2-xd",
+      "r-b12-8"
+     ]
+    },
+    {
+     "ref": "8.3.l",
+     "ten": "BCC",
+     "ca": [
+      "r-b2-bcc"
+     ]
+    },
+    {
+     "ref": "8.3.m, n, o",
+     "ten": "Petroleum, prize-winning games and others",
+     "ca": [
+      "r-b4-11",
+      "r-b4-4b"
+     ]
+    }
+   ]
+  },
+  {
+   "nhom": "Decree 320, Article 3: other income",
+   "muc": [
+    {
+     "ref": "3.3.a, b, c",
+     "ten": "Capital, securities, real estate, projects",
+     "ca": [
+      "r-b7-cn",
+      "r-d-1"
+     ]
+    },
+    {
+     "ref": "3.3.d, đ, e",
+     "ten": "Royalties, leasing, disposals",
+     "ca": [
+      "r-b4-6tl",
+      "r-b2-3"
+     ]
+    },
+    {
+     "ref": "3.3.g",
+     "ten": "Interest, sale of foreign currency",
+     "ca": [
+      "r-b6-2"
+     ]
+    },
+    {
+     "ref": "3.3.h",
+     "ten": "Exchange differences",
+     "ca": [
+      "r-b4-16",
+      "r-b12-1",
+      "r-b7-3",
+      "r-b12-3"
+     ]
+    },
+    {
+     "ref": "3.3.i",
+     "ten": "Unused accruals",
+     "ca": [
+      "r-b7-tt"
+     ]
+    },
+    {
+     "ref": "3.3.k",
+     "ten": "Recovered debts, unidentified payables, omitted income",
+     "ca": [
+      "r-b7-2"
+     ]
+    },
+    {
+     "ref": "3.3.l",
+     "ten": "Contract penalties",
+     "ca": [
+      "r-b4-pv"
+     ]
+    },
+    {
+     "ref": "3.3.m",
+     "ten": "Gifts and support",
+     "ca": [
+      "r-b7-qt"
+     ]
+    },
+    {
+     "ref": "3.3.n",
+     "ten": "Relocation",
+     "ca": [
+      "r-b7-dd"
+     ]
+    },
+    {
+     "ref": "3.3.o",
+     "ten": "Asset revaluation",
+     "ca": [
+      "r-b7-1"
+     ]
+    },
+    {
+     "ref": "3.3.p",
+     "ten": "BCC",
+     "ca": [
+      "r-b2-bcc"
+     ]
+    },
+    {
+     "ref": "3.3.q",
+     "ten": "Foreign income",
+     "ca": [
+      "r-b5-1"
+     ]
+    },
+    {
+     "ref": "3.3.r",
+     "ten": "Scrap",
+     "ca": [
+      "r-b7-pl"
+     ]
+    },
+    {
+     "ref": "3.3.s",
+     "ten": "Duty refunds",
+     "ca": [
+      "r-b7-thue"
+     ]
+    },
+    {
+     "ref": "3.3.t",
+     "ten": "Profit shared before CIT",
+     "ca": [
+      "r-b7-ln"
+     ]
+    },
+    {
+     "ref": "3.3.u",
+     "ten": "Capital premium",
+     "ca": [
+      "r-b7-von"
+     ]
+    },
+    {
+     "ref": "3.3.v",
+     "ten": "Other income",
+     "ca": [
+      "r-b7-2",
+      "r-b7-6",
+      "r-b12-bt"
+     ]
+    }
+   ]
+  },
+  {
+   "nhom": "Decree 320, Article 9: deductible expenses",
+   "muc": [
+    {
+     "ref": "9.1.a",
+     "ten": "Related to business; extra R&D",
+     "ca": [
+      "r-b4-0",
+      "r-b12a"
+     ]
+    },
+    {
+     "ref": "9.1.b",
+     "ten": "Documents",
+     "ca": [
+      "r-b4-1",
+      "r-b4-1c",
+      "r-b4-1d",
+      "r-b4-1f"
+     ]
+    },
+    {
+     "ref": "9.1.c",
+     "ten": "Non-cash payment",
+     "ca": [
+      "r-b4-1b",
+      "r-b4-1e",
+      "r-b4-1g",
+      "r-b7-5"
+     ]
+    },
+    {
+     "ref": "9.1.d",
+     "ten": "Disadvantaged areas (added by Decree 441)",
+     "ca": [
+      "r-b4-1b"
+     ]
+    },
+    {
+     "ref": "9.2.a, b",
+     "ten": "Defence, Party and mass organisations",
+     "ca": [],
+     "ly": "Deductible with the file in Circular 20, Article 3. Adjust only if the file is missing (missing documents case)."
+    },
+    {
+     "ref": "9.2.c, d",
+     "ten": "Training, HIV/AIDS",
+     "ca": [],
+     "ly": "Deductible with an internal policy. If the file is missing, use the missing documents case."
+    },
+    {
+     "ref": "9.2.đ, e",
+     "ten": "Sponsorship, science and technology",
+     "ca": [
+      "r-b4-17",
+      "r-b12a"
+     ]
+    },
+    {
+     "ref": "9.2.g",
+     "ten": "Disaster losses",
+     "ca": [
+      "r-b7-bt",
+      "r-b4-htk"
+     ]
+    },
+    {
+     "ref": "9.2.h",
+     "ten": "Staff seconded to weak credit institutions",
+     "ca": [],
+     "ly": "Deductible as listed."
+    },
+    {
+     "ref": "9.2.i",
+     "ten": "Nine types not matched with revenue",
+     "ca": [
+      "r-b4-22",
+      "r-b4-da",
+      "r-b4-htk",
+      "r-b4-6tl",
+      "r-b12-11"
+     ]
+    },
+    {
+     "ref": "9, general",
+     "ten": "Allowed by a specific rule but not in the books",
+     "ca": [
+      "r-b12-4"
+     ]
+    },
+    {
+     "ref": "9.2.k, l, m",
+     "ten": "Public works, emissions, funds",
+     "ca": [],
+     "ly": "Deductible with the file in Circular 20. If the file is missing, use the missing documents case."
+    }
+   ]
+  },
+  {
+   "nhom": "Decree 320, Article 10: 23 groups of non-deductible expenses",
+   "muc": [
+    {
+     "ref": "10.1",
+     "ten": "General conditions",
+     "ca": [
+      "r-b4-0",
+      "r-b4-1",
+      "r-b4-1b"
+     ]
+    },
+    {
+     "ref": "10.2",
+     "ten": "Administrative penalties",
+     "ca": [
+      "r-b4-2"
+     ]
+    },
+    {
+     "ref": "10.3",
+     "ten": "Other sources",
+     "ca": [
+      "r-b4-3"
+     ]
+    },
+    {
+     "ref": "10.4.a",
+     "ten": "Head office expenses",
+     "ca": [
+      "r-b4-4a"
+     ]
+    },
+    {
+     "ref": "10.4.b",
+     "ten": "Casino management fee",
+     "ca": [
+      "r-b4-4b"
+     ]
+    },
+    {
+     "ref": "10.4.c",
+     "ten": "Interest with related parties",
+     "ca": [
+      "r-b4-30",
+      "r-b11-1"
+     ]
+    },
+    {
+     "ref": "10.4.d",
+     "ten": "Welfare",
+     "ca": [
+      "r-b4-4d"
+     ]
+    },
+    {
+     "ref": "10.4.đ",
+     "ten": "Pension and life insurance",
+     "ca": [
+      "r-b4-4dd"
+     ]
+    },
+    {
+     "ref": "10.5",
+     "ten": "Provisions",
+     "ca": [
+      "r-b4-5",
+      "r-b4-5n",
+      "r-b4-5c",
+      "r-b4-5d",
+      "r-b4-5nn",
+      "r-b4-5bh",
+      "r-b4-5sh",
+      "r-b4-5k",
+      "r-b4-5rr",
+      "r-b4-5nk",
+      "r-b12-2"
+     ]
+    },
+    {
+     "ref": "10.6.a",
+     "ten": "Not used for business",
+     "ca": [
+      "r-b4-6a"
+     ]
+    },
+    {
+     "ref": "10.6.b, c",
+     "ten": "No documents, not recorded",
+     "ca": [
+      "r-b4-6b"
+     ]
+    },
+    {
+     "ref": "10.6.d",
+     "ten": "Above permitted level",
+     "ca": [
+      "r-b4-6",
+      "r-b4-6n",
+      "r-b4-6sg",
+      "r-b12-7"
+     ]
+    },
+    {
+     "ref": "10.6.đ",
+     "ten": "Fully depreciated",
+     "ca": [
+      "r-b4-6dd"
+     ]
+    },
+    {
+     "ref": "10.6.e",
+     "ten": "Cars, buildings, idle assets, land",
+     "ca": [
+      "r-b4-6e1",
+      "r-b4-6nha",
+      "r-b4-6nd",
+      "r-b4-6ld",
+      "r-b4-6ma"
+     ]
+    },
+    {
+     "ref": "10.7",
+     "ten": "Accruals",
+     "ca": [
+      "r-b4-7",
+      "r-b12-6",
+      "r-b10-2",
+      "r-b4-hn"
+     ]
+    },
+    {
+     "ref": "10.8.a, c",
+     "ten": "Unpaid salary, reserve",
+     "ca": [
+      "r-b4-8a",
+      "r-b4-8c",
+      "r-b7-4",
+      "r-b12-5"
+     ]
+    },
+    {
+     "ref": "10.8.b",
+     "ten": "No written conditions",
+     "ca": [
+      "r-b4-8b",
+      "r-b4-8nn"
+     ]
+    },
+    {
+     "ref": "10.8.d",
+     "ten": "Owner, non-executives",
+     "ca": [
+      "r-b4-8d"
+     ]
+    },
+    {
+     "ref": "10.8.đ",
+     "ten": "Uniforms",
+     "ca": [
+      "r-b4-8dd"
+     ]
+    },
+    {
+     "ref": "10.8.e, g, h",
+     "ten": "Initiatives, leave, trips",
+     "ca": [
+      "r-b4-8e",
+      "r-b4-8k"
+     ]
+    },
+    {
+     "ref": "10.8.i",
+     "ten": "Female and ethnic minority staff",
+     "ca": [
+      "r-b4-8i"
+     ]
+    },
+    {
+     "ref": "10.8.k, l",
+     "ten": "Allowances, golf",
+     "ca": [
+      "r-b4-8tc",
+      "r-b4-8l"
+     ]
+    },
+    {
+     "ref": "10.9",
+     "ten": "Uncontributed capital",
+     "ca": [
+      "r-b4-9"
+     ]
+    },
+    {
+     "ref": "10.10",
+     "ten": "Non-bank interest",
+     "ca": [
+      "r-b4-10"
+     ]
+    },
+    {
+     "ref": "10.11",
+     "ten": "Petroleum",
+     "ca": [
+      "r-b4-11"
+     ]
+    },
+    {
+     "ref": "10.12",
+     "ten": "VAT, CIT, PIT",
+     "ca": [
+      "r-b4-12",
+      "r-b4-12c",
+      "r-b4-12p"
+     ]
+    },
+    {
+     "ref": "10.13",
+     "ten": "Superior entities, association fees",
+     "ca": [
+      "r-b4-13"
+     ]
+    },
+    {
+     "ref": "10.14",
+     "ten": "Electricity and water",
+     "ca": [
+      "r-b4-14"
+     ]
+    },
+    {
+     "ref": "10.15",
+     "ten": "Prepaid leases, rights, goodwill",
+     "ca": [
+      "r-b4-15",
+      "r-b4-15g",
+      "r-b4-thue"
+     ]
+    },
+    {
+     "ref": "10.16",
+     "ten": "Exchange losses",
+     "ca": [
+      "r-b4-16",
+      "r-b12-3"
+     ]
+    },
+    {
+     "ref": "10.17",
+     "ten": "Sponsorship",
+     "ca": [
+      "r-b4-17"
+     ]
+    },
+    {
+     "ref": "10.18",
+     "ten": "Capital construction",
+     "ca": [
+      "r-b4-18",
+      "r-b4-9v",
+      "r-b4-da"
+     ]
+    },
+    {
+     "ref": "10.19",
+     "ten": "Equity",
+     "ca": [
+      "r-b4-19"
+     ]
+    },
+    {
+     "ref": "10.20",
+     "ten": "Mining rights",
+     "ca": [
+      "r-b4-20"
+     ]
+    },
+    {
+     "ref": "10.21",
+     "ten": "Special sectors",
+     "ca": [
+      "r-b4-21"
+     ]
+    },
+    {
+     "ref": "10.22",
+     "ten": "Not matched",
+     "ca": [
+      "r-b4-22",
+      "r-b3-1",
+      "r-b7-xd",
+      "r-b4-ky"
+     ]
+    },
+    {
+     "ref": "10.23",
+     "ten": "Specialised laws",
+     "ca": [
+      "r-b4-23",
+      "r-b4-km",
+      "r-b4-hh"
+     ]
+    }
+   ]
+  },
+  {
+   "nhom": "Circular 193/2026: provisions, from the 2026 tax period",
+   "muc": [
+    {
+     "ref": "Article 6",
+     "ten": "Inventory",
+     "ca": [
+      "r-b4-5",
+      "r-b4-htk"
+     ]
+    },
+    {
+     "ref": "Article 7",
+     "ten": "Biological assets",
+     "ca": [
+      "r-b4-5sh"
+     ]
+    },
+    {
+     "ref": "Article 8.1",
+     "ten": "Trading securities",
+     "ca": [
+      "r-b4-5c"
+     ]
+    },
+    {
+     "ref": "Article 8.2",
+     "ten": "Other and overseas investments",
+     "ca": [
+      "r-b4-5d",
+      "r-b4-5nn"
+     ]
+    },
+    {
+     "ref": "Article 9",
+     "ten": "Doubtful debts and write-off",
+     "ca": [
+      "r-b4-5n",
+      "r-b4-5nk"
+     ]
+    },
+    {
+     "ref": "Article 10",
+     "ten": "Warranty",
+     "ca": [
+      "r-b4-5bh"
+     ]
+    }
+   ]
+  },
+  {
+   "nhom": "Decree 255/2026: related parties",
+   "muc": [
+    {
+     "ref": "Articles 3, 8, 14, 15",
+     "ten": "Arm's length adjustment",
+     "ca": [
+      "r-b6-1",
+      "r-b6-2"
+     ]
+    },
+    {
+     "ref": "16.1",
+     "ten": "No substance",
+     "ca": [
+      "r-b4-lk1"
+     ]
+    },
+    {
+     "ref": "16.2",
+     "ten": "Intra-group services",
+     "ca": [
+      "r-b4-lk"
+     ]
+    },
+    {
+     "ref": "16.3",
+     "ten": "Interest cap",
+     "ca": [
+      "r-b4-30",
+      "r-b11-1"
+     ]
+    }
+   ]
+  },
+  {
+   "nhom": "After taxable income",
+   "muc": [
+    {
+     "ref": "Law 67, Article 4",
+     "ten": "Exempt income",
+     "ca": [
+      "r-c2-1",
+      "r-c2-2"
+     ]
+    },
+    {
+     "ref": "Decree 320, Articles 6, 7",
+     "ten": "Losses",
+     "ca": [
+      "r-c3a",
+      "r-c3b"
+     ]
+    },
+    {
+     "ref": "Law 67, Article 17",
+     "ten": "S&T Fund",
+     "ca": [
+      "r-c5-1",
+      "r-e5-1"
+     ]
+    },
+    {
+     "ref": "Law 67, Article 10",
+     "ten": "Rates",
+     "ca": [
+      "r-c9-1"
+     ]
+    },
+    {
+     "ref": "Law 67, Articles 12 to 15",
+     "ten": "Incentives",
+     "ca": [
+      "r-c10-1"
+     ]
+    },
+    {
+     "ref": "Decree 398, Article 3",
+     "ten": "30% reduction",
+     "ca": [
+      "r-c15-1"
+     ]
+    },
+    {
+     "ref": "Decree 320, Article 12.2",
+     "ten": "Foreign tax",
+     "ca": [
+      "r-c16-1",
+      "r-b5-1"
+     ]
+    },
+    {
+     "ref": "Decree 320, Article 17.1",
+     "ten": "Real estate revenue",
+     "ca": [
+      "r-b2-dat",
+      "r-b4-bds",
+      "r-d-1"
+     ]
+    },
+    {
+     "ref": "Decree 320, Articles 16, 17.2, 17.3",
+     "ten": "Real estate cost and tax",
+     "ca": [
+      "r-d-1"
+     ]
+    },
+    {
+     "ref": "Decree 320, Articles 13, 14",
+     "ten": "Capital and securities transfers",
+     "ca": [
+      "r-b7-cn"
+     ]
+    },
+    {
+     "ref": "Decree 320, Articles 12.3 to 12.5",
+     "ten": "Tax as a percentage of revenue",
+     "ca": [],
+     "ly": "These taxpayers do not start from accounting profit, so no adjustment is made."
+    },
+    {
+     "ref": "Decree 252, Article 24",
+     "ten": "Provisional CIT",
+     "ca": [
+      "r-g-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

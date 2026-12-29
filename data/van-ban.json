@@ -96,11 +96,19 @@
   "url": null
  },
  {
+  "code": "T193",
+  "name": "Circular 193/2026/TT-BTC",
+  "short": "Circular 193",
+  "in_project": true,
+  "summary": "Provisions: inventory, biological assets, investments, doubtful debts, warranty. Applied from the 2026 CIT period.",
+  "url": null
+ },
+ {
   "code": "T48",
   "name": "Circular 48/2019/TT-BTC",
   "short": "Circular 48",
   "in_project": true,
-  "summary": "Provisions: inventory, investments, doubtful debts, warranty.",
+  "summary": "Repealed from 1 January 2027. Still a choice for provisions correctly made before that date.",
   "url": null
  },
  {
@@ -108,7 +116,7 @@
   "name": "Circular 24/2022/TT-BTC",
   "short": "Circular 24",
   "in_project": true,
-  "summary": "Effective 25 May 2022. Amends Circular 48/2019 on securities.",
+  "summary": "Repealed together with Circular 48/2019.",
   "url": null
  },
  {

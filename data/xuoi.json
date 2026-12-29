@@ -959,7 +959,7 @@
        "id": "f-kt-5",
        "title": "5. Provisions not in line with regulations",
        "title_vi": "5. Dự phòng không đúng quy định",
-       "note": "Accounting provisions often follow actual risk, so they can be higher than the tax figure. The part above Circular 48 is added back.",
+       "note": "Accounting provisions often follow actual risk, so they can be higher than the tax figure. The part above Circular 193 is added back.",
        "law": [
         {
          "doc": "L67",
@@ -972,12 +972,30 @@
          "text": "Provisions for inventory devaluation, financial investments, doubtful debts, warranties, and professional risk of valuation and audit firms."
         },
         {
-         "doc": "T48",
-         "ref": "Articles 3 to 7",
-         "text": "Level and method of each provision, amended by Circular 24/2022."
+         "doc": "T193",
+         "ref": "Articles 5 to 10",
+         "text": "Level and method of each provision, applied from the 2026 CIT period."
         }
        ],
        "children": [
+        {
+         "id": "f-dp-ct",
+         "title": "Which Circular applies",
+         "title_vi": "Áp dụng Thông tư nào",
+         "note": "Decide before closing the 2026 return, write the choice down and apply it to the opening balances.",
+         "law": [
+          {
+           "doc": "T193",
+           "ref": "Article 12, Clauses 1, 2",
+           "text": "Effective 1 January 2027 and applied from the 2026 CIT period. Circular 48/2019, as amended by Circular 24/2022, is repealed."
+          },
+          {
+           "doc": "T193",
+           "ref": "Article 12, Clause 3",
+           "text": "Enterprises that prepared the file and made provisions correctly before the effective date may choose to keep handling them under Circular 48, or follow the new Circular."
+          }
+         ]
+        },
         {
          "id": "f-dp-ntc",
          "title": "Common principles",
@@ -988,14 +1006,14 @@
          ],
          "law": [
           {
-           "doc": "T48",
-           "ref": "Article 3",
-           "text": "Provisions are made at the date of the annual financial statements. No provision under this Circular for overseas investments."
+           "doc": "T193",
+           "ref": "Article 5",
+           "text": "Provisions are determined at the date of the annual financial statements and rest on documents. No provision for a loss already covered by another source."
           },
           {
-           "doc": "T48",
-           "ref": "Articles 4 to 7",
-           "text": "Compare the required balance with the existing balance. Equal: no entry. Higher: add the difference. Lower: reverse the difference."
+           "doc": "T193",
+           "ref": "Articles 6 to 10",
+           "text": "Compare the required balance with the prior-year balance. Higher: add the difference to expense. Lower: reduce expense by the difference."
           }
          ]
         },
@@ -1005,43 +1023,67 @@
          "title_vi": "Dự phòng giảm giá hàng tồn kho",
          "formula": "Quantity × (Cost − Net realisable value)",
          "example": "1,000 units, cost 50, net realisable value 42: provision 1,000 × 8 = 8,000.",
-         "note": "Group policies based on ageing (for example 50% after 6 months) do not meet this test. Add back the part without evidence of net realisable value.",
+         "note": "Group policies based on ageing alone (for example 50% after 6 months) do not prove net realisable value. Add back the unsupported part.",
+         "links": [
+          "r-b4-5"
+         ],
          "law": [
           {
-           "doc": "T48",
-           "ref": "Article 4",
-           "text": "Inventory whose cost is above net realisable value, with valid invoices and documents proving cost, and owned by the enterprise at the reporting date. Calculated item by item with a schedule."
+           "doc": "T193",
+           "ref": "Article 6",
+           "text": "Cost above net realisable value, with valid invoices and documents proving cost, evidence of net realisable value, and ownership at the reporting date. Calculated item by item with a schedule."
           },
           {
-           "doc": "T48",
-           "ref": "Article 4",
-           "text": "Damaged or expired inventory: a disposal council decides. The actual loss is the uncollectible difference after compensation and disposal proceeds."
+           "doc": "T193",
+           "ref": "Article 6",
+           "text": "No provision when the goods are covered by a non-cancellable sale at or above cost, or for materials of products that are not impaired."
+          },
+          {
+           "doc": "T193",
+           "ref": "Article 6, Clause 5",
+           "text": "Damaged or expired inventory is written off through a disposal council."
+          }
+         ]
+        },
+        {
+         "id": "f-dp-sh",
+         "title": "Biological assets",
+         "title_vi": "Dự phòng tài sản sinh học",
+         "links": [
+          "r-b4-5sh"
+         ],
+         "law": [
+          {
+           "doc": "T193",
+           "ref": "Article 7",
+           "text": "New. Net realisable value is the estimated selling price less estimated costs to harvest and sell. Making, reversing and using the provision follow the inventory rules."
           }
          ]
         },
         {
          "id": "f-dp-ck",
-         "title": "Securities",
-         "title_vi": "Dự phòng giảm giá chứng khoán",
+         "title": "Trading securities",
+         "title_vi": "Dự phòng chứng khoán kinh doanh",
          "formula": "Book value − Quantity × Market price",
          "links": [
-          "f-ck"
+          "f-ck",
+          "r-b4-5c"
          ],
          "law": [
           {
-           "doc": "T48",
-           "ref": "Article 5",
-           "text": "Listed: closing price on the latest trading day. UPCoM: average reference price of the last 30 trading days. Corporate bonds: latest price within 10 days, otherwise no provision."
+           "doc": "T193",
+           "ref": "Article 8, Clause 1",
+           "text": "Listed: closing price of the latest trading day. UPCoM: average reference price of the last 30 trading days. Listed bonds: latest price within 30 days, otherwise no provision."
           },
           {
-           "doc": "T48",
-           "ref": "Article 5",
-           "text": "No trading for 30 days, or delisted: use the rule for losses on other investments."
+           "doc": "T193",
+           "ref": "Article 8, Clause 1",
+           "text": "Listed but no trade for 30 days, delisted, suspended or unlisted: use the formula for other investments."
           },
           {
-           "doc": "T24",
-           "ref": "Article 1",
-           "text": "Government bonds, Government-guaranteed bonds and municipal bonds are excluded."
+           "doc": "T193",
+           "ref": "Article 8, Clause 3",
+           "text": "Government, Government-guaranteed and municipal bonds are excluded."
           }
          ]
         },
@@ -1051,11 +1093,37 @@
          "title_vi": "Dự phòng tổn thất đầu tư khác",
          "formula": "Ownership % × (Owners' invested capital − Owners' equity of the investee)",
          "example": "Investee: invested capital 10,000, equity 7,000. You own 30%, book value 3,000: provision 30% × 3,000 = 900.",
+         "links": [
+          "r-b4-5d"
+         ],
          "law": [
           {
-           "doc": "T48",
-           "ref": "Article 5",
-           "text": "For capital in subsidiaries, joint ventures, associates and long-term investments that make losses. Capped at the book value of the investment, using financial statements at the same date."
+           "doc": "T193",
+           "ref": "Article 8, Clause 2",
+           "text": "Domestic and overseas investees. Uses the separate financial statements of the investee at the same date. Capped at the book value of the investment."
+          }
+         ],
+         "children": [
+          {
+           "id": "f-dp-nn2",
+           "title": "Overseas investments",
+           "title_vi": "Đầu tư ra nước ngoài",
+           "note": "Under Circular 48 there was no provision for overseas investments.",
+           "links": [
+            "r-b4-5nn"
+           ],
+           "law": [
+            {
+             "doc": "T193",
+             "ref": "Article 8, Clause 2, Point đ",
+             "text": "New. Lawful outward investment, not above the capital transferred, supported by a schedule and documents. Total deductible provisions are limited to taxable income before these provisions."
+            },
+            {
+             "doc": "T193",
+             "ref": "Article 8, Clause 2",
+             "text": "The investee's latest audited annual statements, with a year end no earlier than 12 months before the investor's reporting date."
+            }
+           ]
           }
          ]
         },
@@ -1064,13 +1132,19 @@
          "title": "Doubtful debts",
          "title_vi": "Dự phòng nợ phải thu khó đòi",
          "links": [
-          "v-dk"
+          "v-dk",
+          "r-b4-5n"
          ],
          "law": [
           {
-           "doc": "T48",
-           "ref": "Article 6",
-           "text": "Receivables that are overdue, or not yet due but unlikely to be collected. Evidence: contract, invoice, handover or acceptance minutes, debt reconciliation or demand letter with proof of sending. No provision for dividends and profits receivable."
+           "doc": "T193",
+           "ref": "Article 9, Clause 1",
+           "text": "Overdue debts, and debts not yet due but unlikely to be collected, including loans granted and unregistered bonds. File: original contract or debt commitment; reconciliation, or an unanswered request on paper or by electronic message; debt schedule."
+          },
+          {
+           "doc": "T193",
+           "ref": "Article 9, Clauses 3, 4",
+           "text": "No provision for dividends receivable, nor for Government, guaranteed and municipal bonds."
           }
          ],
          "children": [
@@ -1081,26 +1155,26 @@
            "example": "Debt of 200 overdue 14 months: 200 × 50% = 100.",
            "law": [
             {
-             "doc": "T48",
-             "ref": "Article 6",
+             "doc": "T193",
+             "ref": "Article 9, Clause 2, Point a",
              "text": "6 months to under 1 year: 30%. 1 to under 2 years: 50%. 2 to under 3 years: 70%. From 3 years: 100%."
             },
             {
-             "doc": "T48",
-             "ref": "Article 6",
+             "doc": "T193",
+             "ref": "Article 9, Clause 1, Point b1",
              "text": "The overdue period runs from the original due date. Extensions agreed between the parties are ignored."
             }
            ]
           },
           {
            "id": "f-dp-no2",
-           "title": "Telecom and retail debts of individuals",
-           "title_vi": "Nợ cước viễn thông, bán lẻ của cá nhân",
+           "title": "Retail debts of individuals",
+           "title_vi": "Nợ bán lẻ, dịch vụ của cá nhân",
            "law": [
             {
-             "doc": "T48",
-             "ref": "Article 6",
-             "text": "3 to under 6 months: 30%. 6 to under 9 months: 50%. 9 to under 12 months: 70%. From 12 months: 100%."
+             "doc": "T193",
+             "ref": "Article 9, Clause 2, Point b",
+             "text": "3 to under 6 months: 30%. 6 to under 9 months: 50%. 9 to under 12 months: 70%. From 12 months: 100%. For telecom, IT, pay television, instalment retail, cybersecurity and bank fees."
             }
            ]
           },
@@ -1108,13 +1182,13 @@
            "id": "f-dp-no3",
            "title": "Net off with payables to the same party",
            "title_vi": "Bù trừ với nợ phải trả cùng đối tượng",
-           "example": "Example in the Circular (VND million): receivables 5 (7 months), 15 (13 months), 10 (25 months), total 30; payable to the same party 10, net 20. Provision: 5/30 × 20 × 30% = 1; 15/30 × 20 × 50% = 5; 10/30 × 20 × 70% = 4.67.",
+           "example": "Receivables 5 (7 months), 15 (13 months), 10 (25 months), total 30; payable to the same party 10, net 20. Provision: 5/30 × 20 × 30% = 1; 15/30 × 20 × 50% = 5; 10/30 × 20 × 70% = 4.67.",
            "note": "A frequent audit finding: a provision made on the gross balance while a payable to the same party exists.",
            "law": [
             {
-             "doc": "T48",
-             "ref": "Article 6",
-             "text": "If the enterprise also owes the debtor, the provision is made on the net amount, allocated by overdue period, based on a reconciliation signed by both sides."
+             "doc": "T193",
+             "ref": "Article 9, Clause 3, Point e",
+             "text": "If the enterprise also owes the debtor, the provision is made on the net amount, allocated by overdue period, based on the reconciliation of both sides."
             }
            ]
           },
@@ -1124,9 +1198,9 @@
            "title_vi": "Chưa đến hạn nhưng khó thu hồi",
            "law": [
             {
-             "doc": "T48",
-             "ref": "Article 6",
-             "text": "Debtor bankrupt or in bankruptcy proceedings, absconded, prosecuted, detained, on trial, serving a sentence, or seriously ill or deceased: the enterprise estimates the loss itself."
+             "doc": "T193",
+             "ref": "Article 9, Clause 2, Point c",
+             "text": "Debtor bankrupt, in bankruptcy or dissolution proceedings, absconded, prosecuted, detained, on trial, serving a sentence, seriously ill or deceased, or enforcement or a lawsuit that cannot proceed: the enterprise estimates the loss, up to the debt."
             }
            ]
           },
@@ -1135,13 +1209,19 @@
            "title": "Writing off debts",
            "title_vi": "Xóa nợ không có khả năng thu hồi",
            "links": [
-            "f-tnk"
+            "f-tnk",
+            "r-b4-5nk"
            ],
            "law": [
             {
-             "doc": "T48",
-             "ref": "Article 6",
-             "text": "Write-off needs one of the listed cases and a full dossier. It includes debts still uncollected 3 years after a 100% provision (1 year for telecom and retail debts). Keep tracking off balance sheet for at least 10 years. Later recoveries are income."
+             "doc": "T193",
+             "ref": "Article 9, Clause 5",
+             "text": "Listed cases with a full dossier and a debt council. They include debts still uncollected 3 years after a 100% provision, or 1 year for retail debts of individuals. The loss is taken from the provision first, the shortfall is a deductible expense."
+            },
+            {
+             "doc": "T193",
+             "ref": "Article 9, Clause 5, Point c3",
+             "text": "Track for at least 10 years. Later recoveries, less collection costs, are taxable income."
             }
            ]
           }
@@ -1152,11 +1232,24 @@
          "title": "Warranty",
          "title_vi": "Dự phòng bảo hành",
          "example": "Sales with warranty 40,000: the ceiling is 5% × 40,000 = 2,000.",
+         "links": [
+          "r-b4-5bh"
+         ],
          "law": [
           {
-           "doc": "T48",
-           "ref": "Article 7",
-           "text": "Committed warranty only. Up to 5% of the sales revenue of goods and services, and up to 5% of the contract value for construction. The unused part is reversed to income when the warranty ends."
+           "doc": "T193",
+           "ref": "Article 10, Clause 2, Point a",
+           "text": "Goods and services: up to 5% of the revenue of each product with a committed warranty."
+          },
+          {
+           "doc": "T193",
+           "ref": "Article 10, Clause 2, Point b",
+           "text": "Construction: up to 5% of revenue of works handed over, and not above the warranty level in the contract."
+          },
+          {
+           "doc": "T193",
+           "ref": "Article 10, Clause 4",
+           "text": "When the warranty ends, the unused part reduces deductible expenses."
           }
          ]
         },
@@ -1164,6 +1257,9 @@
          "id": "f-dp-nn",
          "title": "Professional risk of valuation and audit firms",
          "title_vi": "Dự phòng rủi ro nghề nghiệp",
+         "links": [
+          "r-b4-5rr"
+         ],
          "law": [
           {
            "doc": "N320",
@@ -1176,8 +1272,8 @@
          "id": "f-dp-ss",
          "title": "Accounting figure versus tax figure",
          "title_vi": "So sánh số kế toán và số thuế",
-         "example": "Expected credit loss 500, Circular 48 allows 320: add back 180 in B4. Next year the debt is collected and 500 is reversed: only 320 is taxed, so deduct 180 in B12.",
-         "note": "Make a table for each provision: accounting balance, tax balance under Circular 48, difference. Add back the yearly increase of the difference in B4; deduct the decrease in B12.",
+         "example": "Expected credit loss 500, Circular 193 allows 320: add back 180. Next year the debt is collected and 500 is reversed: only 320 is taxed, so deduct 180 in B12.",
+         "note": "Make a table for each provision: accounting balance, tax balance under Circular 193, difference. Add back the yearly increase of the difference; deduct the decrease in B12.",
          "links": [
           "r-b4-5",
           "r-b12-2"
