@@ -6,11 +6,11 @@ export const boDau = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').rep
 // Từ quá phổ biến, bỏ qua khi chấm điểm
 const BO_QUA = new Set('la gi co duoc khong thi nhu the nao cua cho va voi khi nao bao nhieu toi minh cac nhung mot trong tu den phai neu hay ve what is the a an of for to in on how when can do does i my we are be if and or not with from it this that thue tax'.split(' '))
 
-export function lamKho(danhBa, vanBan) {
+export function lamKho(danhBa, vanBan, dieuChinh = {}) {
   return [...danhBa].map(([id, { n, so }]) => ({
     id, so,
     ten: boDau(n.title + ' ' + (n.title_vi || '')),
-    het: boDau([n.title, n.title_vi, n.form, n.formula, n.note, n.example, ...(n.law || []).flatMap(l => [vanBan.get(l.doc)?.short, l.ref, l.text])].filter(Boolean).join(' ')),
+    het: boDau([n.title, n.title_vi, n.form, n.formula, n.note, n.example, ...['m', 'why', 'gl', 'scan', 'docs'].map(k => dieuChinh[id]?.[k]), ...(n.law || []).flatMap(l => [vanBan.get(l.doc)?.short, l.ref, l.text])].filter(Boolean).join(' ')),
   }))
 }
 

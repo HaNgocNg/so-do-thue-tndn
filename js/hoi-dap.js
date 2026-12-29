@@ -5,6 +5,7 @@ import { timCauHoi } from './tim-kiem.js'
 const GOI_Y = [
   'Lỗ chuyển nhượng bất động sản có được bù trừ với thu nhập đang ưu đãi không?',
   'Nợ phải thu quá hạn 14 tháng được trích dự phòng bao nhiêu?',
+  'Trích trước chi phí cuối năm chưa có hóa đơn thì điều chỉnh ở chỉ tiêu nào, năm sau xử lý ra sao?',
   'A supplier was paid VND 6 million in cash. What happens to VAT and CIT?',
   'When can an investment project claim a VAT refund?',
 ]
@@ -37,7 +38,7 @@ export function veTraLoi(chu, an, danhBa) {
   return ra + (trongDs ? '</ul>' : '')
 }
 
-export function taoHoiDap(khu, { kho, danhBa, an, nhan }) {
+export function taoHoiDap(khu, { kho, danhBa, an, nhan, thue }) {
   const lichSu = []
   khu.innerHTML = `
     <h2>Ask AI</h2>
@@ -70,7 +71,7 @@ export function taoHoiDap(khu, { kho, danhBa, an, nhan }) {
     nut.disabled = true
     try {
       const ma = $('#hd-ma').value
-      const tra = await fetch('api/hoi', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ question: cau, history: lichSu.slice(-6), passcode: ma }) })
+      const tra = await fetch('api/hoi', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ question: cau, history: lichSu.slice(-6), passcode: ma, tax: thue() }) })
       const kq = await tra.json().catch(() => ({}))
       if (tra.ok && kq.answer) {
         nho.ghi(ma)

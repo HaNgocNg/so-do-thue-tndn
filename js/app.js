@@ -1,7 +1,9 @@
 // app.js: điểm bắt đầu. Tải dữ liệu, rồi nối các phần của trang với nhau.
 import { taiDuLieu } from './du-lieu.js'
 import { taoSoDo, LOP_DAU } from './so-do.js'
-import { taoThuSo } from './thu-so.js'
+import { taoToTinh } from './to-tinh.js'
+import { taoDieuChinh, veHoSo } from './dieu-chinh.js'
+import { taoRaSoat } from './ra-soat.js'
 import { taoHoiDap } from './hoi-dap.js'
 import { lamKho, timCum } from './tim-kiem.js'
 import { THUE, SO_DO } from './thue.js'
@@ -26,7 +28,7 @@ let man = '', thue = 'cit', idHienTai = '', kieu = 'so-do'
 const hep = () => matchMedia('(max-width:900px)').matches
 
 // ---------- Công thức ----------
-const NHAN_MAN = { 'thu-so': 'Calculator', 'hoi-dap': 'Ask AI', 'van-ban': 'Sources' }
+const NHAN_MAN = { 'dieu-chinh': 'Adjustments', 'to-tinh': 'Workpaper', 'ra-soat': 'Review guide', 'hoi-dap': 'Ask AI', 'van-ban': 'Sources' }
 const nhanMan = m => SO_DO[m]?.nhan || NHAN_MAN[m]
 function veCongThuc(ten) {
   const { cong_thuc, kieu } = SO_DO[ten], khu = $('cong-thuc')
@@ -51,11 +53,13 @@ function veMenu() {
 function moMan(ten, id) {
   const laSoDo = ten in SO_DO, doi = man !== ten
   if (laSoDo) thue = SO_DO[ten].thue
-  else if (ten === 'thu-so') thue = 'cit'
+  else if (THUE.cit.man.includes(ten)) thue = 'cit'
   man = ten
   veMenu()
   $('man-so-do').hidden = $('cong-thuc').hidden = !laSoDo
-  for (const m of ['thu-so', 'hoi-dap', 'van-ban']) $('man-' + m).hidden = ten !== m
+  for (const m in NHAN_MAN) $('man-' + m).hidden = ten !== m
+  $('menu').querySelector('[aria-current]')?.scrollIntoView({ block: 'nearest', inline: 'center' })
+  if (ten === 'to-tinh') toTinh.veLai()
   if (!laSoDo) return
   if (doi) { veCongThuc(ten); soDo.hien(dl[ten]) }
   if (id) chon(id, true)
@@ -96,12 +100,15 @@ function veChiTiet(id) {
     ${n.formula ? `<p class="ct">${an(n.formula)}</p>` : ''}
     ${n.form ? `<p class="ma">${SO_DO[so].goc}: <b>${an(n.form)}</b></p>` : ''}
     ${n.law?.length ? `<h3>Legal basis</h3>${n.law.map(l => { const v = vanBan.get(l.doc); return `<div class="luat"><b>${an(v?.short)}, ${an(l.ref)}</b>${v?.in_project ? '' : `<span class="ngoai">Outside the Project, check the original</span>`}<p>${an(l.text)}</p></div>` }).join('')}` : ''}
+    ${dl.dieuChinh[id] ? `<h3>Review file</h3>${veHoSo(dl.dieuChinh[id], an)}<button class="chinh" data-ca="${id}">Open in Adjustments</button>` : ''}
     ${n.example ? `<h3>Example</h3><p class="kn">${an(n.example)}</p>` : ''}
     ${n.note ? `<h3>Practical note (not part of the legal text)</h3><p class="kn">${an(n.note)}</p>` : ''}
     ${kiaSo.length ? `<h3>In other maps</h3><div class="ds">${kiaSo.map(i => nutToi(i, true)).join('')}</div>` : ''}
     ${cungSo.length ? `<h3>Related</h3><div class="ds">${cungSo.map(nutToi).join('')}</div>` : ''}
     ${n.children?.length ? `<h3>Includes</h3><div class="ds">${n.children.map(c => nutToi(c.id)).join('')}</div>` : ''}`
   khu.scrollTop = 0
+  const nutCa = khu.querySelector('[data-ca]')
+  if (nutCa) nutCa.onclick = () => moCa(id)
   khu.querySelector('.dong').onclick = () => khu.classList.remove('mo')
   veGhiChu(khu, id)
 }
@@ -133,7 +140,7 @@ $('nut-to').onclick = soDo.phongTo
 $('nut-nho').onclick = soDo.thuNho
 
 // ---------- Tìm kiếm ----------
-const khoTim = lamKho(danhBa, vanBan)
+const khoTim = lamKho(danhBa, vanBan, dl.dieuChinh)
 function tim() {
   const cau = $('o-tim').value.trim(), kq = $('kq-tim')
   kq.hidden = !cau
@@ -149,7 +156,7 @@ const demDan = new Map()
 danhBa.forEach(({ n }) => n.law?.forEach(l => demDan.set(l.doc, (demDan.get(l.doc) || 0) + 1)))
 const theVb = v => `<div class="vb"><b>${an(v.name)}</b><p>${an(v.summary)} Cited ${demDan.get(v.code) || 0} times.${v.url ? ` <a href="${an(v.url)}" target="_blank" rel="noopener">View source</a>` : ''}</p></div>`
 $('man-van-ban').innerHTML = `<h2>Legal sources</h2>
-  <p>Reviewed on 27 December 2026. Texts are summaries translated for study and reference. The Vietnamese originals prevail.</p>
+  <p>Reviewed on 29 December 2026. Circular 193/2026 on provisions is included and applies from the 2026 CIT period. Texts are summaries translated for study and reference. The Vietnamese originals prevail.</p>
   <h3>In the Project</h3>${dl.vanBan.filter(v => v.in_project).map(theVb).join('')}
   <h3>Outside the Project, from public sources</h3>${dl.vanBan.filter(v => !v.in_project).map(theVb).join('')}
   <h3>Still missing</h3>
@@ -169,14 +176,20 @@ $('menu').addEventListener('click', e => { const b = e.target.closest('[data-man
 // Đổi sắc thuế: mở sơ đồ đầu tiên của sắc thuế đó
 $('chon-thue').addEventListener('click', e => { const b = e.target.closest('[data-thue]'); if (b) { moMan(THUE[b.dataset.thue].man[0]); ghiDiaChi() } })
 
-taoThuSo($('man-thu-so'))
-taoHoiDap($('man-hoi-dap'), { kho: khoTim, danhBa, an, nhan: nhanSo })
+// Ba màn hình làm việc của thuế TNDN
+const chung = { dl, danhBa, vanBan, an, moMan: m => { moMan(m); ghiDiaChi() } }
+const thuVien = taoDieuChinh($('man-dieu-chinh'), chung)
+function moCa(id) { moMan('dieu-chinh'); thuVien.mo(id); history.replaceState(null, '', '#dieu-chinh:' + id) }
+const toTinh = taoToTinh($('man-to-tinh'), { ...chung, moCa })
+taoRaSoat($('man-ra-soat'), { ...chung, moCa, locCa: (k, v) => { chung.moMan('dieu-chinh'); thuVien.locTheo(k, v) } })
+taoHoiDap($('man-hoi-dap'), { kho: khoTim, danhBa, an, nhan: nhanSo, thue: () => thue })
 batDauGhiChu(() => idHienTai && veChiTiet(idHienTai))
 
 // ---------- Mở đúng chỗ theo phần # trên địa chỉ ----------
 function theoDiaChi() {
   const h = location.hash.slice(1)
-  if (danhBa.has(h)) moMan(danhBa.get(h).so, h)
+  if (h.startsWith('dieu-chinh:') && dl.dieuChinh[h.slice(11)]) moCa(h.slice(11))
+  else if (danhBa.has(h)) moMan(danhBa.get(h).so, h)
   else moMan(h in SO_DO || h in NHAN_MAN ? h : 'xuoi')
 }
 addEventListener('hashchange', theoDiaChi)

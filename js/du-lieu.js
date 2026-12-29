@@ -44,14 +44,25 @@ async function docSupabase() {
   return kq
 }
 
+const doc = ten => fetch(`data/${ten}.json`).then(r => { if (!r.ok) throw new Error(`Thiếu file data/${ten}.json`); return r.json() })
 async function docFile() {
-  const doc = ten => fetch(`data/${ten}.json`).then(r => { if (!r.ok) throw new Error(`Thiếu file data/${ten}.json`); return r.json() })
   const ten = Object.keys(SO_DO)
   const [vanBan, ...cay] = await Promise.all([doc('van-ban'), ...ten.map(doc)])
   return { vanBan, nguon: 'Data: JSON files in the data folder', ...Object.fromEntries(ten.map((t, i) => [t, cay[i]])) }
 }
 
+// Thư viện điều chỉnh và hướng dẫn soát xét luôn đọc từ thư mục data/
 export async function taiDuLieu() {
+  const [chinh, dieuChinh, raSoat] = await Promise.all([taiSoDo(), doc('dieu-chinh'), doc('ra-soat')])
+  // Mỗi khoản điều chỉnh phải là một nhánh của sơ đồ. Thiếu nghĩa là Supabase còn dữ liệu bản cũ: dùng file JSON.
+  const ids = new Set(), di = n => { ids.add(n.id); n.children?.forEach(di) }
+  di(chinh.nguoc)
+  const du = Object.keys(dieuChinh).every(i => ids.has(i))
+  if (!du) console.warn('Supabase còn dữ liệu bản cũ. Chạy lại supabase/02_nap_du_lieu.sql.')
+  return { ...(du ? chinh : await docFile()), dieuChinh, raSoat }
+}
+
+async function taiSoDo() {
   try {
     supabase = await ketNoiSupabase()
     if (supabase) return await docSupabase()

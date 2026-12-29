@@ -3,7 +3,7 @@
 
 // Mỗi sắc thuế có những màn hình riêng nào (nhãn trên thanh menu)
 export const THUE = {
-  cit: { ten: 'CIT', day_du: 'Corporate income tax', man: ['xuoi', 'nguoc', 'thu-so'] },
+  cit: { ten: 'CIT', day_du: 'Corporate income tax', man: ['xuoi', 'nguoc', 'dieu-chinh', 'to-tinh', 'ra-soat'] },
   vat: { ten: 'VAT', day_du: 'Value added tax', man: ['vat'] },
 }
 
