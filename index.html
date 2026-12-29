@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Vietnam tax map: CIT and VAT</title>
-<meta name="claude:search" content="Interactive mind maps of Vietnam corporate income tax (CIT, thuế TNDN) and value added tax (VAT, thuế GTGT). Every branch cites its legal article and return item. Includes search, a CIT calculator and an AI question page.">
+<meta name="claude:search" content="Interactive mind maps of Vietnam corporate income tax (CIT, thuế TNDN) and value added tax (VAT, thuế GTGT). Every branch cites its legal article and return item. Includes a library of CIT adjustments, a workpaper for Form 03/TNDN, a tax review guide, search and an AI question page.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;800&display=swap">
 <link rel="stylesheet" href="css/style.css">
@@ -42,8 +42,10 @@
     <aside id="chi-tiet" aria-live="polite"></aside>
   </section>
 
-  <!-- 4. Màn hình thử số: js/thu-so.js tính lại mỗi khi gõ -->
-  <section id="man-thu-so" class="cuon" hidden></section>
+  <!-- 4. Ba màn hình làm việc: thư viện điều chỉnh, tờ tính, hướng dẫn soát xét -->
+  <section id="man-dieu-chinh" class="cuon" hidden></section>
+  <section id="man-to-tinh" class="cuon" hidden></section>
+  <section id="man-ra-soat" class="cuon" hidden></section>
 
   <!-- 5. Màn hình hỏi AI: js/hoi-dap.js gửi câu hỏi tới api/hoi.js -->
   <section id="man-hoi-dap" class="cuon" hidden></section>
